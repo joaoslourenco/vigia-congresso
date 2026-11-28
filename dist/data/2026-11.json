@@ -5741,17 +5741,9 @@
         {
           "date": "2026-11-25",
           "description": "Aprovado o Parecer do Relator, Deputado Paulo Lemos (PT-AP)"
-        },
-        {
-          "date": "2026-11-13",
-          "description": "Apresentação do PRL n. 2 CE (Parecer do Relator), pelo Deputado Paulo Lemos (PT/AP -Fdr PT-PCdoB-PV)."
-        },
-        {
-          "date": "2026-11-13",
-          "description": "Parecer do Relator, Dep. Paulo Lemos (PT-AP), pela aprovação, com substitutivo."
         }
       ],
-      "collectedAt": "2026-11-26T00:58:05.530Z",
+      "collectedAt": "2026-11-28T22:37:47.221Z",
       "summary": "A proposta busca garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico”, a fim de retirar os recursos destinados ao Programa Nacional de Alimentação Escolar (PNAE) do teto de gastos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6564,12 +6556,12 @@
           "description": "Devolvida pelo Relator sem Manifestação."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-11-28T22:37:47.221Z",
       "summary": "A proposta busca instituir a categoria CEBAS–Educação Infantil – Creches Privadas, estendendo benefícios condicionados ao cumprimento de requisitos de qualidade, contrapartidas sociais e mecanismos de controle, transparência e fiscalização de gastos.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "2019ae0f48c4c7c7ab970e683076ab9f010df1dd26ad736c2a36d52995560b38"
+      "summarySourceHash": "2019ae0f48c4c7c7ab970e683076ab9f010df1dd26ad736c2a36d52995560b38",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2602249",
@@ -7102,12 +7094,12 @@
           "description": "Apresentação do REQ n. 4564/2026 (Requerimento de Retirada de Proposição de Iniciativa Individual), pelo Deputado Carlos Gomes (REPUBLIC/RS), que \"Requer a retirada de tramitação do Projeto de Lei complementar 264/2026\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-11-28T22:37:47.221Z",
       "summary": "A proposta dispõe sobre a securitização de créditos em face da União Federal relativos à CBS, à Contribuição para o Pis/Pasep, à Cofins e ao IPI. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "bf3fa6f33245400fe18bf37b20f41b46b54d6287f3c7e3064b04e4b89f8d0c0e"
+      "summarySourceHash": "bf3fa6f33245400fe18bf37b20f41b46b54d6287f3c7e3064b04e4b89f8d0c0e",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2649712",
@@ -10999,12 +10991,12 @@
           "description": "Apresentação do PLP n. 323/2026 (Projeto de Lei Complementar), pelo Deputado André Janones (REDE/MG -Fdr PSOL-REDE), que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-11-28T22:37:47.221Z",
       "summary": "A proposta busca dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "37e578b0079c49dcf20f3aa8b5295043ef2d6e125cb3d78323bf4eca130303f5"
+      "summarySourceHash": "37e578b0079c49dcf20f3aa8b5295043ef2d6e125cb3d78323bf4eca130303f5",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-328385",
@@ -15199,13 +15191,9 @@
         {
           "date": "2026-11-19",
           "description": "Apresentação do REQ n. 4503/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Júlio Cesar (PSD/PI), que \"Requer a inclusão na Ordem do dia da Proposta de Emenda à Constituição 82 de 2007 que acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal\"."
-        },
-        {
-          "date": "2026-11-13",
-          "description": "Apresentação do REQ n. 4450/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Leur Lomanto Júnior (UNIÃO/BA), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual foi apensada a Proposta de Emenda à Constituição nº 17, de 2024\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-11-28T22:37:47.221Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -16305,13 +16293,9 @@
         {
           "date": "2026-11-16",
           "description": "Matéria retirada de pauta.\n\nMatéria pronta para pauta na Comissão, com relatório com voto favorável ao Projeto com Emenda de redação que apresenta."
-        },
-        {
-          "date": "2026-11-13",
-          "description": "Matéria constante da Pauta da 17ª Reunião da Comissão de Constituição, Justiça e Cidadania, agendada para o dia 18/11/2026."
         }
       ],
-      "collectedAt": "2026-11-17T23:41:36.713Z",
+      "collectedAt": "2026-11-28T22:38:46.450Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta busca incluir as entidades associativas de futebol, as associações e clubes esportivos e as organizações esportivas sem fins lucrativos no rol de entidades passíveis a regimes específicos de tributação.",
@@ -16716,14 +16700,14 @@
           "description": "Matéria aguardando distribuição."
         }
       ],
-      "collectedAt": "2026-11-28T00:17:25.404Z",
+      "collectedAt": "2026-11-28T22:38:46.450Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca preservar, no regime do Imposto sobre Bens e Serviços, os mecanismos estaduais, distrital e municipais de fomento indireto à cultura e ao esporte.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f60a917049936332db6c6465da549cc5a549454ab7af397b2ceee742993611f0"
+      "summarySourceHash": "f60a917049936332db6c6465da549cc5a549454ab7af397b2ceee742993611f0",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9068639",
@@ -16937,14 +16921,14 @@
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-11-28T00:17:25.404Z",
+      "collectedAt": "2026-11-28T22:38:46.450Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "167cdfbbcbd51327d7174b780dd573282c1676ce7ffb34c72c5b303470f92d71"
+      "summarySourceHash": "167cdfbbcbd51327d7174b780dd573282c1676ce7ffb34c72c5b303470f92d71",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9097852",
@@ -18791,13 +18775,9 @@
         {
           "date": "2026-11-17",
           "description": "Recebida a Emenda nº 84, do Senador Humberto Costa, à Emenda nº 75 (Substitutivo), para o turno suplementar."
-        },
-        {
-          "date": "2026-11-13",
-          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 17/11/2026.\nContinuação da votação, em turno único."
         }
       ],
-      "collectedAt": "2026-11-28T00:17:25.404Z",
+      "collectedAt": "2026-11-28T22:38:46.450Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dar ao governo federal novas ferramentas de gestão para preservar a estabilidade da economia e favorecer o desenvolvimento social e econômico. Governo federal, aqui, é o Poder Executivo, responsável pela administração do país. A ementa não descreve quais ferramentas seriam criadas nem como seriam usadas; esses limites precisam ser conferidos no texto completo.",
