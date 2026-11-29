@@ -11671,14 +11671,14 @@
         {
           "id": "camara-deputado-73981",
           "name": "Francisco Rodrigues",
-          "party": "PFL",
-          "state": "RR",
+          "party": null,
+          "state": null,
           "office": "deputado federal",
           "role": "coautoria",
           "order": 128,
-          "partyContext": "histórico oficial em 2003-02-01T00:00",
+          "partyContext": "histórico indisponível; não inferido pelo vínculo atual",
           "conflict": false,
-          "photo": "https://www.camara.leg.br/internet/deputado/bandep/73981.jpg"
+          "photo": null
         },
         {
           "id": "camara-deputado-74394",
@@ -13072,7 +13072,7 @@
           "description": "Apresentação do REQ n. 4548/2026 (Requerimento de Apensação), pelo Deputado Patrus Ananias (PT/MG -Fdr PT-PCdoB-PV), que \"Requer o apensamento da Proposta de Emenda Constitucional nº 6, de 2024, à Proposta de Emenda Constitucional nº 555, de 2006\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-11-29T22:54:54.994Z",
       "summary": "A proposta revoga o art. 4º da Emenda Constitucional nº 41, de 2003.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
