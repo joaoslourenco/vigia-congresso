@@ -143,6 +143,14 @@
         "senado": "partial"
       },
       "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
+    },
+    "2026-11-30": {
+      "status": "partial",
+      "sources": {
+        "camara": "partial",
+        "senado": "partial"
+      },
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
     }
   },
   "proposals": [
@@ -178,13 +186,9 @@
         {
           "date": "2026-11-17",
           "description": "Aprovado o requerimento nº 59/2026,do Sr. Mendonça Filho que requer o convite do Dr. Rodolfo Queiroz Laterza para participar de audiência pública no âmbito da Comissão Especial destinada a proferir parecer à PEC nº 32, de 2015, e apensadas, para debater os possíveis impactos da redução da maioridade penal sobre a dinâmica do crime organizado e as políticas de controle do crime."
-        },
-        {
-          "date": "2026-11-16",
-          "description": "Apresentação do REQ n. 59/2026 (Requerimento), pelo Deputado Mendonça Filho (PL/PE), que \"Requer o convite do Dr. Rodolfo Queiroz Laterza para participar de audiência pública no âmbito da Comissão Especial destinada a proferir parecer à PEC nº 32, de 2015, e apensadas, para debater os possíveis impactos da redução da maioridade penal sobre a dinâmica do crime organizado e as políticas de controle do crime\"."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca estabelecer a plena maioridade civil e penal aos dezesseis anos de idade.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -319,15 +323,15 @@
       "conflict": false,
       "history": [
         {
-          "date": "2026-11-23",
-          "description": "Apresentação do REQ n. 4508/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Adriana Ventura (NOVO/SP), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 333 de 2017, na ordem do dia\"."
+          "date": "2026-11-30",
+          "description": "Apresentação do REQ n. 4569/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Adriana Ventura (NOVO/SP), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 333 de 2017, na ordem do dia\"."
         },
         {
-          "date": "2026-11-16",
-          "description": "Apresentação do REQ n. 4464/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Adriana Ventura (NOVO/SP), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 333 de 2017, na ordem do dia\"."
+          "date": "2026-11-23",
+          "description": "Apresentação do REQ n. 4508/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Adriana Ventura (NOVO/SP), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 333 de 2017, na ordem do dia\"."
         }
       ],
-      "collectedAt": "2026-11-24T03:04:15.318Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca extinguir o foro especial por prerrogativa de função no caso dos crimes comuns, e revoga o inciso X do art. 29 e o § 1º do art. 53 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -5714,10 +5718,14 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2483155",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2483155",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Designação de Relator(a)",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-11-30",
+          "description": "Recebimento pelo(a) CFT."
+        },
         {
           "date": "2026-11-25",
           "description": "Lido o Parecer pelo Relator, Deputado Paulo Lemos (PT-AP)"
@@ -5743,7 +5751,7 @@
           "description": "Aprovado o Parecer do Relator, Deputado Paulo Lemos (PT-AP)"
         }
       ],
-      "collectedAt": "2026-11-28T22:37:47.221Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico”, a fim de retirar os recursos destinados ao Programa Nacional de Alimentação Escolar (PNAE) do teto de gastos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6370,17 +6378,9 @@
         {
           "date": "2026-11-17",
           "description": "Apresentação do VTS n. 1 CCTI (Voto em Separado), pelo Deputado Rodrigo da Zaeli (PL/MT)."
-        },
-        {
-          "date": "2026-11-16",
-          "description": "Apresentação do PRL n. 1 CCTI (Parecer do Relator), pelo Deputado André Figueiredo (PDT/CE)."
-        },
-        {
-          "date": "2026-11-16",
-          "description": "Parecer do Relator, Dep. André Figueiredo (PDT-CE), pela aprovação."
         }
       ],
-      "collectedAt": "2026-11-18T23:10:11.578Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta institui a Contribuição Social Digital – CSD, destinada a financiar iniciativas de fortalecimento da infraestrutura, desenvolvimento e capacitação tecnológicos e de novo instrumento de transferência de renda a ser criado nomeado PIX das big techs para os usuários de plataformas brasileiros.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6744,6 +6744,14 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-11-30",
+          "description": "Encaminhada à publicação. Parecer da Comissão de Desenvolvimento Econômico Publicado em avulso e no DCD de 01/12/2026, Letra A."
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Parecer recebido para publicação."
+        },
+        {
           "date": "2026-11-25",
           "description": "Prejudicado o Requerimento de Retirada de Pauta, de autoria do Deputado Vander Loubet, em razão de ausência do Autor."
         },
@@ -6784,7 +6792,7 @@
           "description": "Retirado de pauta, de ofício, em razão da ausência do Relator."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta estabelece normas gerais de direito financeiro, governança e responsabilidade na gestão dos fundos extra orçamentários, encargos e subsídios do setor elétrico, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -8774,13 +8782,9 @@
         {
           "date": "2026-11-17",
           "description": "Despacho exarado ao PL 4.615/2026, conforme seguinte teor: \"Renumere-se o Projeto de Lei n. 4.615/2026 como Projeto de Lei Complementar. Publique-se\""
-        },
-        {
-          "date": "2026-11-16",
-          "description": "Apresentação do PLP n. 306/2026 (Projeto de Lei Complementar), pelo Deputado Duda Ramos (PODE/RR), que \"Dispõe sobre transparência, motivação, reavaliação contínua e racionalização procedimental na aplicação e execução de transferências do Fundo Nacional de Saúde relativas a emendas parlamentares destinadas a ações e serviços públicos de saúde, e dá outras providências\"."
         }
       ],
-      "collectedAt": "2026-11-26T00:42:57.348Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta dispõe sobre transparência, motivação, reavaliação contínua e racionalização procedimental na aplicação e execução de transferências do Fundo Nacional de Saúde relativas a emendas parlamentares destinadas a ações e serviços públicos de saúde, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10650,7 +10654,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2657784",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2657784",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10659,7 +10663,7 @@
           "description": "Apresentação do PLP n. 316/2026 (Projeto de Lei Complementar), pelos Deputado Lindbergh Farias (PT/RJ -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas\"."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas. Contingenciamento é o bloqueio temporário de despesas previstas no orçamento. Resultado primário é a diferença entre receitas e despesas do governo, sem considerar os juros da dívida.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10691,7 +10695,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2657818",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2657818",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10700,7 +10704,7 @@
           "description": "Apresentação do PLP n. 315/2026 (Projeto de Lei Complementar), pelo Deputado Hildo Rocha (MDB/MA), que \"Altera a Lei Complementar nº 64, de 18 de maio de 1990, para ampliar o prazo de inelegibilidade de magistrados, membros do Ministério Público e membros dos Tribunais de Contas após o afastamento do cargo e para dispor sobre a inelegibilidade de cônjuges, companheiros e parentes de membros dos Tribunais de Contas\"."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca ampliar o prazo de inelegibilidade de magistrados, membros do Ministério Público e membros dos Tribunais de Contas após o afastamento do cargo e para dispor sobre a inelegibilidade de cônjuges, companheiros e parentes de membros dos Tribunais de Contas. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10732,7 +10736,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2659011",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659011",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10745,7 +10749,7 @@
           "description": "Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Lei Complementar nº 317/2026\"."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10777,7 +10781,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2659286",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659286",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10786,7 +10790,7 @@
           "description": "Apresentação do PLP n. 318/2026 (Projeto de Lei Complementar), pelo Deputado Afonso Hamm (PP/RS), que \"Altera a Lei Complementar nº 206, de 16 de maio de 2024, e a Lei Complementar nº 212, de 13 de janeiro de 2025, para permitir a prorrogação das medidas de alívio financeiro e a remissão parcial de dívidas a entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca permitir a prorrogação das medidas de alívio financeiro e a remissão parcial de dívidas a entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10818,7 +10822,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2659674",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659674",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10827,7 +10831,7 @@
           "description": "Apresentação do PLP n. 319/2026 (Projeto de Lei Complementar), pelo Deputado Rafael Simoes (UNIÃO/MG), que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000, para estabelecer limite para despesas municipais com festividades e eventos\"."
         }
       ],
-      "collectedAt": "2026-11-26T00:58:05.530Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca estabelecer limite para despesas municipais com festividades e eventos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10859,7 +10863,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2659917",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659917",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10868,7 +10872,7 @@
           "description": "Apresentação do PLP n. 320/2026 (Projeto de Lei Complementar), pelo Deputado Murilo Galdino (REPUBLIC/PB), que \"Altera a Lei Complementar nº 172, de 15 de abril de 2020, para restabelecer, até o final do exercício financeiro de 2027, a autorização para a transposição e a transferência de saldos financeiros constantes dos Fundos de Saúde dos Estados, do Distrito Federal e dos Municípios\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca restabelecer, até o final do exercício financeiro de 2027, a autorização para a transposição e a transferência de saldos financeiros constantes dos Fundos de Saúde dos Estados, do Distrito Federal e dos Municípios.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10900,7 +10904,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2660024",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10909,7 +10913,7 @@
           "description": "Apresentação do PLP n. 321/2026 (Projeto de Lei Complementar), pelo Deputado Nilto Tatto (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. \"."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10941,7 +10945,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2660269",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660269",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10950,7 +10954,7 @@
           "description": "Apresentação do PLP n. 322/2026 (Projeto de Lei Complementar), pelo Deputado Zé Vitor (PL/MG), que \"Altera a Lei Complementar nº 212, de 13 de janeiro de 2025, para suspender, pelo prazo de 12 meses, a exigibilidade do pagamento das obrigações financeiras devidas pelos Estados e pelo Distrito Federal no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), em decorrência da reprogramação das entregas de recursos de que trata a Lei Complementar nº 176, de 29 de dezembro de 2020\"."
         }
       ],
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca suspender, pelo prazo de 12 meses, a exigibilidade do pagamento das obrigações financeiras devidas pelos Estados e pelo Distrito Federal no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), em decorrência da reprogramação das entregas de recursos de que trata a Lei Complementar nº 176, de 29 de dezembro de 2020.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10982,7 +10986,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2660453",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660453",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10991,12 +10995,53 @@
           "description": "Apresentação do PLP n. 323/2026 (Projeto de Lei Complementar), pelo Deputado André Janones (REDE/MG -Fdr PSOL-REDE), que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal\"."
         }
       ],
-      "collectedAt": "2026-11-28T22:37:47.221Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta busca dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "37e578b0079c49dcf20f3aa8b5295043ef2d6e125cb3d78323bf4eca130303f5",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2660762",
+      "officialMatterId": "2660762",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 324,
+      "year": 2026,
+      "presentedAt": "2026-11-30",
+      "officialSummary": "Dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI).",
+      "authors": [
+        {
+          "id": "camara-deputado-178962",
+          "name": "Carlos Gomes",
+          "party": "REPUBLICANOS",
+          "state": "RS",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2026-02-05T17:38",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178962.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2660762",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660762",
+      "stage": null,
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-11-30",
+          "description": "Apresentação do PLP n. 324/2026 (Projeto de Lei Complementar), pelo Deputado Carlos Gomes (REPUBLIC/RS), que \"Dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI)\"."
+        }
+      ],
+      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "summary": "A proposta dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI). CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "adf9cc7d123ad2161be88c7640df7bee241dee1df1332dc53695f964f65aeee2"
     },
     {
       "id": "camara-proposicao-328385",
@@ -11671,14 +11716,14 @@
         {
           "id": "camara-deputado-73981",
           "name": "Francisco Rodrigues",
-          "party": null,
-          "state": null,
+          "party": "PFL",
+          "state": "RR",
           "office": "deputado federal",
           "role": "coautoria",
           "order": 128,
-          "partyContext": "histórico indisponível; não inferido pelo vínculo atual",
+          "partyContext": "histórico oficial em 2003-02-01T00:00",
           "conflict": false,
-          "photo": null
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/73981.jpg"
         },
         {
           "id": "camara-deputado-74394",
@@ -13072,7 +13117,7 @@
           "description": "Apresentação do REQ n. 4548/2026 (Requerimento de Apensação), pelo Deputado Patrus Ananias (PT/MG -Fdr PT-PCdoB-PV), que \"Requer o apensamento da Proposta de Emenda Constitucional nº 6, de 2024, à Proposta de Emenda Constitucional nº 555, de 2006\"."
         }
       ],
-      "collectedAt": "2026-11-29T22:54:54.994Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "summary": "A proposta revoga o art. 4º da Emenda Constitucional nº 41, de 2003.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -16389,13 +16434,9 @@
         {
           "date": "2026-11-17",
           "description": "Recebido nesta data na Comissão."
-        },
-        {
-          "date": "2026-11-16",
-          "description": "A matéria vai à CDR."
         }
       ],
-      "collectedAt": "2026-11-17T23:41:36.713Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta institui a Região Integrada de Desenvolvimento do Araguaia-Xingu – RIDE Araguaia-Xingu e cria o Programa Especial de Desenvolvimento do Araguaia-Xingu.",
@@ -16829,13 +16870,9 @@
         {
           "date": "2026-11-17",
           "description": "Recebido nesta Comissão. Matéria aguardando distribuição."
-        },
-        {
-          "date": "2026-11-16",
-          "description": "A matéria vai à CCJ e à CAE."
         }
       ],
-      "collectedAt": "2026-11-17T23:41:36.713Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre a destinação de recursos para os Corpos de Bombeiros Militares dos Estados e do Distrito Federal.",
@@ -16874,13 +16911,9 @@
         {
           "date": "2026-11-17",
           "description": "Recebido nesta Comissão. Matéria aguardando distribuição."
-        },
-        {
-          "date": "2026-11-16",
-          "description": "A matéria vai à CCJ."
         }
       ],
-      "collectedAt": "2026-11-17T23:41:36.713Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre incentivos não financeiros à capilarização da atuação da Defensoria Pública e da advocacia dativa.",
@@ -16914,14 +16947,18 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "INCLUÍDA EM ORDEM DO DIA",
       "history": [
+        {
+          "date": "2026-11-30",
+          "description": "Transferido para a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026, devido à decretação de luto oficial no Senado Federal de 29/11/2026 a 1º/12/2026, em razão do falecimento do ex-Presidente do Senado Federal e do Congresso Nacional, o Deputado Federal Eunício Lopes de Oliveira, do Estado do Ceará, nos termos do Ato do Presidente do Senado Federal nº 20, de 2026.\n(Pendente de apresentação de requerimento de urgência.)"
+        },
         {
           "date": "2026-11-27",
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-11-28T22:38:46.450Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -18207,14 +18244,14 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176190",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9120441",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
         {
-          "date": "2026-11-04",
-          "description": "Autuada a Proposta de Emenda à Constituição nº 21/2026. A proposta vai à publicação"
+          "date": "2026-11-30",
+          "description": "A presente matéria vai à análise da CCJ. "
         }
       ],
-      "collectedAt": "2026-11-11T20:34:30.197Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta impede que pessoas condenadas por crimes contra a mulher ingressem em cargos, empregos ou funções públicas, incluindo os conselhos nacionais de Justiça e do Ministério Público. Também busca impedir a promoção dessas pessoas na magistratura, no Ministério Público e na Defensoria Pública. Como modifica a Constituição, tramita como PEC; os critérios exatos das condenações abrangidas devem ser conferidos no texto completo.",
@@ -18293,14 +18330,14 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176228",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9122817",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
         {
-          "date": "2026-11-05",
-          "description": "Autuado o Projeto de Lei Complementar nº 286/2026. O projeto vai à publicação."
+          "date": "2026-11-30",
+          "description": "A presente matéria vai à análise da CTFC, em seguida da CCJ e depois da CAE."
         }
       ],
-      "collectedAt": "2026-11-11T20:34:30.197Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta cria uma Lei de Credibilidade Fiscal, com um caminho de vários anos para o resultado primário do governo: a diferença entre receitas e despesas, sem considerar os juros da dívida. O cumprimento seria certificado de forma independente, e haveria medidas de correção em caso de descumprimento. O projeto também prevê mecanismos de coordenação entre a política fiscal, ligada às contas públicas, e a política monetária, ligada à moeda e aos juros.",
@@ -18334,14 +18371,14 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176259",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9124144",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
         {
-          "date": "2026-11-10",
-          "description": "Autuado o Projeto de Lei Complementar nº 289/2026. O projeto vai à publicação."
+          "date": "2026-11-30",
+          "description": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. "
         }
       ],
-      "collectedAt": "2026-11-11T20:34:30.197Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta impede a candidatura de pessoas condenadas por crimes praticados com violência contra a mulher quando a condenação for decidida por um órgão colegiado, formado por mais de um julgador. O impedimento começaria nessa condenação e duraria até oito anos depois do cumprimento da pena. Essa restrição é chamada de inelegibilidade: a pessoa fica legalmente impedida de disputar eleições no período previsto.",
@@ -18645,14 +18682,14 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176304",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9126043",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
         {
-          "date": "2026-11-11",
-          "description": "Autuada a Proposta de Emenda à Constituição nº 23/2026. A proposta vai à publicação"
+          "date": "2026-11-30",
+          "description": "A presente matéria vai à análise da CCJ. "
         }
       ],
-      "collectedAt": "2026-11-11T20:34:30.197Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta amplia as atribuições do Senado para autorizar operações financeiras realizadas dentro do Brasil e com o exterior. Ela modifica o artigo 52 da Constituição, que trata das competências dessa Casa. A ementa não identifica quais novas operações passariam a depender dessa autorização; esse alcance precisa ser conferido no texto completo.",
@@ -18811,14 +18848,14 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176351",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9128515",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
         {
-          "date": "2026-11-12",
-          "description": "Autuado o Projeto de Lei Complementar nº 302/2026. O projeto vai à publicação."
+          "date": "2026-11-30",
+          "description": "A presente matéria vai à análise da CI e, em seguida, da CAE."
         }
       ],
-      "collectedAt": "2026-11-14T20:58:48.729Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca disciplinar a dedução, das metas de resultado primário, das despesas com subvenção econômica ao óleo diesel em caso de choque de preços internacionais, e a sua recomposição nos exercícios seguintes; e autoriza, em caráter excepcional, a dedução relativa ao exercício de 2026. Resultado primário é a diferença entre receitas e despesas do governo, sem considerar os juros da dívida.",
@@ -18893,14 +18930,18 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176447",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9132363",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
+        {
+          "date": "2026-11-30",
+          "description": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. "
+        },
         {
           "date": "2026-11-17",
           "description": "Autuado o Projeto de Lei Complementar nº 309/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-11-18T23:11:05.623Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca tornar inelegíveis, desde a condenação por órgão colegiado até o transcurso do prazo de 8 (oito) anos após o cumprimento da pena, os que forem condenados por crimes praticados contra a mulher por razões da condição do sexo feminino. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
@@ -19275,14 +19316,18 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "MATÉRIA DESPACHADA",
       "history": [
+        {
+          "date": "2026-11-30",
+          "description": "A presente matéria vai à análise da CAE. "
+        },
         {
           "date": "2026-11-19",
           "description": "Autuado o Projeto de Lei Complementar nº 313/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-11-20T22:51:01.217Z",
+      "collectedAt": "2026-12-01T07:21:13.031Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar a União a postergar por doze meses adicionais a suspensão do pagamento da dívida devida pelos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, e faz os devidos ajustes na Lei Complementar nº 212, de 2024, que instituiu o Programa de Pleno Pagamento de Dívidas dos Estados (Propag).",
@@ -19293,6 +19338,201 @@
     }
   ],
   "events": [
+    {
+      "id": "camara-tramitacao-2140446-230",
+      "proposalId": "camara-proposicao-2140446",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30T06:50",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 4569/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Adriana Ventura (NOVO/SP), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 333 de 2017, na ordem do dia\".",
+      "stage": "Pronta para Pauta",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2140446/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141422",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2483155-34",
+      "proposalId": "camara-proposicao-2483155",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30T14:50",
+      "kind": "Tramitação",
+      "description": "Recebimento pelo(a) CFT.",
+      "stage": "Aguardando Designação de Relator(a)",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2483155/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/233592",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2615068-33",
+      "proposalId": "camara-proposicao-2615068",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30T10:33",
+      "kind": "Tramitação",
+      "description": "Parecer recebido para publicação.",
+      "stage": "Aguardando Parecer",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615068/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/178910",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2615068-34",
+      "proposalId": "camara-proposicao-2615068",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30T00:00",
+      "kind": "Tramitação",
+      "description": "Encaminhada à publicação. Parecer da Comissão de Desenvolvimento Econômico Publicado em avulso e no DCD de 01/12/2026, Letra A.",
+      "stage": "Aguardando Parecer",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615068/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/178910",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2660762-1",
+      "proposalId": "camara-proposicao-2660762",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30T16:51",
+      "kind": "Apresentação",
+      "description": "Apresentação do PLP n. 324/2026 (Projeto de Lei Complementar), pelo Deputado Carlos Gomes (REPUBLIC/RS), que \"Dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI)\".",
+      "stage": "Apresentação de Proposição",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660762/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333600",
+      "proposalId": "senado-processo-9097244",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 14:59:58",
+      "kind": "Tramitação",
+      "description": "Transferido para a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026, devido à decretação de luto oficial no Senado Federal de 29/11/2026 a 1º/12/2026, em razão do falecimento do ex-Presidente do Senado Federal e do Congresso Nacional, o Deputado Federal Eunício Lopes de Oliveira, do Estado do Ceará, nos termos do Ato do Presidente do Senado Federal nº 20, de 2026.\n(Pendente de apresentação de requerimento de urgência.)",
+      "stage": "INCLUÍDA EM ORDEM DO DIA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333620",
+      "proposalId": "senado-processo-9120441",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:25:35",
+      "kind": "Tramitação",
+      "description": "A presente matéria vai à análise da CCJ. ",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9120441",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333621",
+      "proposalId": "senado-processo-9126043",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:25:35",
+      "kind": "Tramitação",
+      "description": "A presente matéria vai à análise da CCJ. ",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9126043",
+      "conflict": true,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333622",
+      "proposalId": "senado-processo-9122817",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:28:40",
+      "kind": "Tramitação",
+      "description": "A presente matéria vai à análise da CTFC, em seguida da CCJ e depois da CAE.",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9122817",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333623",
+      "proposalId": "senado-processo-9128515",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:30:25",
+      "kind": "Tramitação",
+      "description": "A presente matéria vai à análise da CI e, em seguida, da CAE.",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9128515",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333624",
+      "proposalId": "senado-processo-9134768",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:31:28",
+      "kind": "Tramitação",
+      "description": "A presente matéria vai à análise da CAE. ",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333658",
+      "proposalId": "senado-processo-9124144",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:37:08",
+      "kind": "Tramitação",
+      "description": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. ",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9124144",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2333659",
+      "proposalId": "senado-processo-9132363",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-30 18:37:08",
+      "kind": "Tramitação",
+      "description": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. ",
+      "stage": "MATÉRIA DESPACHADA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-01T07:21:13.031Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9132363",
+      "conflict": false,
+      "vote": null
+    },
     {
       "id": "camara-tramitacao-2601121-17",
       "proposalId": "camara-proposicao-2601121",
@@ -19330,10 +19570,10 @@
       "occurredAt": "2026-11-27T13:48",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 323/2026 (Projeto de Lei Complementar), pelo Deputado André Janones (REDE/MG -Fdr PSOL-REDE), que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660453/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -19435,10 +19675,10 @@
       "occurredAt": "2026-11-26T14:37",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 322/2026 (Projeto de Lei Complementar), pelo Deputado Zé Vitor (PL/MG), que \"Altera a Lei Complementar nº 212, de 13 de janeiro de 2025, para suspender, pelo prazo de 12 meses, a exigibilidade do pagamento das obrigações financeiras devidas pelos Estados e pelo Distrito Federal no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), em decorrência da reprogramação das entregas de recursos de que trata a Lei Complementar nº 176, de 29 de dezembro de 2020\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660269/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -19870,10 +20110,10 @@
       "occurredAt": "2026-11-25T12:06",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 319/2026 (Projeto de Lei Complementar), pelo Deputado Rafael Simoes (UNIÃO/MG), que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000, para estabelecer limite para despesas municipais com festividades e eventos\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-26T00:42:57.348Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659674/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -19885,10 +20125,10 @@
       "occurredAt": "2026-11-25T14:52",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 320/2026 (Projeto de Lei Complementar), pelo Deputado Murilo Galdino (REPUBLIC/PB), que \"Altera a Lei Complementar nº 172, de 15 de abril de 2020, para restabelecer, até o final do exercício financeiro de 2027, a autorização para a transposição e a transferência de saldos financeiros constantes dos Fundos de Saúde dos Estados, do Distrito Federal e dos Municípios\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659917/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -19900,10 +20140,10 @@
       "occurredAt": "2026-11-25T17:36",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 321/2026 (Projeto de Lei Complementar), pelo Deputado Nilto Tatto (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. \".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-26T00:58:05.530Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -20095,10 +20335,10 @@
       "occurredAt": "2026-11-24T16:40",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 318/2026 (Projeto de Lei Complementar), pelo Deputado Afonso Hamm (PP/RS), que \"Altera a Lei Complementar nº 206, de 16 de maio de 2024, e a Lei Complementar nº 212, de 13 de janeiro de 2025, para permitir a prorrogação das medidas de alívio financeiro e a remissão parcial de dívidas a entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-28T00:16:22.971Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659286/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -20965,10 +21205,10 @@
       "occurredAt": "2026-11-23T14:18",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 316/2026 (Projeto de Lei Complementar), pelos Deputado Lindbergh Farias (PT/RJ -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-24T03:04:15.318Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2657784/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -20980,10 +21220,10 @@
       "occurredAt": "2026-11-23T12:12",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 315/2026 (Projeto de Lei Complementar), pelo Deputado Hildo Rocha (MDB/MA), que \"Altera a Lei Complementar nº 64, de 18 de maio de 1990, para ampliar o prazo de inelegibilidade de magistrados, membros do Ministério Público e membros dos Tribunais de Contas após o afastamento do cargo e para dispor sobre a inelegibilidade de cônjuges, companheiros e parentes de membros dos Tribunais de Contas\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-24T03:04:15.318Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2657818/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -20995,10 +21235,10 @@
       "occurredAt": "2026-11-23T19:53",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 317/2026 (Projeto de Lei Complementar), pela Deputada Dani Cunha (PL/RJ), que \"Altera a Lei Complementar n.º 116, de 31 de julho de 2003, e a Lei Complementar n.º 214, de 16 de janeiro de 2025, para explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-24T03:04:15.318Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659011/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -21010,10 +21250,10 @@
       "occurredAt": "2026-11-23T21:40",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Lei Complementar nº 317/2026\".",
-      "stage": "Apresentação de Requerimento",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-24T03:04:15.318Z",
+      "collectedAt": "2026-12-01T07:20:12.083Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659011/tramitacoes",
       "rapporteurId": null,
       "vote": null
