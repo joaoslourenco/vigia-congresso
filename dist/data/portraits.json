@@ -680,6 +680,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178843.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178843/historico"
     },
+    "camara-deputado-178844": {
+      "name": "Pedro Vilela",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178844.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178844/historico"
+    },
     "camara-deputado-178857": {
       "name": "Jorge Solla",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178857.jpg",
