@@ -8,7 +8,7 @@
       "actionAt": "2026-11-17T13:44",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:34.148Z",
+      "checkedAt": "2026-12-03T18:32:15.030Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2260638"
     },
     "camara-proposicao-2488594": {
@@ -19,18 +19,18 @@
       "actionAt": "2026-11-03T19:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:34.976Z",
+      "checkedAt": "2026-12-03T18:32:15.304Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2488594"
     },
     "camara-proposicao-1228863": {
       "situation": "Aguardando Deliberação",
       "body": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 32, de 2015, do Sr. Gonzaga Patriota, que \"altera a redação dos artigos 14 e 228 da Constituição Federal, para estabelecer a plena maioridade civil e penal aos dezesseis anos de idade\", e apensadas (PEC03215)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539858",
-      "lastAction": "Aprovado o requerimento nº 59/2026,do Sr. Mendonça Filho que requer o convite do Dr. Rodolfo Queiroz Laterza para participar de audiência pública no âmbito da Comissão Especial destinada a proferir parecer à PEC nº 32, de 2015, e apensadas, para debater os possíveis impactos da redução da maioridade penal sobre a dinâmica do crime organizado e as políticas de controle do crime.",
-      "actionAt": "2026-11-17T14:30",
+      "lastAction": "Apresentação do REQ n. 65/2026 (Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer a realização de diligências externas em unidades dos sistemas prisional e socioeducativo e em órgãos do sistema de justiça de diferentes unidades da federação, para instruir a apreciação da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\".",
+      "actionAt": "2026-12-02T17:27",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:33.951Z",
+      "checkedAt": "2026-12-03T18:32:14.665Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/1228863"
     },
     "camara-proposicao-2140446": {
@@ -41,7 +41,7 @@
       "actionAt": "2026-11-30T06:50",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141422",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:34.181Z",
+      "checkedAt": "2026-12-03T18:32:14.663Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2140446"
     },
     "camara-proposicao-2648653": {
@@ -52,7 +52,7 @@
       "actionAt": "2026-10-29T11:36",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.029Z",
+      "checkedAt": "2026-12-03T18:32:15.704Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2648653"
     },
     "camara-proposicao-2362526": {
@@ -63,7 +63,7 @@
       "actionAt": "2026-10-29T11:36",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/162067",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:33.988Z",
+      "checkedAt": "2026-12-03T18:32:15.109Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2362526"
     },
     "camara-proposicao-2615068": {
@@ -74,7 +74,7 @@
       "actionAt": "2026-11-30T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178910",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:34.988Z",
+      "checkedAt": "2026-12-03T18:32:15.511Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2615068"
     },
     "camara-proposicao-2649422": {
@@ -85,7 +85,7 @@
       "actionAt": "2026-10-28T17:49",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.181Z",
+      "checkedAt": "2026-12-03T18:32:15.900Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649422"
     },
     "camara-proposicao-2649538": {
@@ -96,7 +96,7 @@
       "actionAt": "2026-10-29T12:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.374Z",
+      "checkedAt": "2026-12-03T18:32:16.098Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649538"
     },
     "camara-proposicao-2649667": {
@@ -107,7 +107,7 @@
       "actionAt": "2026-10-30T15:58",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.857Z",
+      "checkedAt": "2026-12-03T18:32:16.307Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649667"
     },
     "camara-proposicao-2649647": {
@@ -118,7 +118,7 @@
       "actionAt": "2026-10-30T09:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.420Z",
+      "checkedAt": "2026-12-03T18:32:16.300Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649647"
     },
     "senado-processo-9104654": {
@@ -127,7 +127,7 @@
       "lastAction": "Recebido o Requerimento nº  733, de 2026, do Senador Veneziano Vital do Rêgo, solicitando tramitação conjunta da PEC 16/2019 com a PEC 77/2019, a PEC 41/2023, a PEC 51/2023, a PEC 39/2025, a PEC 45/2025, a PEC 47/2025 e a PEC 17/2026.",
       "actionAt": "2026-10-29 11:14:53",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:36.757Z",
+      "checkedAt": "2026-12-03T18:32:17.848Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175716"
     },
     "camara-proposicao-2649648": {
@@ -138,7 +138,7 @@
       "actionAt": "2026-10-30T10:01",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.613Z",
+      "checkedAt": "2026-12-03T18:32:16.519Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649648"
     },
     "camara-proposicao-2194074": {
@@ -149,7 +149,7 @@
       "actionAt": "2026-11-10T19:52",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:36.259Z",
+      "checkedAt": "2026-12-03T18:32:17.302Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2194074"
     },
     "camara-proposicao-565008": {
@@ -160,7 +160,7 @@
       "actionAt": "2026-11-05T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:35.664Z",
+      "checkedAt": "2026-12-03T18:32:16.701Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/565008"
     },
     "camara-proposicao-1279086": {
@@ -171,7 +171,7 @@
       "actionAt": "2026-11-10T11:47",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220554",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:36.041Z",
+      "checkedAt": "2026-12-03T18:32:16.522Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/1279086"
     },
     "camara-proposicao-2222776": {
@@ -182,7 +182,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:36.785Z",
+      "checkedAt": "2026-12-03T18:32:17.717Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2222776"
     },
     "camara-proposicao-2251858": {
@@ -193,7 +193,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:36.896Z",
+      "checkedAt": "2026-12-03T18:32:17.760Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2251858"
     },
     "camara-proposicao-2196107": {
@@ -204,7 +204,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:36.645Z",
+      "checkedAt": "2026-12-03T18:32:17.540Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2196107"
     },
     "camara-proposicao-2087915": {
@@ -215,7 +215,7 @@
       "actionAt": "2026-11-11T09:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:35.928Z",
+      "checkedAt": "2026-12-03T18:32:16.929Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2087915"
     },
     "camara-proposicao-2295251": {
@@ -226,18 +226,18 @@
       "actionAt": "2026-11-03T19:41",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:37.260Z",
+      "checkedAt": "2026-12-03T18:32:18.011Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2295251"
     },
     "camara-proposicao-2355790": {
-      "situation": null,
-      "body": "COORDENAÇÃO DE COMISSÕES PERMANENTES (CCP)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
-      "lastAction": "Encaminhada à publicação. Parecer da Comissão de Viação e Transportes Publicado em avulso e no DCD de 02/12/2026, Letra A.",
-      "actionAt": "2026-12-01T00:00",
+      "situation": "Aguardando Designação de Relator(a)",
+      "body": "Comissão de Constituição e Justiça e de Cidadania (CCJC)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "lastAction": "Recebimento pelo(a) CCJC.",
+      "actionAt": "2026-12-02T16:32",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141450",
-      "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:38.367Z",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-03T18:32:19.366Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2355790"
     },
     "camara-proposicao-2308992": {
@@ -248,7 +248,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:37.479Z",
+      "checkedAt": "2026-12-03T18:32:18.369Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2308992"
     },
     "camara-proposicao-2363310": {
@@ -259,18 +259,18 @@
       "actionAt": "2026-11-04T18:56",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:38.597Z",
+      "checkedAt": "2026-12-03T18:32:19.176Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2363310"
     },
     "camara-proposicao-2341099": {
-      "situation": "Pronta para Pauta",
-      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Rodrigo Rollemberg (PSB/DF).",
-      "actionAt": "2026-12-01T17:14",
+      "situation": "Aguardando Envio ao Senado Federal",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "A matéria vai ao Senado Federal (PLP 150-B/2022).",
+      "actionAt": "2026-12-02T13:55",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141533",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:37.952Z",
+      "checkedAt": "2026-12-03T18:32:18.833Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2341099"
     },
     "camara-proposicao-2400108": {
@@ -281,18 +281,18 @@
       "actionAt": "2026-11-04T18:56",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:39.180Z",
+      "checkedAt": "2026-12-03T18:32:19.982Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2400108"
     },
     "camara-proposicao-2350914": {
-      "situation": "Pronta para Pauta",
-      "body": "Comissão de Finanças e Tributação (CFT)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
-      "lastAction": "Informativo CONOF",
-      "actionAt": "2026-11-11T13:44",
+      "situation": "Aguardando Parecer",
+      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "lastAction": "Apresentação do REQ n. 4590/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Otoni de Paula (PSD/RJ), que \"Requer a inclusão na Ordem do Dia do Plenário para votação imediata do PLP 42/2023, que regulamenta o art. 201, § 1º, inciso II, da Constituição Federal, para dispor sobre os requisitos e critérios diferenciados para a concessão de aposentadoria aos beneficiários do regime geral de previdência social, nos casos de atividades exercidas sob condições especiais que prejudiquem a saúde, e dá outras providências . \".",
+      "actionAt": "2026-12-02T11:48",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:38.163Z",
+      "checkedAt": "2026-12-03T18:32:19.162Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2350914"
     },
     "camara-proposicao-2382012": {
@@ -303,7 +303,7 @@
       "actionAt": "2026-11-04T18:56",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:38.776Z",
+      "checkedAt": "2026-12-03T18:32:19.791Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2382012"
     },
     "camara-proposicao-2443533": {
@@ -314,7 +314,7 @@
       "actionAt": "2026-11-09T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220611",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:39.415Z",
+      "checkedAt": "2026-12-03T18:32:20.826Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2443533"
     },
     "camara-proposicao-2436224": {
@@ -325,7 +325,7 @@
       "actionAt": "2026-12-01T15:04",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220555",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:39.561Z",
+      "checkedAt": "2026-12-03T18:32:20.410Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2436224"
     },
     "camara-proposicao-2469516": {
@@ -336,7 +336,7 @@
       "actionAt": "2026-11-12T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74253",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:40.159Z",
+      "checkedAt": "2026-12-03T18:32:21.066Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2469516"
     },
     "camara-proposicao-2449678": {
@@ -347,7 +347,7 @@
       "actionAt": "2026-11-03T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:39.692Z",
+      "checkedAt": "2026-12-03T18:32:21.007Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2449678"
     },
     "camara-proposicao-2414847": {
@@ -358,7 +358,7 @@
       "actionAt": "2026-11-03T19:43",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220658",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:39.386Z",
+      "checkedAt": "2026-12-03T18:32:19.617Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2414847"
     },
     "camara-proposicao-2451871": {
@@ -369,7 +369,7 @@
       "actionAt": "2026-11-25T20:24",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:39.925Z",
+      "checkedAt": "2026-12-03T18:32:20.838Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2451871"
     },
     "camara-proposicao-2498294": {
@@ -380,7 +380,7 @@
       "actionAt": "2026-11-04T17:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:42.124Z",
+      "checkedAt": "2026-12-03T18:32:23.057Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2498294"
     },
     "camara-proposicao-2484039": {
@@ -391,7 +391,7 @@
       "actionAt": "2026-11-04T18:04",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204517",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:41.457Z",
+      "checkedAt": "2026-12-03T18:32:22.286Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2484039"
     },
     "camara-proposicao-2483205": {
@@ -402,7 +402,7 @@
       "actionAt": "2026-11-04T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:41.436Z",
+      "checkedAt": "2026-12-03T18:32:22.255Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2483205"
     },
     "camara-proposicao-2538208": {
@@ -413,7 +413,7 @@
       "actionAt": "2026-11-11T09:57",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:42.600Z",
+      "checkedAt": "2026-12-03T18:32:23.660Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2538208"
     },
     "camara-proposicao-2518140": {
@@ -424,7 +424,7 @@
       "actionAt": "2026-11-04T09:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204360",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:42.230Z",
+      "checkedAt": "2026-12-03T18:32:23.398Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2518140"
     },
     "camara-proposicao-2538327": {
@@ -435,7 +435,7 @@
       "actionAt": "2026-11-06T10:54",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:43.078Z",
+      "checkedAt": "2026-12-03T18:32:24.051Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2538327"
     },
     "camara-proposicao-2567973": {
@@ -446,7 +446,7 @@
       "actionAt": "2025-10-07T14:46",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:42.922Z",
+      "checkedAt": "2026-12-03T18:32:23.886Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2567973"
     },
     "camara-proposicao-2636138": {
@@ -457,7 +457,7 @@
       "actionAt": "2026-11-03T19:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.687Z",
+      "checkedAt": "2026-12-03T18:32:25.722Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2636138"
     },
     "camara-proposicao-2579088": {
@@ -468,7 +468,7 @@
       "actionAt": "2026-11-17T09:10",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:43.218Z",
+      "checkedAt": "2026-12-03T18:32:24.081Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2579088"
     },
     "camara-proposicao-2602249": {
@@ -479,7 +479,7 @@
       "actionAt": "2026-11-05T12:20",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.021Z",
+      "checkedAt": "2026-12-03T18:32:24.895Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2602249"
     },
     "camara-proposicao-2649712": {
@@ -490,18 +490,18 @@
       "actionAt": "2026-11-03T11:36",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.058Z",
+      "checkedAt": "2026-12-03T18:32:25.930Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649712"
     },
     "camara-proposicao-2623565": {
       "situation": "Pronta para Pauta",
       "body": "Plenário (PLEN)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-      "lastAction": "Aprovado o requerimento nº 4290/2026, Dos Srs. Ricardo Maia e Isnaldo Bulhões Jr., que solicita urgência (art. 155) para o PLP 131/2026.",
-      "actionAt": "2026-11-10T13:55",
-      "lastRapporteurUrl": null,
+      "lastAction": "Designado Relator, Dep. Marangoni (PODE-SP).",
+      "actionAt": "2026-12-02T16:24",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.841Z",
+      "checkedAt": "2026-12-03T18:32:25.516Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2623565"
     },
     "camara-proposicao-2649733": {
@@ -512,7 +512,7 @@
       "actionAt": "2026-11-03T12:53",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.925Z",
+      "checkedAt": "2026-12-03T18:32:26.518Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649733"
     },
     "camara-proposicao-2651858": {
@@ -523,7 +523,7 @@
       "actionAt": "2026-11-09T17:33",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.513Z",
+      "checkedAt": "2026-12-03T18:32:26.925Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651858"
     },
     "camara-proposicao-2651228": {
@@ -534,7 +534,7 @@
       "actionAt": "2026-11-05T16:19",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.285Z",
+      "checkedAt": "2026-12-03T18:32:26.721Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651228"
     },
     "camara-proposicao-2651866": {
@@ -545,7 +545,7 @@
       "actionAt": "2026-11-09T18:30",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.500Z",
+      "checkedAt": "2026-12-03T18:32:27.122Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651866"
     },
     "camara-proposicao-2650684": {
@@ -556,7 +556,7 @@
       "actionAt": "2026-11-04T14:18",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.113Z",
+      "checkedAt": "2026-12-03T18:32:26.189Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2650684"
     },
     "camara-proposicao-2651984": {
@@ -567,7 +567,7 @@
       "actionAt": "2026-11-10T17:15",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.691Z",
+      "checkedAt": "2026-12-03T18:32:26.736Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651984"
     },
     "camara-proposicao-2652026": {
@@ -578,7 +578,7 @@
       "actionAt": "2026-11-10T12:03",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.739Z",
+      "checkedAt": "2026-12-03T18:32:26.951Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652026"
     },
     "camara-proposicao-2651102": {
@@ -589,7 +589,7 @@
       "actionAt": "2026-11-05T09:35",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.229Z",
+      "checkedAt": "2026-12-03T18:32:26.353Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651102"
     },
     "camara-proposicao-2652023": {
@@ -600,7 +600,7 @@
       "actionAt": "2026-11-10T12:01",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.568Z",
+      "checkedAt": "2026-12-03T18:32:27.347Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652023"
     },
     "camara-proposicao-2652227": {
@@ -611,7 +611,7 @@
       "actionAt": "2026-11-10T17:05",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.747Z",
+      "checkedAt": "2026-12-03T18:32:27.144Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652227"
     },
     "camara-proposicao-2652867": {
@@ -622,7 +622,7 @@
       "actionAt": "2026-11-11T12:14",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.400Z",
+      "checkedAt": "2026-12-03T18:32:27.779Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652867"
     },
     "camara-proposicao-2652890": {
@@ -633,7 +633,7 @@
       "actionAt": "2026-11-11T15:07",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.246Z",
+      "checkedAt": "2026-12-03T18:32:27.554Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652890"
     },
     "camara-proposicao-2652510": {
@@ -644,7 +644,7 @@
       "actionAt": "2026-11-10T17:40",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.947Z",
+      "checkedAt": "2026-12-03T18:32:27.339Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652510"
     },
     "camara-proposicao-2652992": {
@@ -655,7 +655,7 @@
       "actionAt": "2026-11-11T17:39",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.617Z",
+      "checkedAt": "2026-12-03T18:32:27.754Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652992"
     },
     "camara-proposicao-2652512": {
@@ -666,18 +666,18 @@
       "actionAt": "2026-11-10T17:42",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:45.964Z",
+      "checkedAt": "2026-12-03T18:32:27.335Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652512"
     },
     "camara-proposicao-354302": {
       "situation": "Pronta para Pauta",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Apresentação do REQ n. 4565/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado André Figueiredo (PDT/CE), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 82, de 2007, na Ordem do Dia do Plenário\".",
-      "actionAt": "2026-11-27T14:47",
+      "lastAction": "Apresentação do REQ n. 4614/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Yury Bruno (MDB/CE), que \"Requer a inclusão na Ordem do Dia da Proposta de Emenda à Constituição n.º 82, de 2007\".",
+      "actionAt": "2026-12-03T11:08",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141562",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.501Z",
+      "checkedAt": "2026-12-03T18:32:29.742Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/354302"
     },
     "camara-proposicao-2652677": {
@@ -688,7 +688,7 @@
       "actionAt": "2026-11-10T21:26",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.152Z",
+      "checkedAt": "2026-12-03T18:32:27.543Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652677"
     },
     "senado-processo-8990439": {
@@ -697,7 +697,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-04 18:13:58",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:49.887Z",
+      "checkedAt": "2026-12-03T18:32:31.224Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172557"
     },
     "senado-processo-8990997": {
@@ -706,7 +706,7 @@
       "lastAction": "Distribuído ao Senador Renzo Braz, para emitir relatório.",
       "actionAt": "2026-11-17 06:06:00",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:50.184Z",
+      "checkedAt": "2026-12-03T18:32:31.450Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172575"
     },
     "senado-processo-8993995": {
@@ -715,16 +715,16 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-09 08:57:22",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.083Z",
+      "checkedAt": "2026-12-03T18:32:31.421Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172685"
     },
     "senado-processo-8994746": {
-      "situation": "INCLUÍDA NA PAUTA DA REUNIÃO",
+      "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
       "body": "Comissão de Esporte (CEsp)",
-      "lastAction": "Matéria constante da Pauta da 12ª Reunião da Comissão de Esporte, agendada para o dia 02/12/2026.",
-      "actionAt": "2026-11-26 15:18:19",
+      "lastAction": "Em reunião realizada em 02/12/2026, a apreciação da matéria foi adiada.",
+      "actionAt": "2026-12-02 11:42:46",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:50.106Z",
+      "checkedAt": "2026-12-03T18:32:31.422Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172719"
     },
     "senado-processo-8990673": {
@@ -733,7 +733,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-04 18:15:55",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:49.874Z",
+      "checkedAt": "2026-12-03T18:32:31.223Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172563"
     },
     "senado-processo-9000000": {
@@ -742,7 +742,7 @@
       "lastAction": "Distribuído ao Senador Renzo Braz, para emitir relatório.",
       "actionAt": "2026-11-17 06:07:00",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:50.292Z",
+      "checkedAt": "2026-12-03T18:32:31.616Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842"
     },
     "senado-processo-9004358": {
@@ -751,7 +751,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-11 14:50:41",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.325Z",
+      "checkedAt": "2026-12-03T18:32:31.617Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921"
     },
     "senado-processo-9011510": {
@@ -760,7 +760,7 @@
       "lastAction": "Recebido na CTFC.\nA matéria aguarda designação de relator.",
       "actionAt": "2026-11-05 13:57:13",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.392Z",
+      "checkedAt": "2026-12-03T18:32:31.643Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173062"
     },
     "senado-processo-9107861": {
@@ -769,7 +769,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-05 16:36:30",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.126Z",
+      "checkedAt": "2026-12-03T18:32:32.229Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175782"
     },
     "senado-processo-9038714": {
@@ -778,7 +778,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-09 18:39:21",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.544Z",
+      "checkedAt": "2026-12-03T18:32:31.811Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173814"
     },
     "senado-processo-9119724": {
@@ -787,7 +787,7 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 282/2026. O projeto vai à publicação.",
       "actionAt": "2026-11-03 15:45:18",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.212Z",
+      "checkedAt": "2026-12-03T18:32:32.397Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176169"
     },
     "senado-processo-9120051": {
@@ -796,7 +796,7 @@
       "lastAction": "Recebido o Requerimento nº 747, de 2026, de Líderes, que solicita calendário especial para a matéria.",
       "actionAt": "2026-11-04 17:10:22",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.227Z",
+      "checkedAt": "2026-12-03T18:32:32.433Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176178"
     },
     "senado-processo-9120058": {
@@ -805,7 +805,7 @@
       "lastAction": "Recebido o Requerimento nº 747, de 2026, de Líderes, que solicita calendário especial para a matéria.",
       "actionAt": "2026-11-04 17:10:22",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.334Z",
+      "checkedAt": "2026-12-03T18:32:32.422Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176179"
     },
     "camara-proposicao-2652977": {
@@ -816,7 +816,7 @@
       "actionAt": "2026-11-18T10:30",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.188Z",
+      "checkedAt": "2026-12-03T18:32:27.752Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652977"
     },
     "senado-processo-9120441": {
@@ -825,7 +825,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-30 19:03:08",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.402Z",
+      "checkedAt": "2026-12-03T18:32:32.592Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176190"
     },
     "senado-processo-9121553": {
@@ -834,16 +834,16 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-17 18:32:43",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.429Z",
+      "checkedAt": "2026-12-03T18:32:32.591Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176206"
     },
     "senado-processo-9124144": {
-      "situation": "MATÉRIA DESPACHADA",
+      "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "body": "Comissão de Direitos Humanos e Legislação Participativa (CDH)",
-      "lastAction": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. ",
-      "actionAt": "2026-11-30 18:37:08",
-      "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.543Z",
+      "lastAction": "Recebido na CDH.\nMatéria aguarda distribuição.",
+      "actionAt": "2026-12-01 14:03:04",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-03T18:32:32.626Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176259"
     },
     "senado-processo-9126043": {
@@ -852,7 +852,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-30 19:02:50",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.617Z",
+      "checkedAt": "2026-12-03T18:32:32.785Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176304"
     },
     "senado-processo-9127383": {
@@ -861,7 +861,7 @@
       "lastAction": "(PR) PRESIDÊNCIA DA REPÚBLICA.\nSANCIONADA. LEI COMPLEMENTAR 239 DE 2026.\nDOUE (Diário Oficial da União - Edição Extra) - 24/11/2026 - Seção I - págs. 1 e 2.\nSancionada em 24/11/2026.",
       "actionAt": "2026-11-24 12:00:00",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.644Z",
+      "checkedAt": "2026-12-03T18:32:32.788Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328"
     },
     "camara-proposicao-361065": {
@@ -872,16 +872,16 @@
       "actionAt": "2026-11-23T16:21",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204559",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.592Z",
+      "checkedAt": "2026-12-03T18:32:30.048Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/361065"
     },
     "senado-processo-9122817": {
-      "situation": "MATÉRIA DESPACHADA",
+      "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "body": "Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC)",
-      "lastAction": "A presente matéria vai à análise da CTFC, em seguida da CCJ e depois da CAE.",
-      "actionAt": "2026-11-30 18:28:40",
-      "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.434Z",
+      "lastAction": "Recebido na CTFC.\nA matéria aguarda designação de relator.",
+      "actionAt": "2026-12-01 15:12:22",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-03T18:32:32.620Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176228"
     },
     "camara-proposicao-2483155": {
@@ -892,16 +892,16 @@
       "actionAt": "2026-12-01T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/233592",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:41.264Z",
+      "checkedAt": "2026-12-03T18:32:22.057Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2483155"
     },
     "senado-processo-9128515": {
-      "situation": "MATÉRIA DESPACHADA",
-      "body": "Secretaria de Atas e Diários",
-      "lastAction": "A presente matéria vai à análise da CI e, em seguida, da CAE.",
-      "actionAt": "2026-11-30 18:30:25",
-      "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.642Z",
+      "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "body": "Comissão de Serviços de Infraestrutura (CI)",
+      "lastAction": "Recebido na comissão nesta data.",
+      "actionAt": "2026-12-02 13:33:56",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-03T18:32:32.819Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176351"
     },
     "camara-proposicao-2653937": {
@@ -912,7 +912,7 @@
       "actionAt": "2026-11-13T15:32",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.619Z",
+      "checkedAt": "2026-12-03T18:32:27.954Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2653937"
     },
     "camara-proposicao-2653940": {
@@ -923,7 +923,7 @@
       "actionAt": "2026-11-13T17:27",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.635Z",
+      "checkedAt": "2026-12-03T18:32:28.155Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2653940"
     },
     "camara-proposicao-2336953": {
@@ -934,7 +934,7 @@
       "actionAt": "2026-11-16T09:12",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204559",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:37.762Z",
+      "checkedAt": "2026-12-03T18:32:18.614Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2336953"
     },
     "camara-proposicao-2503998": {
@@ -945,7 +945,7 @@
       "actionAt": "2026-11-13T18:50",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220703",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:42.819Z",
+      "checkedAt": "2026-12-03T18:32:23.369Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2503998"
     },
     "camara-proposicao-2580259": {
@@ -956,7 +956,7 @@
       "actionAt": "2026-11-13T18:52",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:43.363Z",
+      "checkedAt": "2026-12-03T18:32:24.261Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2580259"
     },
     "camara-proposicao-2538793": {
@@ -967,7 +967,7 @@
       "actionAt": "2026-11-18T10:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/133439",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:43.272Z",
+      "checkedAt": "2026-12-03T18:32:23.824Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2538793"
     },
     "camara-proposicao-2654237": {
@@ -978,7 +978,7 @@
       "actionAt": "2026-11-17T18:24",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.880Z",
+      "checkedAt": "2026-12-03T18:32:28.168Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2654237"
     },
     "camara-proposicao-2654174": {
@@ -989,7 +989,7 @@
       "actionAt": "2026-11-16T15:39",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:46.831Z",
+      "checkedAt": "2026-12-03T18:32:27.992Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2654174"
     },
     "senado-processo-9038492": {
@@ -998,7 +998,7 @@
       "lastAction": "Matéria retirada de pauta.\n\nMatéria pronta para pauta na Comissão, com relatório com voto favorável ao Projeto com Emenda de redação que apresenta.",
       "actionAt": "2026-11-16 08:04:28",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:50.500Z",
+      "checkedAt": "2026-12-03T18:32:31.647Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173802"
     },
     "senado-processo-9064862": {
@@ -1007,7 +1007,7 @@
       "lastAction": "Recebido nesta data na Comissão.",
       "actionAt": "2026-11-17 07:37:51",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.569Z",
+      "checkedAt": "2026-12-03T18:32:31.811Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174647"
     },
     "senado-processo-9068639": {
@@ -1016,7 +1016,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-16 19:28:32",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.709Z",
+      "checkedAt": "2026-12-03T18:32:31.841Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174770"
     },
     "senado-processo-9070516": {
@@ -1025,7 +1025,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-16 19:30:11",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.759Z",
+      "checkedAt": "2026-12-03T18:32:32.005Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174855"
     },
     "senado-processo-9079259": {
@@ -1034,7 +1034,7 @@
       "lastAction": "Recebido nesta Comissão. Matéria aguardando distribuição.",
       "actionAt": "2026-11-17 08:11:59",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.784Z",
+      "checkedAt": "2026-12-03T18:32:32.006Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174996"
     },
     "senado-processo-9082762": {
@@ -1043,7 +1043,7 @@
       "lastAction": "Recebido nesta Comissão. Matéria aguardando distribuição.",
       "actionAt": "2026-11-17 08:12:46",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.810Z",
+      "checkedAt": "2026-12-03T18:32:32.030Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175121"
     },
     "camara-proposicao-2482436": {
@@ -1054,7 +1054,7 @@
       "actionAt": "2026-11-17T16:12",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:40.802Z",
+      "checkedAt": "2026-12-03T18:32:21.650Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2482436"
     },
     "camara-proposicao-2654382": {
@@ -1065,7 +1065,7 @@
       "actionAt": "2026-11-17T10:55",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.191Z",
+      "checkedAt": "2026-12-03T18:32:28.207Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2654382"
     },
     "senado-processo-9132020": {
@@ -1074,16 +1074,16 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 308/2026. O projeto vai à publicação.",
       "actionAt": "2026-11-17 14:44:12",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.751Z",
+      "checkedAt": "2026-12-03T18:32:32.819Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176440"
     },
     "senado-processo-9132363": {
-      "situation": "MATÉRIA DESPACHADA",
+      "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "body": "Comissão de Direitos Humanos e Legislação Participativa (CDH)",
-      "lastAction": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. ",
-      "actionAt": "2026-11-30 18:37:08",
-      "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.838Z",
+      "lastAction": "Recebido na CDH.\nMatéria aguarda distribuição.",
+      "actionAt": "2026-12-01 14:03:04",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-03T18:32:32.978Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176447"
     },
     "camara-proposicao-2466394": {
@@ -1094,7 +1094,7 @@
       "actionAt": "2026-11-24T14:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:40.250Z",
+      "checkedAt": "2026-12-03T18:32:21.231Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2466394"
     },
     "camara-proposicao-2484146": {
@@ -1105,7 +1105,7 @@
       "actionAt": "2026-11-18T18:07",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:41.525Z",
+      "checkedAt": "2026-12-03T18:32:22.708Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2484146"
     },
     "camara-proposicao-2503216": {
@@ -1116,7 +1116,7 @@
       "actionAt": "2026-11-18T18:06",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:41.969Z",
+      "checkedAt": "2026-12-03T18:32:23.131Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2503216"
     },
     "camara-proposicao-2619055": {
@@ -1127,7 +1127,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.446Z",
+      "checkedAt": "2026-12-03T18:32:25.274Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2619055"
     },
     "camara-proposicao-2607375": {
@@ -1138,7 +1138,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:43.829Z",
+      "checkedAt": "2026-12-03T18:32:25.105Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2607375"
     },
     "camara-proposicao-2621388": {
@@ -1149,7 +1149,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.622Z",
+      "checkedAt": "2026-12-03T18:32:25.359Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2621388"
     },
     "camara-proposicao-2612756": {
@@ -1160,7 +1160,7 @@
       "actionAt": "2026-11-24T19:26",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220529",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.101Z",
+      "checkedAt": "2026-12-03T18:32:24.824Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2612756"
     },
     "camara-proposicao-2638475": {
@@ -1171,7 +1171,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.673Z",
+      "checkedAt": "2026-12-03T18:32:25.924Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2638475"
     },
     "camara-proposicao-2655012": {
@@ -1182,7 +1182,7 @@
       "actionAt": "2026-11-17T20:55",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.659Z",
+      "checkedAt": "2026-12-03T18:32:28.576Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655012"
     },
     "camara-proposicao-2655019": {
@@ -1193,7 +1193,7 @@
       "actionAt": "2026-11-18T07:35",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.074Z",
+      "checkedAt": "2026-12-03T18:32:28.424Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655019"
     },
     "camara-proposicao-2655210": {
@@ -1204,7 +1204,7 @@
       "actionAt": "2026-11-18T13:32",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.326Z",
+      "checkedAt": "2026-12-03T18:32:28.658Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655210"
     },
     "senado-processo-9133708": {
@@ -1213,7 +1213,7 @@
       "lastAction": "Autuada a Proposta de Emenda à Constituição nº 24/2026. A proposta vai à publicação",
       "actionAt": "2026-11-18 15:05:41",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.850Z",
+      "checkedAt": "2026-12-03T18:32:32.982Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176489"
     },
     "camara-proposicao-2440783": {
@@ -1224,7 +1224,7 @@
       "actionAt": "2026-11-16T10:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204453",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:39.755Z",
+      "checkedAt": "2026-12-03T18:32:20.627Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2440783"
     },
     "camara-proposicao-2655570": {
@@ -1235,7 +1235,7 @@
       "actionAt": "2026-11-25T10:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.514Z",
+      "checkedAt": "2026-12-03T18:32:28.821Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655570"
     },
     "senado-processo-9134768": {
@@ -1244,7 +1244,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-12-01 08:14:09",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.857Z",
+      "checkedAt": "2026-12-03T18:32:33.012Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509"
     },
     "camara-proposicao-2656713": {
@@ -1255,7 +1255,7 @@
       "actionAt": "2026-11-19T20:00",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.432Z",
+      "checkedAt": "2026-12-03T18:32:28.640Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2656713"
     },
     "camara-proposicao-2657784": {
@@ -1266,29 +1266,29 @@
       "actionAt": "2026-11-23T14:18",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.550Z",
+      "checkedAt": "2026-12-03T18:32:28.835Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2657784"
     },
     "camara-proposicao-2657818": {
-      "situation": "Aguardando Autorização do Despacho",
+      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
       "lastAction": "Apresentação do PLP n. 315/2026 (Projeto de Lei Complementar), pelo Deputado Hildo Rocha (MDB/MA), que \"Altera a Lei Complementar nº 64, de 18 de maio de 1990, para ampliar o prazo de inelegibilidade de magistrados, membros do Ministério Público e membros dos Tribunais de Contas após o afastamento do cargo e para dispor sobre a inelegibilidade de cônjuges, companheiros e parentes de membros dos Tribunais de Contas\".",
       "actionAt": "2026-11-23T12:12",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.839Z",
+      "checkedAt": "2026-12-03T18:32:29.036Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2657818"
     },
     "camara-proposicao-2659011": {
-      "situation": "Aguardando Autorização do Despacho",
-      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Lei Complementar nº 317/2026\".",
-      "actionAt": "2026-11-23T21:40",
+      "situation": "Pronta para Pauta",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.",
+      "actionAt": "2026-12-02T13:55",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.761Z",
+      "checkedAt": "2026-12-03T18:32:28.866Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659011"
     },
     "senado-processo-9097852": {
@@ -1297,7 +1297,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-23 18:27:06",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.973Z",
+      "checkedAt": "2026-12-03T18:32:32.200Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175528"
     },
     "senado-processo-9098956": {
@@ -1306,7 +1306,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-24 09:15:03",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.998Z",
+      "checkedAt": "2026-12-03T18:32:32.200Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175545"
     },
     "senado-processo-9104876": {
@@ -1315,7 +1315,7 @@
       "lastAction": "Matéria aguardando distribuição. ",
       "actionAt": "2026-11-24 09:50:22",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.018Z",
+      "checkedAt": "2026-12-03T18:32:32.224Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175719"
     },
     "senado-processo-9109525": {
@@ -1324,7 +1324,7 @@
       "lastAction": "Distribuído ao Senador Romário, para emitir relatório.",
       "actionAt": "2026-11-24 17:10:00",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:51.188Z",
+      "checkedAt": "2026-12-03T18:32:32.398Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175827"
     },
     "camara-proposicao-2525081": {
@@ -1335,7 +1335,7 @@
       "actionAt": "2026-11-24T17:52",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:42.393Z",
+      "checkedAt": "2026-12-03T18:32:23.460Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2525081"
     },
     "camara-proposicao-2302040": {
@@ -1346,7 +1346,7 @@
       "actionAt": "2026-11-26T12:19",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:37.269Z",
+      "checkedAt": "2026-12-03T18:32:18.161Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2302040"
     },
     "camara-proposicao-2482440": {
@@ -1357,7 +1357,7 @@
       "actionAt": "2026-11-24T17:50",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220690",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:40.788Z",
+      "checkedAt": "2026-12-03T18:32:22.443Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2482440"
     },
     "camara-proposicao-2496997": {
@@ -1368,18 +1368,18 @@
       "actionAt": "2026-11-25T18:56",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141450",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:41.657Z",
+      "checkedAt": "2026-12-03T18:32:22.875Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2496997"
     },
     "camara-proposicao-2659674": {
-      "situation": "Aguardando Autorização do Despacho",
+      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
       "lastAction": "Apresentação do PLP n. 319/2026 (Projeto de Lei Complementar), pelo Deputado Rafael Simoes (UNIÃO/MG), que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000, para estabelecer limite para despesas municipais com festividades e eventos\".",
       "actionAt": "2026-11-25T12:06",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:47.991Z",
+      "checkedAt": "2026-12-03T18:32:29.046Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659674"
     },
     "camara-proposicao-2481262": {
@@ -1390,7 +1390,7 @@
       "actionAt": "2026-11-25T18:17",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:40.595Z",
+      "checkedAt": "2026-12-03T18:32:21.637Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2481262"
     },
     "camara-proposicao-2659286": {
@@ -1401,18 +1401,18 @@
       "actionAt": "2026-11-24T16:40",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.021Z",
+      "checkedAt": "2026-12-03T18:32:29.076Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659286"
     },
     "camara-proposicao-2660024": {
-      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados",
-      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Apresentação do PLP n. 321/2026 (Projeto de Lei Complementar), pelo Deputado Nilto Tatto (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. \".",
-      "actionAt": "2026-11-25T17:36",
+      "situation": "Pronta para Pauta",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Aprovado o requerimento nº 4612/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PLP 321/2026.",
+      "actionAt": "2026-12-03T11:00",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.361Z",
+      "checkedAt": "2026-12-03T18:32:29.442Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660024"
     },
     "camara-proposicao-2419252": {
@@ -1423,7 +1423,7 @@
       "actionAt": "2026-11-26T11:05",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:39.000Z",
+      "checkedAt": "2026-12-03T18:32:20.003Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2419252"
     },
     "camara-proposicao-2660269": {
@@ -1434,18 +1434,18 @@
       "actionAt": "2026-11-26T14:37",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.259Z",
+      "checkedAt": "2026-12-03T18:32:29.666Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660269"
     },
     "camara-proposicao-2659917": {
-      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "situation": "Aguardando Autorização do Despacho",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
       "lastAction": "Apresentação do PLP n. 320/2026 (Projeto de Lei Complementar), pelo Deputado Murilo Galdino (REPUBLIC/PB), que \"Altera a Lei Complementar nº 172, de 15 de abril de 2020, para restabelecer, até o final do exercício financeiro de 2027, a autorização para a transposição e a transferência de saldos financeiros constantes dos Fundos de Saúde dos Estados, do Distrito Federal e dos Municípios\".",
       "actionAt": "2026-11-25T14:52",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.167Z",
+      "checkedAt": "2026-12-03T18:32:29.234Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659917"
     },
     "camara-proposicao-328385": {
@@ -1456,7 +1456,7 @@
       "actionAt": "2026-11-26T11:05",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/73434",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.786Z",
+      "checkedAt": "2026-12-03T18:32:29.835Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/328385"
     },
     "senado-processo-8992908": {
@@ -1465,7 +1465,7 @@
       "lastAction": "Recebida a Emenda nº 1, de autoria da Senadora Roberta Acioly. ",
       "actionAt": "2026-11-26 17:14:17",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:50.356Z",
+      "checkedAt": "2026-12-03T18:32:31.448Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172668"
     },
     "camara-proposicao-2601121": {
@@ -1476,7 +1476,7 @@
       "actionAt": "2026-11-27T17:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/109429",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:43.837Z",
+      "checkedAt": "2026-12-03T18:32:24.407Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2601121"
     },
     "camara-proposicao-2647189": {
@@ -1487,18 +1487,18 @@
       "actionAt": "2026-11-27T10:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:44.857Z",
+      "checkedAt": "2026-12-03T18:32:26.141Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2647189"
     },
     "camara-proposicao-2660453": {
-      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "situation": "Aguardando Autorização do Despacho",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
       "lastAction": "Apresentação do PLP n. 323/2026 (Projeto de Lei Complementar), pelo Deputado André Janones (REDE/MG -Fdr PSOL-REDE), que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal\".",
       "actionAt": "2026-11-27T13:48",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.276Z",
+      "checkedAt": "2026-12-03T18:32:29.291Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660453"
     },
     "senado-processo-9065675": {
@@ -1507,16 +1507,16 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-27 17:58:37",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-02T14:12:50.602Z",
+      "checkedAt": "2026-12-03T18:32:31.836Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174667"
     },
     "senado-processo-9097244": {
       "situation": "INCLUÍDA EM ORDEM DO DIA",
       "body": "Secretaria Legislativa do Senado Federal",
-      "lastAction": "Designado Relator de Plenário o Senador Styvenson Valentim.",
-      "actionAt": "2026-12-01 16:41:10",
+      "lastAction": "Cancelada a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026.",
+      "actionAt": "2026-12-03 14:33:50",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:50.918Z",
+      "checkedAt": "2026-12-03T18:32:32.035Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
     },
     "camara-proposicao-2660762": {
@@ -1527,7 +1527,7 @@
       "actionAt": "2026-11-30T16:51",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:48.560Z",
+      "checkedAt": "2026-12-03T18:32:29.487Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660762"
     },
     "camara-proposicao-2273757": {
@@ -1538,7 +1538,7 @@
       "actionAt": "2026-11-30T15:58",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220569",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:37.100Z",
+      "checkedAt": "2026-12-03T18:32:17.964Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2273757"
     },
     "camara-proposicao-2660937": {
@@ -1549,7 +1549,7 @@
       "actionAt": "2026-12-01T16:46",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:51.973Z",
+      "checkedAt": "2026-12-03T18:32:33.422Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660937"
     },
     "senado-processo-9142508": {
@@ -1558,7 +1558,7 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 327/2026. O projeto vai à publicação.",
       "actionAt": "2026-12-01 18:02:08",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:52.064Z",
+      "checkedAt": "2026-12-03T18:32:33.792Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176659"
     },
     "camara-proposicao-2661127": {
@@ -1569,8 +1569,83 @@
       "actionAt": "2026-12-02T10:46",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-02T14:12:52.078Z",
+      "checkedAt": "2026-12-03T18:32:33.806Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2661127"
+    },
+    "camara-proposicao-2307351": {
+      "situation": "Aguardando Designação de Relator(a)",
+      "body": "Comissão de Defesa dos Direitos da Mulher (CMULHER)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537870",
+      "lastAction": "O Relator, Dep. Diego Garcia, deixou de ser membro da Comissão",
+      "actionAt": "2026-12-02T23:59",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-03T18:32:33.030Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2307351"
+    },
+    "camara-proposicao-2458742": {
+      "situation": null,
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Matéria não apreciada em face do encerramento da Sessão.",
+      "actionAt": "2026-12-02T13:55",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-03T18:32:33.229Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2458742"
+    },
+    "camara-proposicao-2441947": {
+      "situation": "Aguardando Vistas",
+      "body": "Comissão de Constituição e Justiça e de Cidadania (CCJC)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "lastAction": "Vista à Deputada Laura Carneiro.",
+      "actionAt": "2026-12-02T10:00",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-03T18:32:33.187Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2441947"
+    },
+    "camara-proposicao-2631190": {
+      "situation": "Aguardando Encaminhamento",
+      "body": "Comissão de Constituição e Justiça e de Cidadania (CCJC)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "lastAction": "Aprovado o Parecer.",
+      "actionAt": "2026-12-02T10:00",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-03T18:32:33.229Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2631190"
+    },
+    "camara-proposicao-2661285": {
+      "situation": null,
+      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "lastAction": "Apresentação do REQ n. 4606/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Requer regime de urgência para apreciação do Projeto de Lei Complementar nº 329, de 2026\".",
+      "actionAt": "2026-12-02T17:49",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-03T18:32:33.644Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2661285"
+    },
+    "senado-processo-9145055": {
+      "situation": "AGUARDANDO DESPACHO",
+      "body": "Plenário do Senado Federal (PLEN)",
+      "lastAction": "Autuada a Proposta de Emenda à Constituição nº 25/2026. A proposta vai à publicação",
+      "actionAt": "2026-12-02 20:15:48",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-03T18:32:33.837Z",
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176719"
+    },
+    "camara-proposicao-578904": {
+      "situation": "Pronta para Pauta",
+      "body": "Comissão de Constituição e Justiça e de Cidadania (CCJC)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "lastAction": "Prejudicados os Requerimentos de Retirada de Pauta e de Votação Nominal do Requerimento de Retirada de Pauta, de autoria do Deputado Helder Salomão, em razão da ausência do Autor.",
+      "actionAt": "2026-12-02T10:00",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-03T18:32:34.000Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/578904"
     }
   }
 }

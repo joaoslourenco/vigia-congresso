@@ -25,6 +25,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/116379.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/116379/historico"
     },
+    "camara-deputado-122158": {
+      "name": "Pedro Paulo",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/122158.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/122158/historico"
+    },
     "camara-deputado-122974": {
       "name": "Pedro Lucas Fernandes",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/122974.jpg",
@@ -34,6 +39,11 @@
       "name": "Átila Lira",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/123086.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/123086/historico"
+    },
+    "camara-deputado-123756": {
+      "name": "Antônia Lúcia",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/123756.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/123756/historico"
     },
     "camara-deputado-128760": {
       "name": "Paulo Marinho Jr",
@@ -335,6 +345,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/141485.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/141485/historico"
     },
+    "camara-deputado-141487": {
+      "name": "Luiz Fernando Faria",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/141487.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/141487/historico"
+    },
     "camara-deputado-141488": {
       "name": "Paulo Teixeira",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/141488.jpg",
@@ -490,6 +505,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/146613.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/146613/historico"
     },
+    "camara-deputado-150418": {
+      "name": "Márcio Marinho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/150418.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/150418/historico"
+    },
     "camara-deputado-152605": {
       "name": "Glauber Braga",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/152605.jpg",
@@ -510,13 +530,18 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/157130.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/157130/historico"
     },
+    "camara-deputado-160161": {
+      "name": "Marcelo Queiroz",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/160161.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160161/historico"
+    },
     "camara-deputado-160508": {
       "name": "Afonso Florence",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160508.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160508/historico"
     },
     "camara-deputado-160512": {
-      "name": "Aureo Ribeiro",
+      "name": "Aureo",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160512.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512/historico"
     },
@@ -529,6 +554,11 @@
       "name": "Weliton Prado",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160518/historico"
+    },
+    "camara-deputado-160527": {
+      "name": "Aguinaldo Ribeiro",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/160527.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160527/historico"
     },
     "camara-deputado-160535": {
       "name": "Marcon",
@@ -544,6 +574,11 @@
       "name": "Jonas Donizette",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160548.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160548/historico"
+    },
+    "camara-deputado-160553": {
+      "name": "Antonio Brito",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/160553.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160553/historico"
     },
     "camara-deputado-160556": {
       "name": "Padre João",
@@ -575,6 +610,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160598.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160598/historico"
     },
+    "camara-deputado-160599": {
+      "name": "Dimas Fabiano",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/160599.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160599/historico"
+    },
     "camara-deputado-160601": {
       "name": "Pr. Marco Feliciano",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160601.jpg",
@@ -600,6 +640,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160629.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160629/historico"
     },
+    "camara-deputado-160632": {
+      "name": "Zé Silva",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/160632.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160632/historico"
+    },
     "camara-deputado-160635": {
       "name": "Ruy Carneiro",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160635.jpg",
@@ -614,6 +659,11 @@
       "name": "Pastor Eurico",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/160642.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160642/historico"
+    },
+    "camara-deputado-160665": {
+      "name": "Augusto Coutinho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/160665.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/160665/historico"
     },
     "camara-deputado-160666": {
       "name": "Félix Mendonça Júnior",
@@ -645,10 +695,20 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/162067.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/162067/historico"
     },
+    "camara-deputado-162332": {
+      "name": "Luiz Nishimori",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/162332.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/162332/historico"
+    },
     "camara-deputado-163321": {
       "name": "Ronaldo Nogueira",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/163321.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/163321/historico"
+    },
+    "camara-deputado-164360": {
+      "name": "Carmen Zanotto",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/164360.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/164360/historico"
     },
     "camara-deputado-165470": {
       "name": "Rodrigo Valadares",
@@ -685,10 +745,25 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178844.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178844/historico"
     },
+    "camara-deputado-178854": {
+      "name": "Elmar Nascimento",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178854.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178854/historico"
+    },
     "camara-deputado-178857": {
       "name": "Jorge Solla",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178857.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178857/historico"
+    },
+    "camara-deputado-178858": {
+      "name": "Mário Negromonte Jr.",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178858.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178858/historico"
+    },
+    "camara-deputado-178860": {
+      "name": "Paulo Azi",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178860.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178860/historico"
     },
     "camara-deputado-178866": {
       "name": "Luizianne Lins",
@@ -704,6 +779,11 @@
       "name": "Helder Salomão",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178873.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178873/historico"
+    },
+    "camara-deputado-178876": {
+      "name": "Célio Silveira",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178876.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178876/historico"
     },
     "camara-deputado-178882": {
       "name": "André Fufuca",
@@ -740,6 +820,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178909.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178909/historico"
     },
+    "camara-deputado-178910": {
+      "name": "Joaquim Passarinho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178910.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178910/historico"
+    },
     "camara-deputado-178927": {
       "name": "Aliel Machado",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
@@ -765,10 +850,20 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178937.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178937/historico"
     },
+    "camara-deputado-178946": {
+      "name": "Soraya Santos",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178946.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946/historico"
+    },
     "camara-deputado-178947": {
       "name": "Sóstenes Cavalcante",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178947.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178947/historico"
+    },
+    "camara-deputado-178954": {
+      "name": "Lucio Mosquini",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178954.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178954/historico"
     },
     "camara-deputado-178962": {
       "name": "Carlos Gomes",
@@ -799,6 +894,11 @@
       "name": "Baleia Rossi",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178975/historico"
+    },
+    "camara-deputado-178985": {
+      "name": "Miguel Lombardi",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178985.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178985/historico"
     },
     "camara-deputado-178986": {
       "name": "Nilto Tatto",
@@ -955,6 +1055,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204395.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204395/historico"
     },
+    "camara-deputado-204396": {
+      "name": "Vermelho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204396.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204396/historico"
+    },
     "camara-deputado-204407": {
       "name": "Fernanda Melchionna",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204407.jpg",
@@ -994,6 +1099,11 @@
       "name": "André Ferreira",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204423.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204423/historico"
+    },
+    "camara-deputado-204425": {
+      "name": "Silvio Costa Filho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204425.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204425/historico"
     },
     "camara-deputado-204426": {
       "name": "Carlos Veras",
@@ -1110,6 +1220,16 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204495.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204495/historico"
     },
+    "camara-deputado-204496": {
+      "name": "Celso Sabino",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204496.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204496/historico"
+    },
+    "camara-deputado-204497": {
+      "name": "Júnior Ferrari",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204497.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204497/historico"
+    },
     "camara-deputado-204498": {
       "name": "Olival Marques",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204498.jpg",
@@ -1119,6 +1239,16 @@
       "name": "Alencar Santana",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204501.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204501/historico"
+    },
+    "camara-deputado-204504": {
+      "name": "Cezinha de Madureira",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204504.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204504/historico"
+    },
+    "camara-deputado-204508": {
+      "name": "Igor Timo",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204508.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204508/historico"
     },
     "camara-deputado-204511": {
       "name": "David Soares",
@@ -1170,6 +1300,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204536.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536/historico"
     },
+    "camara-deputado-204540": {
+      "name": "Maria Rosas",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204540.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540/historico"
+    },
     "camara-deputado-204541": {
       "name": "Eduardo Bismarck",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204541.jpg",
@@ -1185,6 +1320,16 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204550.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204550/historico"
     },
+    "camara-deputado-204553": {
+      "name": "Pastor Sargento Isidório",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204553/historico"
+    },
+    "camara-deputado-204557": {
+      "name": "Sidney Leite",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204557.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557/historico"
+    },
     "camara-deputado-204559": {
       "name": "Zé Neto",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204559.jpg",
@@ -1199,6 +1344,11 @@
       "name": "Raimundo Costa",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204567.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204567/historico"
+    },
+    "camara-deputado-204570": {
+      "name": "Pastor Gil",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204570.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204570/historico"
     },
     "camara-deputado-204572": {
       "name": "Capitão Alberto Neto",
@@ -1245,6 +1395,16 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/218086.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/218086/historico"
     },
+    "camara-deputado-219585": {
+      "name": "Marco Brasil",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/219585.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/219585/historico"
+    },
+    "camara-deputado-220008": {
+      "name": "Eliza Virgínia",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220008.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220008/historico"
+    },
     "camara-deputado-220527": {
       "name": "Jack Rocha",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg",
@@ -1290,6 +1450,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220537.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220537/historico"
     },
+    "camara-deputado-220538": {
+      "name": "Albuquerque",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220538.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220538/historico"
+    },
     "camara-deputado-220539": {
       "name": "Defensor Stélio Dener",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220539.jpg",
@@ -1315,15 +1480,30 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220545.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220545/historico"
     },
+    "camara-deputado-220547": {
+      "name": "Marcos Pollon",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220547.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220547/historico"
+    },
     "camara-deputado-220548": {
       "name": "Camila Jara",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220548/historico"
     },
+    "camara-deputado-220549": {
+      "name": "Any Ortiz",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220549.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220549/historico"
+    },
     "camara-deputado-220550": {
       "name": "Mauricio Marcon",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220550.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220550/historico"
+    },
+    "camara-deputado-220551": {
+      "name": "Franciane Bayer",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220551.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220551/historico"
     },
     "camara-deputado-220553": {
       "name": "Denise Pessôa",
@@ -1395,6 +1575,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220570.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220570/historico"
     },
+    "camara-deputado-220571": {
+      "name": "Daniel Agrobom",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220571.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571/historico"
+    },
     "camara-deputado-220572": {
       "name": "Marussa Boldrin",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220572.jpg",
@@ -1404,6 +1589,11 @@
       "name": "Dorinaldo Malafaia",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220573/historico"
+    },
+    "camara-deputado-220575": {
+      "name": "Sonize Barbosa",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220575.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220575/historico"
     },
     "camara-deputado-220577": {
       "name": "Augusto Puppio",
@@ -1434,6 +1624,11 @@
       "name": "Daniel Barbosa",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220582.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220582/historico"
+    },
+    "camara-deputado-220583": {
+      "name": "Delegado Fabio Costa",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220583.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220583/historico"
     },
     "camara-deputado-220584": {
       "name": "Murilo Galdino",
@@ -1535,6 +1730,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220608.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220608/historico"
     },
+    "camara-deputado-220610": {
+      "name": "Dr. Fernando Máximo",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220610.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220610/historico"
+    },
     "camara-deputado-220611": {
       "name": "General Pazuello",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220611.jpg",
@@ -1610,6 +1810,16 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220633.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220633/historico"
     },
+    "camara-deputado-220635": {
+      "name": "Bruno Ganem",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220635.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220635/historico"
+    },
+    "camara-deputado-220637": {
+      "name": "Marina Silva",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220637.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220637/historico"
+    },
     "camara-deputado-220638": {
       "name": "Antonio Carlos Rodrigues",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220638.jpg",
@@ -1635,6 +1845,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220643.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220643/historico"
     },
+    "camara-deputado-220644": {
+      "name": "Rosangela Moro",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220644.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220644/historico"
+    },
     "camara-deputado-220645": {
       "name": "Erika Hilton",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220645.jpg",
@@ -1649,6 +1864,11 @@
       "name": "Marangoni",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220648.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648/historico"
+    },
+    "camara-deputado-220649": {
+      "name": "Delegado da Cunha",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220649.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220649/historico"
     },
     "camara-deputado-220650": {
       "name": "Paulo Alexandre Barbosa",
@@ -1790,6 +2010,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220691.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220691/historico"
     },
+    "camara-deputado-220693": {
+      "name": "Roberta Roma",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220693.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220693/historico"
+    },
     "camara-deputado-220694": {
       "name": "Ricardo Maia",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220694.jpg",
@@ -1810,10 +2035,25 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220697.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220697/historico"
     },
+    "camara-deputado-220698": {
+      "name": "Beto Preto",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220698.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220698/historico"
+    },
+    "camara-deputado-220699": {
+      "name": "Castro Neto",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220699.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220699/historico"
+    },
     "camara-deputado-220700": {
       "name": "Florentino Neto",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220700.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220700/historico"
+    },
+    "camara-deputado-220701": {
+      "name": "Delegado Matheus Laiola",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701/historico"
     },
     "camara-deputado-220702": {
       "name": "Geraldo Mendes",
@@ -1885,6 +2125,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/222142.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/222142/historico"
     },
+    "camara-deputado-223128": {
+      "name": "Rodrigo Estacho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/223128.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/223128/historico"
+    },
     "camara-deputado-224117": {
       "name": "Gabriel Mota",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/224117.jpg",
@@ -1900,8 +2145,13 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/225386.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/225386/historico"
     },
+    "camara-deputado-226179": {
+      "name": "Gisela Simona",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/226179.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/226179/historico"
+    },
     "camara-deputado-226708": {
-      "name": "Dr. Allan Garcês",
+      "name": "Allan Garcês",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/226708.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/226708/historico"
     },
@@ -1929,6 +2179,11 @@
       "name": "Douglas Viegas",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/227433.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/227433/historico"
+    },
+    "camara-deputado-227660": {
+      "name": "Nitinho",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/227660.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/227660/historico"
     },
     "camara-deputado-228272": {
       "name": "Délio Pinheiro",
@@ -1984,6 +2239,11 @@
       "name": "Fausto Pinato",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/66828.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/66828/historico"
+    },
+    "camara-deputado-68720": {
+      "name": "Fábio Henrique",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/68720.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/68720/historico"
     },
     "camara-deputado-69871": {
       "name": "Bacelar",
@@ -2455,6 +2715,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74090.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74090/historico"
     },
+    "camara-deputado-74095": {
+      "name": "Pauderney Avelino",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/74095.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74095/historico"
+    },
     "camara-deputado-74103": {
       "name": "Ariosto Holanda",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74103.jpg",
@@ -2639,6 +2904,11 @@
       "name": "Vieira Reis",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74259.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74259/historico"
+    },
+    "camara-deputado-74262": {
+      "name": "Carlos Sampaio",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/74262.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74262/historico"
     },
     "camara-deputado-74264": {
       "name": "Devanir Ribeiro",
@@ -3020,6 +3290,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74528.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74528/historico"
     },
+    "camara-deputado-74537": {
+      "name": "Claudio Cajado",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/74537.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74537/historico"
+    },
     "camara-deputado-74542": {
       "name": "Félix Mendonça",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74542.jpg",
@@ -3034,6 +3309,11 @@
       "name": "Jorge Khoury",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74552.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74552/historico"
+    },
+    "camara-deputado-74554": {
+      "name": "José Rocha",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/74554.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74554/historico"
     },
     "camara-deputado-74558": {
       "name": "Givaldo Carimbão",
@@ -3069,6 +3349,11 @@
       "name": "José Militão",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/74584.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74584/historico"
+    },
+    "camara-deputado-74585": {
+      "name": "Lincoln Portela",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/74585.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/74585/historico"
     },
     "camara-deputado-74586": {
       "name": "Maria do Carmo Lara",
@@ -3259,6 +3544,11 @@
       "name": "Cobalchini",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/98148.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/98148/historico"
+    },
+    "camara-deputado-98615": {
+      "name": "Ismael",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/98615.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/98615/historico"
     },
     "senado-parlamentar-1173": {
       "name": "Wellington Fagundes",
