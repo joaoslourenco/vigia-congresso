@@ -730,6 +730,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/171786.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/171786/historico"
     },
+    "camara-deputado-178829": {
+      "name": "Capitão Augusto",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/178829.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/178829/historico"
+    },
     "camara-deputado-178835": {
       "name": "Afonso Motta",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/178835.jpg",

@@ -5534,7 +5534,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2466394",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466394",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -5543,7 +5543,7 @@
           "description": "Retirado de pauta, por acordo, a pedido da Relatora."
         }
       ],
-      "collectedAt": "2026-12-02T14:11:24.063Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "summary": "A proposta altera as Leis nº 7.827, de 27 de setembro de 1989, nº 5.122, de 28 de setembro de 1966, nº 1.649, de 19 de julho de 1952, nº 4.595, de 31 de dezembro de 1964, nº 1.628, de 20 de setembro de 1952, e as Leis Complementares nº 124, de 3 de janeiro de 2007, nº 125, de 3 de janeiro de 2007, e nº 129, de 8 de janeiro de 2009, a fim de regulamentar a formulação das programações regionais do Fundo Constitucional de Financiamento do Norte - FNO, do Fundo Constitucional de Financiamento do Nordeste - FNE e do Fundo Constitucional de Financiamento do Centro-Oeste - FCO, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -5616,7 +5616,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2481262",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2481262",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -5629,7 +5629,7 @@
           "description": "Parecer do Relator, Dep. Felipe Francischini (PODE-PR), pela admissibilidade."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "summary": "A proposta busca estabelecer a competência privativa da União para legislar sobre transporte de valores, defesa cibernética, funcionamento e segurança das instituições financeiras e normas de segurança cibernética aplicáveis à prestação de serviços públicos e para fixar a competência comum dos entes federados para zelar pela segurança cibernética dos serviços públicos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10118,6 +10118,10 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-03",
+          "description": "Remessa do Ofício nº 887/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado."
+        },
+        {
           "date": "2026-11-25",
           "description": "Recebido o Ofício nº 967/2026-CC-PR que encaminha a Mensagem nº 890, de 2026."
         },
@@ -10328,25 +10332,9 @@
         {
           "date": "2026-11-23",
           "description": "Às Comissões deFinanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD)."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Apresentação do PLP n. 299/2026 (Projeto de Lei Complementar), pelo Senado Federal, que \"Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.  \"."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Designado Relator, Dep. Mauro Benevides Filho (UNIÃO-CE)."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Mauro Benevides Filho (UNIÃO/CE)."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Apresentação do REQ n. 4504/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Paulo Pimenta (PT/RS -Fdr PT-PCdoB-PV) e outros, que \"Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei Complementar nº 299, de 2026\"."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "summary": "A proposta busca conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10731,7 +10719,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2657784",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2657784",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10740,7 +10728,7 @@
           "description": "Apresentação do PLP n. 316/2026 (Projeto de Lei Complementar), pelos Deputado Lindbergh Farias (PT/RJ -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas\"."
         }
       ],
-      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "summary": "A proposta busca excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas. Contingenciamento é o bloqueio temporário de despesas previstas no orçamento. Resultado primário é a diferença entre receitas e despesas do governo, sem considerar os juros da dívida.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -15319,6 +15307,14 @@
           "description": "Apresentação do REQ n. 4614/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Yury Bruno (MDB/CE), que \"Requer a inclusão na Ordem do Dia da Proposta de Emenda à Constituição n.º 82, de 2007\"."
         },
         {
+          "date": "2026-12-03",
+          "description": "Apresentação do REQ n. 4621/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Adriano do Baldy (PP/GO), que \"Requer a inclusão na Ordem do dia da Proposta de Emenda à Constituição 82 de 2007 que acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal\"."
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Apresentação do REQ n. 4623/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Isnaldo Bulhões Jr. (MDB/AL), que \"Requeremos, nos termos do art. 114, inciso XIV, do Regimento Interno da Câmara dos Deputados, a INCLUSÃO NA ORDEM DO DIA, a Proposta de Emenda à Constituição nº 82 de 2007, que acrescenta os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal para atribuir autonomia funcional e prerrogativas aos membros da Defensoria Pública, Advocacia da União, Procuradoria da Fazenda Nacional, Procuradoria Geral Federal, Procuradoria das autarquias e às Procuradorias dos Estados, do Distrito Federal e dos Municípios\"."
+        },
+        {
           "date": "2026-12-02",
           "description": "Apresentação do REQ n. 4608/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Rodrigo Gambale (PODE/SP), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
         },
@@ -15337,13 +15333,9 @@
         {
           "date": "2026-11-24",
           "description": "Apresentação do REQ n. 4525/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Sóstenes Cavalcante (PL/RJ), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Apresentação do REQ n. 4503/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Júlio Cesar (PSD/PI), que \"Requer a inclusão na Ordem do dia da Proposta de Emenda à Constituição 82 de 2007 que acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal\"."
         }
       ],
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -17059,6 +17051,10 @@
       "stage": "INCLUÍDA EM ORDEM DO DIA",
       "history": [
         {
+          "date": "2026-12-04",
+          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 08/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)"
+        },
+        {
           "date": "2026-12-03",
           "description": "Recebido Relatório do Senador Styvenson Valentim."
         },
@@ -17083,7 +17079,7 @@
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-12-03T18:32:05.357Z",
+      "collectedAt": "2026-12-04T23:35:06.348Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -18867,23 +18863,19 @@
       "stage": "TRANSFORMADA EM NORMA JURÍDICA",
       "history": [
         {
+          "date": "2026-12-04",
+          "description": "Encaminhado à publicação o Ofício da Câmara dos Deputados nº 887, de 2026, na origem, que comunica a restituição do autógrafo do Projeto de Lei Complementar nº 299, de 2026, sancionado e convertido na Lei Complementar nº 239, de 2026. \nA matéria vai ao Arquivo. "
+        },
+        {
           "date": "2026-11-24",
           "description": "Encaminhado à publicação o Ofício da Câmara dos Deputados nº 868, de 2026, na origem, que comunica o envio à sanção do Projeto de Lei Complementar nº 299, de 2026.  \nA matéria vai à Secretaria de Expediente. "
         },
         {
           "date": "2026-11-24",
           "description": "(PR) PRESIDÊNCIA DA REPÚBLICA.\nSANCIONADA. LEI COMPLEMENTAR 239 DE 2026.\nDOUE (Diário Oficial da União - Edição Extra) - 24/11/2026 - Seção I - págs. 1 e 2.\nSancionada em 24/11/2026."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Anexado o texto revisado."
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Remetido Ofício SF nº 1503, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, encaminhando autógrafo do projeto para revisão, nos termos do art. 65 da Constituição Federal. \n\n"
         }
       ],
-      "collectedAt": "2026-12-03T18:32:05.357Z",
+      "collectedAt": "2026-12-04T23:35:06.348Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dar ao governo federal novas ferramentas de gestão para preservar a estabilidade da economia e favorecer o desenvolvimento social e econômico. Governo federal, aqui, é o Poder Executivo, responsável pela administração do país. A ementa não descreve quais ferramentas seriam criadas nem como seriam usadas; esses limites precisam ser conferidos no texto completo.",
@@ -19398,13 +19390,9 @@
         {
           "date": "2026-11-30",
           "description": "A presente matéria vai à análise da CAE. "
-        },
-        {
-          "date": "2026-11-19",
-          "description": "Autuado o Projeto de Lei Complementar nº 313/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-02T14:12:25.165Z",
+      "collectedAt": "2026-12-04T23:35:06.348Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar a União a postergar por doze meses adicionais a suspensão do pagamento da dívida devida pelos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, e faz os devidos ajustes na Lei Complementar nº 212, de 2024, que instituiu o Programa de Pleno Pagamento de Dívidas dos Estados (Propag).",
@@ -19887,10 +19875,10 @@
       "occurredAt": "2026-11-25T12:44",
       "kind": "Tramitação",
       "description": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Rodrigo Rollemberg (PSB/DF).",
-      "stage": "Aguardando Envio ao Senado Federal",
+      "stage": "Aguardando Autógrafos na Mesa",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2341099/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141533",
       "vote": null
@@ -19947,10 +19935,10 @@
       "occurredAt": "2026-11-25T18:16",
       "kind": "Tramitação",
       "description": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pelo Deputado Felipe Francischini (PODE/PR).",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2481262/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "vote": null
@@ -19962,10 +19950,10 @@
       "occurredAt": "2026-11-25T18:17",
       "kind": "Tramitação",
       "description": "Parecer do Relator, Dep. Felipe Francischini (PODE-PR), pela admissibilidade.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2481262/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "vote": null
@@ -20322,10 +20310,10 @@
       "occurredAt": "2026-11-24T18:58",
       "kind": "Tramitação",
       "description": "Recebimento pelo(a) CFT.",
-      "stage": "Aguardando Envio ao Senado Federal",
+      "stage": "Aguardando Autógrafos na Mesa",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2341099/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141533",
       "vote": null
@@ -20337,10 +20325,10 @@
       "occurredAt": "2026-11-24T14:00",
       "kind": "Tramitação",
       "description": "Retirado de pauta, por acordo, a pedido da Relatora.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-26T00:42:57.348Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466394/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "vote": null
@@ -21342,10 +21330,10 @@
       "occurredAt": "2026-11-23T14:18",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 316/2026 (Projeto de Lei Complementar), pelos Deputado Lindbergh Farias (PT/RJ -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-01T07:20:12.083Z",
+      "collectedAt": "2026-12-04T23:33:52.170Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2657784/tramitacoes",
       "rapporteurId": null,
       "vote": null
