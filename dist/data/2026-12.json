@@ -32,6 +32,13 @@
         "senado": "partial"
       },
       "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
+    },
+    "2026-12-07": {
+      "status": "partial",
+      "sources": {
+        "camara": "partial"
+      },
+      "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
     }
   },
   "proposals": [
@@ -86,10 +93,6 @@
         },
         {
           "date": "2026-12-02",
-          "description": "Parecer do Relator, Dep. Mendonça Filho (PL/PE), pela aprovação da Proposta de Emenda à Constituição n°32/2015 e das PEC n°s 8/2026 e 9/2026, apensadas, na forma do Substitutivo apresentado."
-        },
-        {
-          "date": "2026-12-02",
           "description": "Votação do Requerimento para Votação Nominal do Requerimento de Retirada de Pauta da PEC 32/2015, de autoria da Deputada Juliana Cardoso."
         },
         {
@@ -126,6 +129,10 @@
         },
         {
           "date": "2026-12-02",
+          "description": "Parecer do Relator, Dep. Mendonça Filho (PL/PE), pela aprovação da Proposta de Emenda à Constituição n°32/2015 e das PEC n°s 8/2026 e 9/2026, apensadas, na forma do Substitutivo apresentado."
+        },
+        {
+          "date": "2026-12-02",
           "description": "Apresentação do PRL n. 1 PEC03215 (Parecer do Relator), pelo Deputado Mendonça Filho (PL/PE)."
         },
         {
@@ -137,12 +144,53 @@
           "description": "Apresentação do REQ n. 65/2026 (Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer a realização de diligências externas em unidades dos sistemas prisional e socioeducativo e em órgãos do sistema de justiça de diferentes unidades da federação, para instruir a apreciação da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\"."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca estabelecer a plena maioridade civil e penal aos dezesseis anos de idade.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "6377444ec3102e1c2a64cd081edf9ba15af8ca4d6707ae395b1a1e9b1208648a",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2241832",
+      "officialMatterId": "2241832",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 42,
+      "year": 2020,
+      "presentedAt": "2020-03-24",
+      "officialSummary": "Altera a Lei nº 5.172, de 25 de outubro de 1966, de modo a definir como confiscatória a exigência, de pessoas de baixa renda, de tributos sobre o consumo, em patamar superior a 50% dos apurados segundo as regras gerais aplicáveis.",
+      "authors": [
+        {
+          "id": "camara-deputado-141470",
+          "name": "José Guimarães",
+          "party": "PT",
+          "state": "CE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/141470.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2241832",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2241832",
+      "stage": "Aguardando Análise de Parecer",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "description": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV)."
+        }
+      ],
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "summary": "A proposta altera a Lei nº 5.172, de 25 de outubro de 1966, de modo a definir como confiscatória a exigência, de pessoas de baixa renda, de tributos sobre o consumo, em patamar superior a 50% dos apurados segundo as regras gerais aplicáveis.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "60a37900a8594f1cd494b86882fd44ff9fe842fd9be8c26d7fc3fb2966776a0c"
     },
     {
       "id": "camara-proposicao-2307351",
@@ -4724,6 +4772,51 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2466394",
+      "officialMatterId": "2466394",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 176,
+      "year": 2024,
+      "presentedAt": "2024-10-31",
+      "officialSummary": "Altera as Leis nº 7.827, de 27 de setembro de 1989, nº 5.122, de 28 de setembro de 1966, nº 1.649, de 19 de julho de 1952, nº 4.595, de 31 de dezembro de 1964, nº 1.628, de 20 de setembro de 1952, e as Leis Complementares nº 124, de 3 de janeiro de 2007, nº 125, de 3 de janeiro de 2007, e nº 129, de 8 de janeiro de 2009, a fim de regulamentar a formulação das programações regionais do Fundo Constitucional de Financiamento do Norte - FNO, do Fundo Constitucional de Financiamento do Nordeste - FNE e do Fundo Constitucional de Financiamento do Centro-Oeste - FCO, e dá outras providências.",
+      "authors": [
+        {
+          "id": "camara-deputado-178986",
+          "name": "Nilto Tatto",
+          "party": "PT",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178986.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2466394",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466394",
+      "stage": "Aguardando Designação de Relator(a)",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-03",
+          "description": "Recebido sem manifestação."
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Retirado de pauta, por acordo, a pedido da Relatora."
+        }
+      ],
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "summary": "A proposta altera as Leis nº 7.827, de 27 de setembro de 1989, nº 5.122, de 28 de setembro de 1966, nº 1.649, de 19 de julho de 1952, nº 4.595, de 31 de dezembro de 1964, nº 1.628, de 20 de setembro de 1952, e as Leis Complementares nº 124, de 3 de janeiro de 2007, nº 125, de 3 de janeiro de 2007, e nº 129, de 8 de janeiro de 2009, a fim de regulamentar a formulação das programações regionais do Fundo Constitucional de Financiamento do Norte - FNO, do Fundo Constitucional de Financiamento do Nordeste - FNE e do Fundo Constitucional de Financiamento do Centro-Oeste - FCO, e dá outras providências.",
+      "summaryMethod": "rules",
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "c2e43189d311581c61d1084a4e45b5f46bbd5c099fc3c378f10fe780ddfcf15d",
+      "aiSummary": false
+    },
+    {
       "id": "camara-proposicao-2483155",
       "officialMatterId": "2483155",
       "house": "Câmara",
@@ -4896,6 +4989,104 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "36f0dc3300cfdc3727d8b588705c6996aaa1b220533bcf2f070c19546fe5a54c",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2518140",
+      "officialMatterId": "2518140",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 127,
+      "year": 2025,
+      "presentedAt": "2025-05-28",
+      "officialSummary": "Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, para instituir critérios suplementares de financiamento às ações e serviços públicos de saúde destinados às regiões de fronteira internacional.",
+      "authors": [
+        {
+          "id": "camara-deputado-220684",
+          "name": "Tião Medeiros",
+          "party": "PP",
+          "state": "PR",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220684.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2518140",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2518140",
+      "stage": "Aguardando Designação de Relator(a)",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "description": "Devolvida à Relatora, Dep. Silvia Cristina (PP-RO)."
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Devolvida pelo Relator sem Manifestação."
+        }
+      ],
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "summary": "A proposta busca instituir critérios suplementares de financiamento às ações e serviços públicos de saúde destinados às regiões de fronteira internacional.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "dd67cab2e8039cdc5effcd68a16533a08161f5e2056539814dc2eddfab42b783"
+    },
+    {
+      "id": "camara-proposicao-2580259",
+      "officialMatterId": "2580259",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 230,
+      "year": 2025,
+      "presentedAt": "2025-11-03",
+      "officialSummary": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+      "authors": [
+        {
+          "id": "camara-deputado-178886",
+          "name": "Juscelino Filho",
+          "party": "UNIÃO",
+          "state": "MA",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2025-04-09T12:14",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178886.jpg"
+        },
+        {
+          "id": "camara-deputado-204410",
+          "name": "Luisa Canziani",
+          "party": "PSD",
+          "state": "PR",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 2,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204410.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2580259",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580259",
+      "stage": "Transformado em Norma Jurídica",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-04",
+          "description": "Transformado na Lei Complementar 240/2026. DOU 07/12/2026 PÁG 05 COL 01. Vetado parcialmente. MSC-PE 934/26. Razões do veto: DOU 07/12/2026 PÁG 12 COL 01."
+        }
+      ],
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "summary": "A proposta busca vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "b989bd0e5bf93fe811299164aae3808305673d571831c84ba561bf2ad6abdcb9"
     },
     {
       "id": "camara-proposicao-2623565",
@@ -7183,16 +7374,20 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2631190",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631190",
-      "stage": "Aguardando Encaminhamento",
+      "stage": null,
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-07",
+          "description": "Parecer recebido para publicação."
+        },
         {
           "date": "2026-12-02",
           "description": "Aprovado o Parecer."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7259,193 +7454,9 @@
         {
           "date": "2026-11-24",
           "description": "Remessa do Ofício nº 868/2026/PS-GSE ao Senado Federal, comunicando envio à sanção."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 24/11/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4504/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Aprovado o requerimento nº 4504/2026, Do Sr. Paulo Pimenta e outros, que solicita urgência (art. 155) para o PLP 299/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Discussão em turno único."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Aprovado o requerimento nº 4504/2026, Do Sr. Paulo Pimenta e outros, que solicita urgência (art. 155) para o PLP 299/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4504/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4504/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Aprovado o requerimento nº 4504/2026, Do Sr. Paulo Pimenta e outros, que solicita urgência (art. 155) para o PLP 299/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Parecer proferido em Plenário pelo Relator Dep. Mauro Benevides Filho (UNIÃO/CE) pela:• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do PLP nº 299, de 2026; e, no mérito, por sua aprovação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do PLP nº 299, de 2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminharam a Votação: os Deputados Marcel van Hattem (NOVO/RS) e Pedro Uczai (PT/SC)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Rejeitado o Requerimento. Sim: 127; Não: 347; Abstenção: 7; Total: 481."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Discutiram a Matéria: os Deputados Merlong Solano (PT/PI), Tarcísio Motta (PSOL/RJ), Alencar Santana (PT/SP), Carlos Jordy (PL/RJ), Jandira Feghali (PCdoB/RJ), Chico Alencar (PSOL/RJ), Hildo Rocha (MDB/MA), Glauber Braga (PSOL/RJ), Bohn Gass (PT/RS), Lindbergh Farias (PT/RJ), Rogério Correia (PT/MG) e Sâmia Bomfim (PSOL/SP)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do Requerimento dos Srs. Líderes que solicita o encerramento da discussão e do encaminhamento da votação."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Aprovado o Requerimento."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encerrados a discussão e o encaminhamento da votação."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 90."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Mauro Benevides Filho (UNIÃO/CE) pela:• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela sua rejeição.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação em turno único."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Aprovado o Projeto de Lei Complementar nº 299, de 2026, ressalvados os destaques. Sim: 353; Não: 128; Abstenção: 5; Total: 486."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação das Emendas de Plenário, com parecer pela rejeição."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Rejeitadas as Emendas de Plenário. Sim: 129; Não: 319; Abstenção: 4; Total: 452."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do §5° do Art. 5° da Lei Complementar n° 200 de 2023, que consta do Art 1°, apresentado ao PLP 299/2026 (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminharam a Votação: os Deputados Fernanda Melchionna (PSOL/RS) e Reginaldo Lopes (PT/MG)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Mantido o texto. Sim: 413; Não: 29; Total: 442."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do DTQ 9 (PL): Destaque de Emenda de Plenário nº 23, apresentada ao PLP 299/2026 (161, II)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminhou a Votação o Deputado Nikolas Ferreira (PL/MG)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Rejeitada a Emenda de Plenário nº 23. Sim: 146; Não: 315; Abstenção: 1; Total: 462."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do DTQ 7 (PL): Destaque de Emenda de Plenário nº 38, apresentada ao PLP 299/2026 (161, II)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminharam a Votação: os Deputados Mauricio Marcon (PL/RS) e Carlos Zarattini (PT/SP)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Rejeitada a Emenda de Plenário nº 38. Sim: 172; Não: 282; Abstenção: 2; Total: 456."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do DTQ 4 (AVANTE): Destaque para Votação em Separado do art. 6º-F, que consta no art. 1º do PLP 299/2026 (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminharam a Votação: os Deputados Sargento Gonçalves (PL/RN) e Paulo Pimenta (PT/RS)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Mantido o texto. Sim: 333; Não: 138; Abstenção: 1; Total: 472."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do DTQ 8 (PL): Destaque para Votação em Separado do art. 2º do Projeto de Lei Complementar nº 299, de 2026, com vistas à sua supressão (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminharam a Votação: os Deputados Cabo Gilberto Silva (PL/PB) e Carlos Zarattini (PT/SP)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Mantido o texto. Sim: 310; Não: 132; Total: 442."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Votação do DTQ 10 (PL): Destaque para Votação em Separado do art. 6º do Projeto de Lei Complementar nº 299, de 2026, com vistas à sua supressão, apresentado ao PLP 299/2026 (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Encaminhou a Votação o Deputado Cabo Gilberto Silva (PL/PB)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Mantido o texto. Sim: 319; Não: 127; Abstenção: 1; Total: 447."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Retirado o DTQ 2 (AVANTE): Destaque para Votação em Separado do(a) Art. 6º-F, apresentado ao PLP 299/2026 (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Retirado o DTQ 3 (NOVO): Destaque para Votação em Separado do(a) Art. 6-F, apresentado ao PLP 299/2026 (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Prejudicado o DTQ 5 (NOVO): Destaque para Votação em Separado do art. 6º-F, que consta no art. 1º do PLP 299/2026 (161, I)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Retirado o DTQ 6 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque de Emenda de Plenário nº 14, apresentada ao PLP 299/2026. (161, II)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Fica dispensada a Redação Final, nos termos do inciso III do § 2º do art. 195 do RICD."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "A matéria vai à Sanção (PLP 299/2026)."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Às Comissões deFinanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD)."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7488,17 +7499,9 @@
         {
           "date": "2026-12-02",
           "description": "Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Apresentação do PLP n. 317/2026 (Projeto de Lei Complementar), pela Deputada Dani Cunha (PL/RJ), que \"Altera a Lei Complementar n.º 116, de 31 de julho de 2003, e a Lei Complementar n.º 214, de 16 de janeiro de 2025, para explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS\"."
-        },
-        {
-          "date": "2026-11-23",
-          "description": "Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Lei Complementar nº 317/2026\"."
         }
       ],
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7583,7 +7586,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2660937",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660937",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7592,7 +7595,7 @@
           "description": "Apresentação do PLP n. 325/2026 (Projeto de Lei Complementar), pelo Deputado Pedro Lupion (REPUBLIC/PR), que \"Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025\"."
         }
       ],
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7648,7 +7651,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2661127",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661127",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7661,7 +7664,7 @@
           "description": "Apresentação do PLP n. 328/2026 (Projeto de Lei Complementar), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas públicas sociais, culturais, esportivas e de saúde das reduções lineares previstas na legislação.\"."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas públicas sociais, culturais, esportivas e de saúde das reduções lineares previstas na legislação.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7717,7 +7720,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2661285",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7734,7 +7737,7 @@
           "description": "Apresentação do REQ n. 4606/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Requer regime de urgência para apreciação do Projeto de Lei Complementar nº 329, de 2026\"."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7778,7 +7781,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662080",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662080",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7787,7 +7790,7 @@
           "description": "Apresentação do PLP n. 330/2026 (Projeto de Lei Complementar), pelos Deputados Arnaldo Jardim (CIDADANIA/SP) e Sergio Souza MDB       , que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito\"."
         }
       ],
-      "collectedAt": "2026-12-05T22:52:02.148Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca manutenção do adequado tratamento tributário às cooperativas de crédito.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7819,7 +7822,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662103",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662103",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7828,7 +7831,7 @@
           "description": "Apresentação do PLP n. 331/2026 (Projeto de Lei Complementar), pelo Deputado Célio Studart (PSD/CE), que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais) \"."
         }
       ],
-      "collectedAt": "2026-12-05T22:52:02.148Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais).",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7860,7 +7863,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662172",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662172",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7869,7 +7872,7 @@
           "description": "Apresentação do PLP n. 332/2026 (Projeto de Lei Complementar), pelo Deputado Bandeira de Mello (PV/RJ -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para aprimorar a transparência e a rastreabilidade das emendas parlamentares; e dá outras providências\"."
         }
       ],
-      "collectedAt": "2026-12-05T22:52:02.148Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca aprimorar a transparência e a rastreabilidade das emendas parlamentares; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7901,7 +7904,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662192",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662192",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7910,7 +7913,7 @@
           "description": "Apresentação do PLP n. 333/2026 (Projeto de Lei Complementar), pelo Deputado Capitão Augusto (PL/SP), que \"Estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências\"."
         }
       ],
-      "collectedAt": "2026-12-05T22:52:02.148Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7954,7 +7957,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662330",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662330",
-      "stage": null,
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -7963,7 +7966,7 @@
           "description": "Apresentação do PLP n. 334/2026 (Projeto de Lei Complementar), pelas Deputadas Sâmia Bomfim (PSOL/SP -Fdr PSOL-REDE) e Fernanda Melchionna PSOL      , que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio\"."
         }
       ],
-      "collectedAt": "2026-12-05T22:52:02.148Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "summary": "A proposta busca vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10218,8 +10221,12 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172719",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/8994746",
-      "stage": "PRONTA PARA A PAUTA NA COMISSÃO",
+      "stage": "INCLUÍDA NA PAUTA DA REUNIÃO",
       "history": [
+        {
+          "date": "2026-12-04",
+          "description": "Matéria constante da Pauta da 13ª Reunião da Comissão de Esporte, agendada para o dia 08/12/2026."
+        },
         {
           "date": "2026-12-02",
           "description": "Em reunião realizada em 02/12/2026, a apreciação da matéria foi adiada."
@@ -10233,7 +10240,7 @@
           "description": "Recebido o relatório do Senador Plínio Valério, pela declaração de prejudicialidade do Projeto de Lei Complementar nº 33, de 2026."
         }
       ],
-      "collectedAt": "2026-12-03T18:32:05.357Z",
+      "collectedAt": "2026-12-08T05:29:22.226Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta inclui entidades esportivas sem fins lucrativos entre as exceções à redução de benefícios tributários prevista em lei. Em termos práticos, essas entidades poderiam ficar fora do corte abrangido pela mudança. Benefícios tributários são tratamentos que reduzem ou dispensam a cobrança de tributos em determinadas situações; as condições exatas precisam ser consultadas no texto.",
@@ -10976,6 +10983,66 @@
   ],
   "events": [
     {
+      "id": "camara-tramitacao-2241832-33",
+      "proposalId": "camara-proposicao-2241832",
+      "date": "2026-12-07",
+      "occurredAt": "2026-12-07T14:36",
+      "kind": "Tramitação",
+      "description": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV).",
+      "stage": "Aguardando Análise de Parecer",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2241832/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/178887",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2518140-22",
+      "proposalId": "camara-proposicao-2518140",
+      "date": "2026-12-07",
+      "occurredAt": "2026-12-07T09:03",
+      "kind": "Tramitação",
+      "description": "Devolvida à Relatora, Dep. Silvia Cristina (PP-RO).",
+      "stage": "Aguardando Designação de Relator(a)",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2518140/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204360",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2518140-23",
+      "proposalId": "camara-proposicao-2518140",
+      "date": "2026-12-07",
+      "occurredAt": "2026-12-07T09:04",
+      "kind": "Tramitação",
+      "description": "Devolvida pelo Relator sem Manifestação.",
+      "stage": "Aguardando Designação de Relator(a)",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2518140/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204360",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2631190-24",
+      "proposalId": "camara-proposicao-2631190",
+      "date": "2026-12-07",
+      "occurredAt": "2026-12-07T13:24",
+      "kind": "Tramitação",
+      "description": "Parecer recebido para publicação.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631190/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512",
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-1228863-224",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-04",
@@ -11291,16 +11358,31 @@
       "vote": null
     },
     {
+      "id": "camara-tramitacao-2580259-40",
+      "proposalId": "camara-proposicao-2580259",
+      "date": "2026-12-04",
+      "occurredAt": "2026-12-04T00:00",
+      "kind": "Tramitação",
+      "description": "Transformado na Lei Complementar 240/2026. DOU 07/12/2026 PÁG 05 COL 01. Vetado parcialmente. MSC-PE 934/26. Razões do veto: DOU 07/12/2026 PÁG 12 COL 01.",
+      "stage": "Transformado em Norma Jurídica",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580259/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540",
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2661127-5",
       "proposalId": "camara-proposicao-2661127",
       "date": "2026-12-04",
       "occurredAt": "2026-12-04T15:34",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4629/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a apensação do Projeto de Lei Complementar nº 329, de 2026, ao Projeto de Lei Complementar nº 328, de 2026\".",
-      "stage": "Apresentação de Requerimento",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661127/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11312,10 +11394,10 @@
       "occurredAt": "2026-12-04T15:34",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4629/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a apensação do Projeto de Lei Complementar nº 329, de 2026, ao Projeto de Lei Complementar nº 328, de 2026\".",
-      "stage": "Apresentação de Requerimento",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11327,10 +11409,10 @@
       "occurredAt": "2026-12-04T08:57",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 333/2026 (Projeto de Lei Complementar), pelo Deputado Capitão Augusto (PL/SP), que \"Estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662192/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11342,10 +11424,10 @@
       "occurredAt": "2026-12-04T13:58",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 334/2026 (Projeto de Lei Complementar), pelas Deputadas Sâmia Bomfim (PSOL/SP -Fdr PSOL-REDE) e Fernanda Melchionna PSOL      , que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662330/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11392,6 +11474,21 @@
       "scheduled": false,
       "collectedAt": "2026-12-04T23:35:06.348Z",
       "source": "https://legis.senado.leg.br/dadosabertos/processo/9127383",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2336126",
+      "proposalId": "senado-processo-8994746",
+      "date": "2026-12-04",
+      "occurredAt": "2026-12-04 16:52:46",
+      "kind": "Tramitação",
+      "description": "Matéria constante da Pauta da 13ª Reunião da Comissão de Esporte, agendada para o dia 08/12/2026.",
+      "stage": "INCLUÍDA NA PAUTA DA REUNIÃO",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:29:22.226Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/8994746",
       "conflict": false,
       "vote": null
     },
@@ -11486,6 +11583,21 @@
       "vote": null
     },
     {
+      "id": "camara-tramitacao-2466394-35",
+      "proposalId": "camara-proposicao-2466394",
+      "date": "2026-12-03",
+      "occurredAt": "2026-12-03T00:00",
+      "kind": "Tramitação",
+      "description": "Recebido sem manifestação.",
+      "stage": "Aguardando Designação de Relator(a)",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466394/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2500080-355",
       "proposalId": "camara-proposicao-2500080",
       "date": "2026-12-03",
@@ -11567,10 +11679,10 @@
       "occurredAt": "2026-12-03T16:38",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 330/2026 (Projeto de Lei Complementar), pelos Deputados Arnaldo Jardim (CIDADANIA/SP) e Sergio Souza MDB       , que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662080/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11582,10 +11694,10 @@
       "occurredAt": "2026-12-03T17:06",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 331/2026 (Projeto de Lei Complementar), pelo Deputado Célio Studart (PSD/CE), que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais) \".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662103/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11597,10 +11709,10 @@
       "occurredAt": "2026-12-03T19:04",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 332/2026 (Projeto de Lei Complementar), pelo Deputado Bandeira de Mello (PV/RJ -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para aprimorar a transparência e a rastreabilidade das emendas parlamentares; e dá outras providências\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662172/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -11804,13 +11916,13 @@
       "id": "camara-tramitacao-1228863-215",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-02",
-      "occurredAt": "2026-12-02T00:00",
+      "occurredAt": "2026-12-02T14:35",
       "kind": "Tramitação",
       "description": "Parecer do Relator, Dep. Mendonça Filho (PL/PE), pela aprovação da Proposta de Emenda à Constituição n°32/2015 e das PEC n°s 8/2026 e 9/2026, apensadas, na forma do Substitutivo apresentado.",
       "stage": "Pronta para Pauta",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -12167,10 +12279,10 @@
       "occurredAt": "2026-12-02T20:42",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4611/2026 (Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia), pelas Deputada Laura Carneiro (PSD/RJ) e outros, que \"REQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional\".",
-      "stage": "Aguardando Envio ao Senado Federal",
+      "stage": "Aguardando Autógrafos na Mesa",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
       "vote": null
@@ -12257,10 +12369,10 @@
       "occurredAt": "2026-12-02T10:46",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 328/2026 (Projeto de Lei Complementar), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas públicas sociais, culturais, esportivas e de saúde das reduções lineares previstas na legislação.\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-02T14:11:24.063Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661127/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -12272,10 +12384,10 @@
       "occurredAt": "2026-12-02T15:29",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 329/2026 (Projeto de Lei Complementar), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -12287,10 +12399,10 @@
       "occurredAt": "2026-12-02T17:49",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4606/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Requer regime de urgência para apreciação do Projeto de Lei Complementar nº 329, de 2026\".",
-      "stage": "Apresentação de Requerimento",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -12497,10 +12609,10 @@
       "occurredAt": "2026-12-01T16:46",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 325/2026 (Projeto de Lei Complementar), pelo Deputado Pedro Lupion (REPUBLIC/PR), que \"Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025\".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-02T14:11:24.063Z",
+      "collectedAt": "2026-12-08T05:28:12.936Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660937/tramitacoes",
       "rapporteurId": null,
       "vote": null
