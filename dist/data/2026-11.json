@@ -5616,10 +5616,18 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2481262",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2481262",
-      "stage": "Aguardando Deliberação",
+      "stage": "Aguardando Encaminhamento",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-08",
+          "description": "Dispensada a leitura do Parecer."
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Aprovado o Parecer."
+        },
         {
           "date": "2026-11-25",
           "description": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pelo Deputado Felipe Francischini (PODE/PR)."
@@ -5629,7 +5637,7 @@
           "description": "Parecer do Relator, Dep. Felipe Francischini (PODE-PR), pela admissibilidade."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "summary": "A proposta busca estabelecer a competência privativa da União para legislar sobre transporte de valores, defesa cibernética, funcionamento e segurança das instituições financeiras e normas de segurança cibernética aplicáveis à prestação de serviços públicos e para fixar a competência comum dos entes federados para zelar pela segurança cibernética dos serviços públicos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6341,16 +6349,24 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2525081",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525081",
-      "stage": "Aguardando Parecer",
+      "stage": "Pronta para Pauta",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-07",
+          "description": "Apresentação do PRL n. 1 CFT (Parecer do Relator), pelo Deputado Kim Kataguiri (MISSÃO/SP)."
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Parecer do Relator, Dep. Kim Kataguiri (MISSÃO-SP), pela incompatibilidade e inadequação financeira e orçamentária."
+        },
         {
           "date": "2026-11-24",
           "description": "Designado Relator, Dep. Kim Kataguiri (MISSÃO-SP)."
         }
       ],
-      "collectedAt": "2026-11-27T00:50:44.045Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "summary": "A proposta busca permitir a destinação de emendas parlamentares individuais e de bancada a órgãos do Poder Judiciário.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10622,6 +10638,10 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-08",
+          "description": "Designado Relator, Dep. Luciano Vieira (PSDB-RJ)."
+        },
+        {
           "date": "2026-12-02",
           "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4517/2026."
         },
@@ -10630,7 +10650,7 @@
           "description": "Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "summary": "A proposta busca explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10790,6 +10810,10 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-08",
+          "description": "Designado Relator, Dep. Arnaldo Jardim (CIDADANIA-SP)."
+        },
+        {
           "date": "2026-12-03",
           "description": "Apresentação do REQ n. 4612/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Pedro Uczai (PT/SC -Fdr PT-PCdoB-PV) e outros, que \"Requer a urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei Complementar PLP 321/2026 que altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular\"."
         },
@@ -10806,7 +10830,7 @@
           "description": "Apresentação do PLP n. 321/2026 (Projeto de Lei Complementar), pelo Deputado Nilto Tatto (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. \"."
         }
       ],
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10920,7 +10944,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2660762",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660762",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10929,7 +10953,7 @@
           "description": "Apresentação do PLP n. 324/2026 (Projeto de Lei Complementar), pelo Deputado Carlos Gomes (REPUBLIC/RS), que \"Dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI)\"."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "summary": "A proposta dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI). CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -15111,6 +15135,14 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-08",
+          "description": "Apresentação do REQ n. 4634/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Priscila Costa (PL/CE), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Apresentação do REQ n. 4640/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Priscila Costa (PL/CE), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
+        },
+        {
           "date": "2026-12-03",
           "description": "Apresentação do REQ n. 4614/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Yury Bruno (MDB/CE), que \"Requer a inclusão na Ordem do Dia da Proposta de Emenda à Constituição n.º 82, de 2007\"."
         },
@@ -15143,7 +15175,7 @@
           "description": "Apresentação do REQ n. 4525/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Sóstenes Cavalcante (PL/RJ), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
         }
       ],
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -15768,8 +15800,12 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172719",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/8994746",
-      "stage": "INCLUÍDA NA PAUTA DA REUNIÃO",
+      "stage": "PRONTA PARA A PAUTA NA COMISSÃO",
       "history": [
+        {
+          "date": "2026-12-08",
+          "description": "Em reunião realizada em 08/12/2026, a apreciação da matéria foi adiada."
+        },
         {
           "date": "2026-12-04",
           "description": "Matéria constante da Pauta da 13ª Reunião da Comissão de Esporte, agendada para o dia 08/12/2026."
@@ -15787,7 +15823,7 @@
           "description": "Recebido o relatório do Senador Plínio Valério, pela declaração de prejudicialidade do Projeto de Lei Complementar nº 33, de 2026."
         }
       ],
-      "collectedAt": "2026-12-08T05:29:22.226Z",
+      "collectedAt": "2026-12-09T02:12:04.730Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta inclui entidades esportivas sem fins lucrativos entre as exceções à redução de benefícios tributários prevista em lei. Em termos práticos, essas entidades poderiam ficar fora do corte abrangido pela mudança. Benefícios tributários são tratamentos que reduzem ou dispensam a cobrança de tributos em determinadas situações; as condições exatas precisam ser consultadas no texto.",
@@ -16863,6 +16899,18 @@
       "stage": "INCLUÍDA EM ORDEM DO DIA",
       "history": [
         {
+          "date": "2026-12-08",
+          "description": "(Sessão Deliberativa Ordinária - semipresencial - de8 de dezembro de 2026)\nMatéria retirada da pauta desta sessão. "
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 09/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)"
+        },
+        {
           "date": "2026-12-04",
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 08/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)"
         },
@@ -16885,13 +16933,9 @@
         {
           "date": "2026-11-30",
           "description": "Transferido para a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026, devido à decretação de luto oficial no Senado Federal de 29/11/2026 a 1º/12/2026, em razão do falecimento do ex-Presidente do Senado Federal e do Congresso Nacional, o Deputado Federal Eunício Lopes de Oliveira, do Estado do Ceará, nos termos do Ato do Presidente do Senado Federal nº 20, de 2026.\n(Pendente de apresentação de requerimento de urgência.)"
-        },
-        {
-          "date": "2026-11-27",
-          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-12-04T23:35:06.348Z",
+      "collectedAt": "2026-12-09T02:12:04.730Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -19300,10 +19344,10 @@
       "occurredAt": "2026-11-30T16:51",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 324/2026 (Projeto de Lei Complementar), pelo Deputado Carlos Gomes (REPUBLIC/RS), que \"Dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI)\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660762/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -19735,10 +19779,10 @@
       "occurredAt": "2026-11-25T18:16",
       "kind": "Tramitação",
       "description": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pelo Deputado Felipe Francischini (PODE/PR).",
-      "stage": "Aguardando Deliberação",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2481262/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "vote": null
@@ -19750,10 +19794,10 @@
       "occurredAt": "2026-11-25T18:17",
       "kind": "Tramitação",
       "description": "Parecer do Relator, Dep. Felipe Francischini (PODE-PR), pela admissibilidade.",
-      "stage": "Aguardando Deliberação",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-04T23:33:52.170Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2481262/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "vote": null
@@ -20155,10 +20199,10 @@
       "occurredAt": "2026-11-24T17:52",
       "kind": "Tramitação",
       "description": "Designado Relator, Dep. Kim Kataguiri (MISSÃO-SP).",
-      "stage": "Aguardando Parecer",
+      "stage": "Pronta para Pauta",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-11-25T01:07:59.494Z",
+      "collectedAt": "2026-12-09T02:10:40.992Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525081/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "vote": null
