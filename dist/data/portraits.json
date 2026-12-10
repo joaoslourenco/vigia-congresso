@@ -1630,6 +1630,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220558.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220558/historico"
     },
+    "camara-deputado-220560": {
+      "name": "Thiago de Joaldo",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220560.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220560/historico"
+    },
     "camara-deputado-220561": {
       "name": "Delegada Katarina",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220561.jpg",
@@ -4018,6 +4023,11 @@
     "senado-parlamentar-5974": {
       "name": "Sargento Reginauro",
       "photo": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
+      "source": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json"
+    },
+    "senado-parlamentar-5976": {
+      "name": "Eduardo Girão",
+      "photo": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
       "source": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json"
     },
     "senado-parlamentar-5977": {

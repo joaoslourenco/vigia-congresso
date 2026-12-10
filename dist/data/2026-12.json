@@ -47,6 +47,21 @@
         "senado": "partial"
       },
       "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
+    },
+    "2026-12-09": {
+      "status": "partial",
+      "sources": {
+        "camara": "partial",
+        "senado": "partial"
+      },
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
+    },
+    "2026-12-10": {
+      "status": "partial",
+      "sources": {
+        "senado": "partial"
+      },
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
     }
   },
   "proposals": [
@@ -80,12 +95,24 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-09",
+          "description": "Encaminhada à publicação. Parecer da Comissão de Constituição e Justiça e de Cidadania Publicado em avulso e no DCD de 10/12/2026, Letra B."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Parecer recebido para publicação."
+        },
+        {
           "date": "2026-12-08",
           "description": "Apresentação do VTS n. 1 PEC03215 (Voto em Separado), pela Deputada Juliana Cardoso (PT/SP -Fdr PT-PCdoB-PV)."
         },
         {
           "date": "2026-12-08",
           "description": "Votação do Requerimento de Retirada de Pauta, de autoria dos Deputados Talíria Petrone e Tarcísio Motta"
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Encaminhou a votação a Deputada Talíria Petrone"
         },
         {
           "date": "2026-12-08",
@@ -105,7 +132,7 @@
         },
         {
           "date": "2026-12-08",
-          "description": "Discutiram a Matéria: os Deputados Tarcísio Motta (PSOL/RJ), Delegado Palumbo (PODE/SP), Orlando Silva (PCdoB/SP), Bia Kicis (PL/DF), Juliana Cardoso (PT/SP), Talíria Petrone (PSOL/RJ), Benes Leocádio (UNIÃO/RN), Alencar Santana (PT/SP), Delegado Paulo Bilynskyj (PL/SP) e Da Vitoria (PP/ES)."
+          "description": "Discutiram a Matéria: os Deputados Tarcísio Motta (PSOL/RJ), Delegado Palumbo (PODE/SP), Talíria Petrone (PSOL/RJ), Delegado Paulo Bilynskyj (PL/SP), Orlando Silva (PCdoB/SP), Bia Kicis (PL/DF), Juliana Cardoso (PT/SP), Benes Leocádio (UNIÃO/RN), Alencar Santana (PT/SP) e Da Vitoria (PP/ES)."
         },
         {
           "date": "2026-12-08",
@@ -113,7 +140,7 @@
         },
         {
           "date": "2026-12-08",
-          "description": "Encaminhou a votação o Deputado Capitão Alden."
+          "description": "Encaminharam a votação o Deputado Capitão Alden e a Deputada Talíria Petrone."
         },
         {
           "date": "2026-12-08",
@@ -149,7 +176,7 @@
         },
         {
           "date": "2026-12-08",
-          "description": "Votação do DTQ 1, de autoria da bancada da Fdr PT-PCdoB-PV"
+          "description": "Votação do DTQ 1, de autoria da bancada da Fdr PT-PCdoB-PV, para votação em separado do art. 1º do Substitutivo apresentado à PEC 32/2015."
         },
         {
           "date": "2026-12-08",
@@ -161,11 +188,11 @@
         },
         {
           "date": "2026-12-08",
-          "description": "Votação do DTQ 6 de autoria da bancada da Fdr PSOL-REDE."
+          "description": "Votação do DTQ 6 de autoria da bancada da Fdr PSOL-REDE, para votação em separado do termo \"penais\", com vistas à sua supressão, constante do inciso I do art. 288 da CF, alterado pelo art. 1º do Substitutivo."
         },
         {
           "date": "2026-12-08",
-          "description": "Encaminhou a votação a Deputada Talíria Petrone"
+          "description": "Encaminharam a votação a Deputada Talíria Petrone e o Deputado Mendonça Filho."
         },
         {
           "date": "2026-12-08",
@@ -173,7 +200,7 @@
         },
         {
           "date": "2026-12-08",
-          "description": "Votação do DTQ 4, da bancada da Fdr PT-PCdoB-PV"
+          "description": "Votação do DTQ 4, da bancada da Fdr PT-PCdoB-PV, para votação em separado do art. 2º do Substitutivo apresentado à PEC 32/2015, com vista à sua supressão."
         },
         {
           "date": "2026-12-08",
@@ -185,7 +212,7 @@
         },
         {
           "date": "2026-12-08",
-          "description": "Votação do DTQ 3,da bancada da Fdr PT-PCdoB-PV"
+          "description": "Votação do DTQ 3,da bancada da Fdr PT-PCdoB-PV para votação em separado do art. 3º do Substitutivo apresentado à PEC 32/15."
         },
         {
           "date": "2026-12-08",
@@ -286,9 +313,13 @@
         {
           "date": "2026-12-02",
           "description": "Apresentação do REQ n. 65/2026 (Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer a realização de diligências externas em unidades dos sistemas prisional e socioeducativo e em órgãos do sistema de justiça de diferentes unidades da federação, para instruir a apreciação da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\"."
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Apresentação do REQ n. 64/2026 (Requerimento de Audiência Pública), pelo Orlando Silva (PCdoB-SP), que: \"Requer a realização de ciclo de três audiências públicas, em caráter presencial, para instruir a apreciação da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas, com a participação de gestores dos sistemasprisional e socioeducativo, de organismos internacionais e especialistas, e de familiares de adolescentes e de vítimas da violência\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca estabelecer a plena maioridade civil e penal aos dezesseis anos de idade.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -505,17 +536,9 @@
         {
           "date": "2026-12-01",
           "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Rodrigo Rollemberg (PSB/DF)."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Rodrigo Rollemberg (PSB/DF)."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Recebimento pelo(a) CFT."
         }
       ],
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -603,22 +626,119 @@
         {
           "date": "2026-12-01",
           "description": "Parecer recebido para publicação."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Lido o Parecer pelo Relator."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Aprovado o Parecer."
         }
       ],
-      "collectedAt": "2026-12-03T18:30:56.551Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta autoriza os Estados e o Distrito Federal a exercer a competência prevista no inciso XVI do artigo 22 da Constituição Federal, exclusivamente para o credenciamento de Despachantes perante os seus órgãos departamentos, órgãos e entidades de trânsito.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "d072e366872c8c4e8ad0c32752ca86bec83eddc03510e792d400107d61bf28bd",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2434636",
+      "officialMatterId": "2434636",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 93,
+      "year": 2024,
+      "presentedAt": "2024-05-17",
+      "officialSummary": "Altera a Lei Complementar nº 199, de 1° de agosto de 2023, para possibilitar o compartilhamento de informação pelas administrações tributárias da União, dos Estados, do Distrito Federal e dos Munícipios com a instituição financeira pública federal, agente operador, nos termos do inciso II do art. 3° da Lei 10.260, de 12 de julho de 2001, de estudantes beneficiados por financiamento estudantil com recursos do Fundo de Financiamento Estudantil (Fies).",
+      "authors": [
+        {
+          "id": "camara-deputado-220715",
+          "name": "Amom Mandel",
+          "party": "CIDADANIA",
+          "state": "AM",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 3,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220715.jpg"
+        },
+        {
+          "id": "camara-deputado-220548",
+          "name": "Camila Jara",
+          "party": "PT",
+          "state": "MS",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 4,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg"
+        },
+        {
+          "id": "camara-deputado-220686",
+          "name": "Duarte Jr.",
+          "party": "PSB",
+          "state": "MA",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-06-28T11:01",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220686.jpg"
+        },
+        {
+          "id": "camara-deputado-220667",
+          "name": "Pedro Campos",
+          "party": "PSB",
+          "state": "PE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 2,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220667.jpg"
+        },
+        {
+          "id": "camara-deputado-204534",
+          "name": "Tabata Amaral",
+          "party": "PSB",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 5,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204534.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2434636",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2434636",
+      "stage": "Aguardando Encaminhamento",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Lido o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA), pelo Deputado Tarcísio Motta (PSOL-RJ)."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Iniciada a Discussão."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Encerrada a Discussão."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Iniciada a Votação da Matéria."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Aprovado o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA)"
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta busca possibilitar o compartilhamento de informação pelas administrações tributárias da União, dos Estados, do Distrito Federal e dos Munícipios com a instituição financeira pública federal, agente operador, nos termos do inciso II do art. 3° da Lei 10.260, de 12 de julho de 2001, de estudantes beneficiados por financiamento estudantil com recursos do Fundo de Financiamento Estudantil (Fies).",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "8f4d43b3d4ad9399aef8326442e2a4fd8f75198456f37c2517d84d9930587570"
     },
     {
       "id": "camara-proposicao-2436224",
@@ -2742,7 +2862,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2441947",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -2771,7 +2891,7 @@
           "description": "Vista à Deputada Laura Carneiro."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca estabelecer mecanismos de padronização, modernização e simplificação dos Atos Normativos infra legais.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -4956,6 +5076,47 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2462768",
+      "officialMatterId": "2462768",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 158,
+      "year": 2024,
+      "presentedAt": "2024-10-16",
+      "officialSummary": "Dispõe sobre proteção contra despedida arbitrária por denúncia de assédio sexual na relação de emprego.",
+      "authors": [
+        {
+          "id": "camara-deputado-220695",
+          "name": "Rogéria Santos",
+          "party": "REPUBLICANOS",
+          "state": "BA",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2462768",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462768",
+      "stage": "Pronta para Pauta",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Aprovados os Requerimentos de Adiamentos de Discussão, dos Deputados Capitão Alden e Sanderson."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta dispõe sobre proteção contra despedida arbitrária por denúncia de assédio sexual na relação de emprego.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "069aad6ad26bce316b2dccd8e1e8c570d66f2ecf2bd34a63460cb17b4c70de93"
+    },
+    {
       "id": "camara-proposicao-2466394",
       "officialMatterId": "2466394",
       "house": "Câmara",
@@ -4987,18 +5148,59 @@
         {
           "date": "2026-12-03",
           "description": "Recebido sem manifestação."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Retirado de pauta, por acordo, a pedido da Relatora."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta altera as Leis nº 7.827, de 27 de setembro de 1989, nº 5.122, de 28 de setembro de 1966, nº 1.649, de 19 de julho de 1952, nº 4.595, de 31 de dezembro de 1964, nº 1.628, de 20 de setembro de 1952, e as Leis Complementares nº 124, de 3 de janeiro de 2007, nº 125, de 3 de janeiro de 2007, e nº 129, de 8 de janeiro de 2009, a fim de regulamentar a formulação das programações regionais do Fundo Constitucional de Financiamento do Norte - FNO, do Fundo Constitucional de Financiamento do Nordeste - FNE e do Fundo Constitucional de Financiamento do Centro-Oeste - FCO, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "c2e43189d311581c61d1084a4e45b5f46bbd5c099fc3c378f10fe780ddfcf15d",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2467795",
+      "officialMatterId": "2467795",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 186,
+      "year": 2024,
+      "presentedAt": "2024-11-11",
+      "officialSummary": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para incluir a assistência social no rol de áreas prioritárias para provimento de cargo público, admissão ou contratação de pessoal.",
+      "authors": [
+        {
+          "id": "camara-deputado-74585",
+          "name": "Lincoln Portela",
+          "party": "PL",
+          "state": "MG",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/74585.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2467795",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2467795",
+      "stage": "Aguardando Deliberação",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Dispensada a leitura do Parecer, de acordo com o inciso VI do art. 57 do RICD, por solicitação da Dep. Amanda Gentil (PP-MA)."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Aprovado o Parecer."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta busca incluir a assistência social no rol de áreas prioritárias para provimento de cargo público, admissão ou contratação de pessoal.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "ff02c40f2e3cdded3332041ee830deef4d272cdc040490367501739423ea6fae"
     },
     {
       "id": "camara-proposicao-2481262",
@@ -5036,17 +5238,9 @@
         {
           "date": "2026-12-08",
           "description": "Aprovado o Parecer."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pelo Deputado Felipe Francischini (PODE/PR)."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Parecer do Relator, Dep. Felipe Francischini (PODE-PR), pela admissibilidade."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca estabelecer a competência privativa da União para legislar sobre transporte de valores, defesa cibernética, funcionamento e segurança das instituições financeiras e normas de segurança cibernética aplicáveis à prestação de serviços públicos e para fixar a competência comum dos entes federados para zelar pela segurança cibernética dos serviços públicos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -5153,38 +5347,55 @@
         {
           "date": "2026-11-30",
           "description": "Recebimento pelo(a) CFT."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Lido o Parecer pelo Relator, Deputado Paulo Lemos (PT-AP)"
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Iniciada a Discussão."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Encerrada a Discussão."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Iniciada a Votação da Matéria."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Usou da palavra a Deputada Professora Luciene Cavalcante (PSOL-SP)."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Aprovado o Parecer do Relator, Deputado Paulo Lemos (PT-AP)"
         }
       ],
-      "collectedAt": "2026-12-02T14:11:24.063Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico”, a fim de retirar os recursos destinados ao Programa Nacional de Alimentação Escolar (PNAE) do teto de gastos.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "21dfa68dd2a371132906c86eab2b65dbd8d2d4bfdbce839da7c9e987038a4926",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2494370",
+      "officialMatterId": "2494370",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 79,
+      "year": 2025,
+      "presentedAt": "2025-04-02",
+      "officialSummary": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para excluir a exceção referente à indústria de refino de petróleo localizada na Zona Franca de Manaus.",
+      "authors": [
+        {
+          "id": "camara-deputado-204536",
+          "name": "Kim Kataguiri",
+          "party": "UNIÃO",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204536.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2494370",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2494370",
+      "stage": "Pronta para Pauta",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Retirado de pauta, de ofício, em razão da ausência do Relator."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta busca excluir a exceção referente à indústria de refino de petróleo localizada na Zona Franca de Manaus.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e11b86a538c4aa21055f6a7f89b142a9ca40fcc69e2a85b8424bd7a336884eb1"
     },
     {
       "id": "camara-proposicao-2500080",
@@ -5305,16 +5516,20 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-09",
+          "description": "Apresentação do DOC n. 2145/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1800/2026 comunica restituição de Projeto de Lei sancionado\"."
+        },
+        {
           "date": "2026-12-07",
           "description": "Transformado na Lei Complementar 241/2026. DOU 08/12/2026 PÁG 01 COL 01."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do art. 145, § 1º, da Constituição Federal.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "905237dbc4f8918c1ab1cf654f1513313082d5cf6b7f8ced1350a5ac5038501d"
+      "summarySourceHash": "905237dbc4f8918c1ab1cf654f1513313082d5cf6b7f8ced1350a5ac5038501d",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2504516",
@@ -7390,12 +7605,12 @@
           "description": "Apresentação do REQ n. 4633/2026 (Requerimento de Constituição de Comissão Especial de PEC), pela Deputada Soraya Santos (PL/RJ), que \"Requer a criação de Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 21, de 2025, que Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "2518ec2c120a32d4e5c8a2d01a31d2056e881524fe334becd01d7f14586c7a30"
+      "summarySourceHash": "2518ec2c120a32d4e5c8a2d01a31d2056e881524fe334becd01d7f14586c7a30",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2518140",
@@ -7472,19 +7687,19 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-09",
+          "description": "Informativo CONOF."
+        },
+        {
           "date": "2026-12-07",
           "description": "Apresentação do PRL n. 1 CFT (Parecer do Relator), pelo Deputado Kim Kataguiri (MISSÃO/SP)."
         },
         {
           "date": "2026-12-07",
           "description": "Parecer do Relator, Dep. Kim Kataguiri (MISSÃO-SP), pela incompatibilidade e inadequação financeira e orçamentária."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Designado Relator, Dep. Kim Kataguiri (MISSÃO-SP)."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca permitir a destinação de emendas parlamentares individuais e de bancada a órgãos do Poder Judiciário.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -7521,16 +7736,24 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-09",
+          "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Daniel Agrobom (PSD/GO)."
+        },
+        {
           "date": "2026-12-08",
           "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "046022ed8f9b16a5c7f63887dfb2daeaf5ef50fdec6a8eefad8391bff81ec166"
+      "summarySourceHash": "046022ed8f9b16a5c7f63887dfb2daeaf5ef50fdec6a8eefad8391bff81ec166",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2580259",
@@ -7619,12 +7842,12 @@
           "description": "Apresentação do REQ n. 4639/2026 (Requerimento de Constituição de Comissão Especial de PEC), pelo Deputado Dr. Francisco (PT/PI -Fdr PT-PCdoB-PV), que \"Requer que seja proferido despacho inicial à Proposta de Emenda à Constituição nº 76, de 2019, e a mesma seja encaminhada para a comissão competente\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca incluir as polícias científicas no rol dos órgãos de segurança pública.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "1858093e6d4636ac677eb8b02e4e56879869359a40158f19a3a81ac139ea8393"
+      "summarySourceHash": "1858093e6d4636ac677eb8b02e4e56879869359a40158f19a3a81ac139ea8393",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2623565",
@@ -7668,6 +7891,10 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-09",
+          "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+        },
+        {
           "date": "2026-12-08",
           "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         },
@@ -7680,7 +7907,7 @@
           "description": "Designado Relator, Dep. Marangoni (PODE-SP)."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9945,6 +10172,47 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2652977",
+      "officialMatterId": "2652977",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 300,
+      "year": 2026,
+      "presentedAt": "2026-11-11",
+      "officialSummary": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
+      "authors": [
+        {
+          "id": "camara-deputado-160559",
+          "name": "Alceu Moreira",
+          "party": "MDB",
+          "state": "RS",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/160559.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652977",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652977",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Apresentação do REQ n. 4645/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelas Deputada Coronel Fernanda (PL/MT) e outros, que \"Requer regime de urgência para a apreciação do PLP 300/2026, que “Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento”\"."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta busca estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
+      "summaryMethod": "rules",
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "6a7d25e99c438ca11fcdac82e6a8929119cc9ab7e300ec36db31bacd7c93f7d8",
+      "aiSummary": false
+    },
+    {
       "id": "camara-proposicao-2655570",
       "officialMatterId": "2655570",
       "house": "Câmara",
@@ -9976,37 +10244,9 @@
         {
           "date": "2026-12-03",
           "description": "Remessa do Ofício nº 887/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Recebido o Ofício nº 967/2026-CC-PR que encaminha a Mensagem nº 890, de 2026."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Apresentação da MSC n. 890/2026 (Mensagem de Restituição de Autógrafos), pelo Poder Executivo, que \"Comunica, o Excelentíssimo Senhor Presidente da República a sanção do Projeto de Lei Complementar nº 299, de 2026, que “Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências”, e restitui, para o arquivo do Congresso Nacional, autógrafo do texto ora convertido na Lei Complementar nº 239, de 24 de novembro de 2026\"."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Apresentação do Autógrafo."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Remessa dos Autógrafos à sanção por meio da Mensagem nº 63/2026."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Transformado na Lei Complementar 239/2026. DOU 24/11/2026 PÁG 01 COL 01.EDIÇÃO EXTRA A"
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Ofício nº 867/2026/PS-GSE, que encaminha a Mensagem nº 63/2026-SGM-P"
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Remessa do Ofício nº 868/2026/PS-GSE ao Senado Federal, comunicando envio à sanção."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10106,13 +10346,9 @@
         {
           "date": "2026-12-03",
           "description": "Aprovado o requerimento nº 4612/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PLP 321/2026."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Apresentação do PLP n. 321/2026 (Projeto de Lei Complementar), pelo Deputado Nilto Tatto (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. \"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10278,7 +10514,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2661285",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10295,7 +10531,7 @@
           "description": "Apresentação do REQ n. 4606/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Requer regime de urgência para apreciação do Projeto de Lei Complementar nº 329, de 2026\"."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10614,12 +10850,12 @@
           "description": "Apresentação do REQ n. 4641/2026 (Requerimento de Inclusão ou Retirada de Assinatura em Proposição de Iniciativa Individual), pelos Deputado Sanderson (PL/RS) e outros, que \"Requer a inclusão de coautoria do Projeto de Lei Complementar nº 335, de 2026, que “Altera a Lei Complementar nº 206, de 16 de maio de 2024, para instituir regime extraordinário de suspensão temporária, pelo prazo de cinco anos, do pagamento da dívida pública do Estado do Rio Grande do Sul com a União, em razão dos sucessivos eventos climáticos extremos que atingiram o Estado, e estabelece mecanismos de destinação, fiscalização e transparência dos recursos correspondentes\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca instituir regime extraordinário de suspensão temporária, pelo prazo de cinco anos, do pagamento da dívida pública do Estado do Rio Grande do Sul com a União, em razão dos sucessivos eventos climáticos extremos que atingiram o Estado, e estabelece mecanismos de destinação, fiscalização e transparência dos recursos correspondentes.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "1aa2010761793221987cff3c5703aa17a970a872d55689ad31d8bc5616122d07"
+      "summarySourceHash": "1aa2010761793221987cff3c5703aa17a970a872d55689ad31d8bc5616122d07",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2662695",
@@ -10763,12 +10999,12 @@
           "description": "Apresentação do PLP n. 336/2026 (Projeto de Lei Complementar), pelas Deputada Sâmia Bomfim (PSOL/SP -Fdr PSOL-REDE) e outros, que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para vedar a apresentação e a aprovação de emendas parlamentares por comissões permanentes da Câmara dos Deputados, do Senado Federal e do Congresso Nacional, e para estabelecer novos critérios de atualização dos limites das emendas parlamentares individuais e de bancada estadual. \"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca vedar a apresentação e a aprovação de emendas parlamentares por comissões permanentes da Câmara dos Deputados, do Senado Federal e do Congresso Nacional, e para estabelecer novos critérios de atualização dos limites das emendas parlamentares individuais e de bancada estadual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "ab03bc1881e1d4e6173b5943709ee218e15273d6ed56df870f033abc10f7d0a4"
+      "summarySourceHash": "ab03bc1881e1d4e6173b5943709ee218e15273d6ed56df870f033abc10f7d0a4",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2662753",
@@ -10804,12 +11040,12 @@
           "description": "Apresentação do PLP n. 337/2026 (Projeto de Lei Complementar), pelo Deputado Pedro Lupion (REPUBLIC/PR), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "c31811259ffd5be8f3e4d8f3e5d449d5da6065cee12bbcfdcd5e49b19ba60378"
+      "summarySourceHash": "c31811259ffd5be8f3e4d8f3e5d449d5da6065cee12bbcfdcd5e49b19ba60378",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2662773",
@@ -10845,12 +11081,106 @@
           "description": "Apresentação do PLP n. 338/2026 (Projeto de Lei Complementar), pelo Deputado Guilherme Uchoa (PSD/PE), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para conceder redução a zero das alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na aquisição de automóveis novos e motocicletas novas por instrutores de trânsito devidamente registrados nos órgãos competentes, destinados ao exercício da atividade profissional\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta busca conceder redução a zero das alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na aquisição de automóveis novos e motocicletas novas por instrutores de trânsito devidamente registrados nos órgãos competentes, destinados ao exercício da atividade profissional. Alíquota é o percentual usado no cálculo de um tributo. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
+      "summaryMethod": "rules",
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "702a7c38716e4a4fe031ecfc3cbed6dc344677ac7a311b83005fa6bef843a51d",
+      "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2663695",
+      "officialMatterId": "2663695",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 340,
+      "year": 2026,
+      "presentedAt": "2026-12-09",
+      "officialSummary": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, e as Leis nº 11.540, de 12 de novembro de 2007, e nº 10.184, de 12 de fevereiro de 2001, para aperfeiçoar medidas de gestão fiscal, preservar a utilização de créditos tributários legítimos, assegurar previsibilidade às transferências federativas, proteger o financiamento da ciência, tecnologia e inovação e resguardar a competitividade das exportações brasileiras",
+      "authors": [
+        {
+          "id": "camara-deputado-204472",
+          "name": "José Medeiros",
+          "party": "PL",
+          "state": "MT",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204472.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2663695",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663695",
+      "stage": null,
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Apresentação do PLP n. 340/2026 (Projeto de Lei Complementar), pelo Deputado José Medeiros (PL/MT), que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, e as Leis nº 11.540, de 12 de novembro de 2007, e nº 10.184, de 12 de fevereiro de 2001, para aperfeiçoar medidas de gestão fiscal, preservar a utilização de créditos tributários legítimos, assegurar previsibilidade às transferências federativas, proteger o financiamento da ciência, tecnologia e inovação e resguardar a competitividade das exportações brasileiras\"."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta busca aperfeiçoar medidas de gestão fiscal, preservar a utilização de créditos tributários legítimos, assegurar previsibilidade às transferências federativas, proteger o financiamento da ciência, tecnologia e inovação e resguardar a competitividade das exportações brasileiras.",
       "summaryMethod": "rules",
       "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "702a7c38716e4a4fe031ecfc3cbed6dc344677ac7a311b83005fa6bef843a51d"
+      "summarySourceHash": "4cc44d5c4e3d969f85f2d3958c4889c36b272a4d8b841bbb31a2eeb2fb42b920"
+    },
+    {
+      "id": "camara-proposicao-2663719",
+      "officialMatterId": "2663719",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 341,
+      "year": 2026,
+      "presentedAt": "2026-12-09",
+      "officialSummary": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+      "authors": [
+        {
+          "id": "camara-deputado-220715",
+          "name": "Amom Mandel",
+          "party": "REPUBLICANOS",
+          "state": "AM",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2026-04-10T12:00",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220715.jpg"
+        },
+        {
+          "id": "camara-deputado-220560",
+          "name": "Thiago de Joaldo",
+          "party": "REPUBLICANOS",
+          "state": "SE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 2,
+          "partyContext": "histórico oficial em 2026-04-08T19:30",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220560.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2663719",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663719",
+      "stage": null,
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Apresentação do PLP n. 341/2026 (Projeto de Lei Complementar), pelos Deputados Amom Mandel (REPUBLIC/AM) e Thiago de Joaldo REPUBLIC  , que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público\"."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "summary": "A proposta busca instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "f6ce71b16c768b82c9ac459f7920f2863945fc246fb00e4dd9c261bc27d41be2"
     },
     {
       "id": "camara-proposicao-354302",
@@ -12972,21 +13302,9 @@
         {
           "date": "2026-11-27",
           "description": "Apresentação do REQ n. 4565/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado André Figueiredo (PDT/CE), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 82, de 2007, na Ordem do Dia do Plenário\"."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Apresentação do REQ n. 4534/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Aureo Ribeiro (SOLIDARI/RJ), que \"Requer a inclusão, na Ordem do Dia, da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a Proposta de Emenda à Constituição nº 17, de 2024\"."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Apresentação do REQ n. 4536/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Pedro Lucas Fernandes (UNIÃO/MA), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Apresentação do REQ n. 4525/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Sóstenes Cavalcante (PL/RJ), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
         }
       ],
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -13092,13 +13410,9 @@
         {
           "date": "2026-11-26",
           "description": "Matéria constante da Pauta da 12ª Reunião da Comissão de Esporte, agendada para o dia 02/12/2026."
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Recebido o relatório do Senador Plínio Valério, pela declaração de prejudicialidade do Projeto de Lei Complementar nº 33, de 2026."
         }
       ],
-      "collectedAt": "2026-12-09T02:12:04.730Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta inclui entidades esportivas sem fins lucrativos entre as exceções à redução de benefícios tributários prevista em lei. Em termos práticos, essas entidades poderiam ficar fora do corte abrangido pela mudança. Benefícios tributários são tratamentos que reduzem ou dispensam a cobrança de tributos em determinadas situações; as condições exatas precisam ser consultadas no texto.",
@@ -13132,15 +13446,15 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
-      "stage": "INCLUÍDA EM ORDEM DO DIA",
+      "stage": "APROVADA",
       "history": [
         {
-          "date": "2026-12-08",
-          "description": "(Sessão Deliberativa Ordinária - semipresencial - de8 de dezembro de 2026)\nMatéria retirada da pauta desta sessão. "
+          "date": "2026-12-09",
+          "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026) \nUrgência aprovada para a matéria (Requerimento nº 823, de 2026). \nParecer nº 264/2026-Plen/SF apresentado pelo Senador Styvenson Valentim e encaminhado à publicação (favorável ao projeto). \nDiscussão da matéria encerrada. \nProjeto aprovado (Sim: 72; Não: 0; Presidente: 1; Total: 73). \nA matéria vai à sanção. \nA Câmara dos Deputados será comunicada. "
         },
         {
           "date": "2026-12-08",
-          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
+          "description": "(Sessão Deliberativa Ordinária - semipresencial - de8 de dezembro de 2026)\nMatéria retirada da pauta desta sessão. "
         },
         {
           "date": "2026-12-08",
@@ -13169,9 +13483,13 @@
         {
           "date": "2026-11-30",
           "description": "Transferido para a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026, devido à decretação de luto oficial no Senado Federal de 29/11/2026 a 1º/12/2026, em razão do falecimento do ex-Presidente do Senado Federal e do Congresso Nacional, o Deputado Federal Eunício Lopes de Oliveira, do Estado do Ceará, nos termos do Ato do Presidente do Senado Federal nº 20, de 2026.\n(Pendente de apresentação de requerimento de urgência.)"
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-12-09T02:12:04.730Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -13179,6 +13497,47 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "167cdfbbcbd51327d7174b780dd573282c1676ce7ffb34c72c5b303470f92d71",
       "aiSummary": false
+    },
+    {
+      "id": "senado-processo-9121553",
+      "officialMatterId": "176206",
+      "officialProcessId": "9121553",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 284,
+      "year": 2026,
+      "presentedAt": "2026-11-04",
+      "officialSummary": "Estabelece as diretrizes e bases do planejamento do desenvolvimento nacional equilibrado de longo prazo; institui a Estratégia Nacional de Desenvolvimento de Longo Prazo e os Indicadores-Chave Nacionais; dispõe sobre a compatibilização do plano plurianual e da lei de diretrizes orçamentárias da União com o planejamento nacional de longo prazo; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para aprimorar as projeções fiscais a constar do Anexo de Metas Fiscais e para prever o Anexo de Alinhamento Estratégico nos projetos de lei de diretrizes orçamentárias da União.",
+      "authorSummary": "Senadora Leany Lemos (PSB/DF)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-5977",
+          "name": "Leany Lemos",
+          "party": "PSB",
+          "state": "DF",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176206",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9121553",
+      "stage": "MATÉRIA COM A RELATORIA",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Distribuído ao Senador Veneziano Vital do Rêgo, para emitir relatório."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta organiza um planejamento de longo prazo para o desenvolvimento do país, com uma estratégia nacional e indicadores para acompanhar seus resultados. Ela busca alinhar esse planejamento ao Plano Plurianual, que define diretrizes e metas do governo por quatro anos, e à Lei de Diretrizes Orçamentárias, que orienta a elaboração do orçamento anual. Também prevê mudanças nas projeções fiscais e um documento que demonstre como o orçamento se conecta à estratégia nacional.",
+      "summaryMethod": "editorial",
+      "summaryLabel": "Resumo elaborado com auxílio de IA",
+      "summarySourceHash": "c7a95e3b1a17752b616a652b4c22566fc934e914119fe6fd4432d70404a3609e",
+      "aiSummary": true
     },
     {
       "id": "senado-processo-9122817",
@@ -13300,17 +13659,9 @@
         {
           "date": "2026-12-04",
           "description": "Encaminhado à publicação o Ofício da Câmara dos Deputados nº 887, de 2026, na origem, que comunica a restituição do autógrafo do Projeto de Lei Complementar nº 299, de 2026, sancionado e convertido na Lei Complementar nº 239, de 2026. \nA matéria vai ao Arquivo. "
-        },
-        {
-          "date": "2026-11-24",
-          "description": "Encaminhado à publicação o Ofício da Câmara dos Deputados nº 868, de 2026, na origem, que comunica o envio à sanção do Projeto de Lei Complementar nº 299, de 2026.  \nA matéria vai à Secretaria de Expediente. "
-        },
-        {
-          "date": "2026-11-24",
-          "description": "(PR) PRESIDÊNCIA DA REPÚBLICA.\nSANCIONADA. LEI COMPLEMENTAR 239 DE 2026.\nDOUE (Diário Oficial da União - Edição Extra) - 24/11/2026 - Seção I - págs. 1 e 2.\nSancionada em 24/11/2026."
         }
       ],
-      "collectedAt": "2026-12-04T23:35:06.348Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dar ao governo federal novas ferramentas de gestão para preservar a estabilidade da economia e favorecer o desenvolvimento social e econômico. Governo federal, aqui, é o Poder Executivo, responsável pela administração do país. A ementa não descreve quais ferramentas seriam criadas nem como seriam usadas; esses limites precisam ser conferidos no texto completo.",
@@ -13464,8 +13815,12 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
-      "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "stage": "MATÉRIA COM A RELATORIA",
       "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Distribuído ao Senador Esperidião Amin, para emitir relatório."
+        },
         {
           "date": "2026-12-01",
           "description": "Matéria aguardando distribuição."
@@ -13475,7 +13830,7 @@
           "description": "A presente matéria vai à análise da CAE. "
         }
       ],
-      "collectedAt": "2026-12-04T23:35:06.348Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar a União a postergar por doze meses adicionais a suspensão do pagamento da dívida devida pelos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, e faz os devidos ajustes na Lei Complementar nº 212, de 2024, que instituiu o Programa de Pleno Pagamento de Dívidas dos Estados (Propag).",
@@ -13509,8 +13864,12 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176659",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9142508",
-      "stage": "MATÉRIA DESPACHADA",
+      "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Matéria aguardando distribuição."
+        },
         {
           "date": "2026-12-08",
           "description": "A matéria vai à Comissão de Assuntos Econômicos. "
@@ -13520,7 +13879,7 @@
           "description": "Autuado o Projeto de Lei Complementar nº 327/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-09T02:12:04.730Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estabelecer hipóteses que não configuram renúncia de receita e estabelecer a divulgação de demonstrativos complementares de transparência fiscal da União.",
@@ -13834,14 +14193,22 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176719",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9145055",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "history": [
+        {
+          "date": "2026-12-09",
+          "description": "A matéria vai à Comissão de Constituição, Justiça e Cidadania.  "
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Matéria aguardando distribuição."
+        },
         {
           "date": "2026-12-02",
           "description": "Autuada a Proposta de Emenda à Constituição nº 25/2026. A proposta vai à publicação"
         }
       ],
-      "collectedAt": "2026-12-04T23:35:06.348Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca criar o Conselho Nacional da Defensoria Pública – CNDP e estabelecer suas competências.",
@@ -14135,21 +14502,101 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO",
       "history": [
+        {
+          "date": "2026-12-10",
+          "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026)  \nAprovado calendário especial para a Proposta, após pedido de verificação de votação (Requerimento nº 863, de 2026, encaminhado à publicação); (Sim: 52; Não: 23; Presidente: 1; Total: 76). \nEmendas nºs 1 a 3 encaminhadas à publicação. \nParecer nº 271/2026-Plen/SF apresentado pelo Senador Camilo Santana e encaminhado à publicação [favorável à proposta, com acolhimento parcial da Emenda nº 3, nos termos da Emenda nº 4 (Substitutivo), que apresenta, e pela rejeição das demais emendas]. \nDiscussão da matéria encerrada em 1º turno. \nDeferido o destaque para votação em separado do art. 165-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 859, de 2026, encaminhado à publicação). \nPrejudicado o destaque para votação em separado do art. 212-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 860, de 2026, encaminhado à publicação). \nRetirado pelo autor o destaque para votação em separado do inciso V do § 21 do art. 166 da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 868, de 2026, encaminhado à publicação). \nPrejudicado o destaque para votação em separado do art. 212-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 873, de 2026, encaminhado à publicação). \nDeferido o destaque para votação em separado do § 8º do art. 165-A do Substitutivo do Relator (Requerimento nº 875, de 2026, encaminhado à publicação). \nA Presidência suspende a presente Sessão Deliberativa, que continuará amanhã, quinta-feira, dia 10 de dezembro, às 10 horas. "
+        },
+        {
+          "date": "2026-12-09",
+          "description": " Recebido o Requerimento nº 857, de 2026, da Liderança do UNIÃO, que solicita destaque para votação em separado do art. 212-A, constante do art. 1º da Proposta."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 859, de 2026, da Liderança do PL, que solicita destaque para votação em separado do art. 165-A, constante do art. 1º da Proposta. "
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebida a Emenda nº 1, do Senador Flávio Arns e outros Senadores.  "
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 860, de 2026, da Liderança do REPUBLICANOS, que solicita destaque para votação em separado do art. 212-A, constante do art. 1º da Proposta."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Designado Relator de Plenário o Senador Camilo Santana."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebidas as Emendas nºs 2 e 3, do Senador Rogerio Marinho e outros Senadores."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 864, de 2026, da Liderança do UNIÃO, que solicita retirada do Requerimento nº 857, de 2026."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 865, de 2026, da Liderança do PL, que solicita destaque para votação em separado da Emenda nº 2. "
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 866, de 2026, da Liderança do PL, que solicita destaque para votação em separado da Emenda nº 3."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido Relatório do Senador Camilo Santana."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 867, de 2026, da Liderança do UNIÃO, que solicita destaque para votação em separado da Emenda nº 1."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 868, de 2026, da Liderança do PP, que solicita destaque para votação em separado do inciso V do § 21 do art. 166 da Constituição Federal. "
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido novo Relatório do Senador Camilo Santana."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebidos os Requerimentos da Liderança do PL: \n- nº 869, de 2026, que solicita retirada do Requerimento nº 866, de 2026;\n- nº 870, de 2026, que solicita destaque para votação em separado do §3º do art. 164-B, constante do art. 1º da Proposta;\n- nº 871, de 2026, que solicita retirada do Requerimento nº 865, de 2026."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 872, de 2026, da Liderança do UNIÃO, que solicita retirada do Requerimento nº 867, de 2026."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 873, de 2026, da Liderança do PL, que solicita destaque do art. 212-A, constante do art. 1º da Proposta."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 874, de 2026, da Liderança do PL, de retirada do Requerimento nº 870, de 2026, em caráter definitivo."
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Recebido o Requerimento nº 875, de 2026, da Liderança do PL, que solicita destaque do §8º do art. 165-A, constante do substitutivo à Proposta."
+        },
         {
           "date": "2026-12-08",
           "description": "Autuada a Proposta de Emenda à Constituição nº 26/2026. A proposta vai à publicação"
         }
       ],
-      "collectedAt": "2026-12-09T02:12:04.730Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "21c23d57edc3f2ad8a9d4370ff3e03538a39422acacbe0f392a8762e214442ce"
+      "summarySourceHash": "21c23d57edc3f2ad8a9d4370ff3e03538a39422acacbe0f392a8762e214442ce",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9150003",
@@ -14183,17 +14630,1130 @@
           "description": "Autuado o Projeto de Lei Complementar nº 339/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-09T02:12:04.730Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta estabelece normas gerais de finanças públicas para a incorporação das perspectivas da criança e do adolescente, da mulher e do meio ambiente ao ciclo orçamentário, institui os marcadores transversais da criança e do adolescente, da mulher e do meio ambiente nas propostas de plano plurianual, de lei de diretrizes orçamentárias e de lei orçamentária anual da União, dos Estados, do Distrito Federal e dos Municípios, institui os respectivos Relatórios de Agendas Transversais e altera a Lei Complementar nº 101, de 4 de maio de 2000.",
       "summaryMethod": "rules",
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "f4e036c07849c5523d2a232aa47071b44cbe5b8fbecac293dffaeb3df02b4bbc",
+      "aiSummary": false
+    },
+    {
+      "id": "senado-processo-9151583",
+      "officialMatterId": "176875",
+      "officialProcessId": "9151583",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 342,
+      "year": 2026,
+      "presentedAt": "2026-12-09",
+      "officialSummary": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
+      "authorSummary": "Senador Jayme Campos (UNIÃO/MT)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-4531",
+          "name": "Jayme Campos",
+          "party": "UNIÃO",
+          "state": "MT",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176875",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9151583",
+      "stage": "AGUARDANDO DESPACHO",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Autuado o Projeto de Lei Complementar nº 342/2026. O projeto vai à publicação."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta busca estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
+      "summaryMethod": "rules",
       "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f4e036c07849c5523d2a232aa47071b44cbe5b8fbecac293dffaeb3df02b4bbc"
+      "summarySourceHash": "6a7d25e99c438ca11fcdac82e6a8929119cc9ab7e300ec36db31bacd7c93f7d8"
+    },
+    {
+      "id": "senado-processo-9152069",
+      "officialMatterId": "176891",
+      "officialProcessId": "9152069",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 343,
+      "year": 2026,
+      "presentedAt": "2026-12-09",
+      "officialSummary": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a utilização de recursos do Fundo de Participação dos Estados e do Distrito Federal e do Fundo de Participação dos Municípios no pagamento de ocupantes de cargos em comissão que não sejam titulares de cargo público efetivo.",
+      "authorSummary": "Senador Eduardo Girão (NOVO/CE)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-5976",
+          "name": "Eduardo Girão",
+          "party": "NOVO",
+          "state": "CE",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176891",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9152069",
+      "stage": "AGUARDANDO DESPACHO",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Autuado o Projeto de Lei Complementar nº 343/2026. O projeto vai à publicação."
+        }
+      ],
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta busca vedar a utilização de recursos do Fundo de Participação dos Estados e do Distrito Federal e do Fundo de Participação dos Municípios no pagamento de ocupantes de cargos em comissão que não sejam titulares de cargo público efetivo.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "8df7c7e76a48fd65214fe0866f243719967825874dbfe36f5ddb5830491bf485"
+    },
+    {
+      "id": "senado-processo-9152712",
+      "officialMatterId": "176900",
+      "officialProcessId": "9152712",
+      "house": "Senado",
+      "type": "PEC",
+      "number": 27,
+      "year": 2026,
+      "presentedAt": "2026-12-09",
+      "officialSummary": "Altera a Constituição Federal para assegurar aos membros de Poder e aos agentes públicos o direito à licença à gestante e à licença-paternidade.",
+      "authorSummary": "Senadora Soraya Thronicke (PSB/MS), Senador Confúcio Moura (MDB/RO), Senadora Zenaide Maia (PSD/RN), Senadora Mara Gabrilli (PSD/SP), Senador Flávio Arns (PSB/PR), Senadora Leila Barros (PDT/DF), Senador Jorge Kajuru (PSB/GO), Senadora Jussara Lima (PSD/PI), Senadora Damares Alves (REPUBLICANOS/DF), Senador Romário (PL/RJ), Senador Chico Rodrigues (PSB/RR), Senador Paulo Paim (PT/RS), Senadora Eliziane Gama (PSD/MA), Senador Humberto Costa (PT/PE), Senador Randolfe Rodrigues (PT/AP), Senador Fabiano Contarato (PT/ES), Senador Rogério Carvalho (PT/SE), Senadora Roberta Acioly (REPUBLICANOS/RR), Senador Weverton (PDT/MA), Senador Laércio Oliveira (PP/SE), Senador Astronauta Marcos Pontes (PL/SP), Senadora Ivete da Silveira (MDB/SC), Senadora Daniella Ribeiro (PP/PB), Senador Renzo Braz (PP/MG), Senador Jayme Campos (UNIÃO/MT), Senador Alessandro Vieira (MDB/SE), Senadora Dra. Eudócia (PSDB/AL), Senadora Leany Lemos (PSB/DF)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-5988",
+          "name": "Soraya Thronicke",
+          "party": "PSB",
+          "state": "MS",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-475",
+          "name": "Confúcio Moura",
+          "party": "MDB",
+          "state": "RO",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 2,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5783",
+          "name": "Zenaide Maia",
+          "party": "PSD",
+          "state": "RN",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 3,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5376",
+          "name": "Mara Gabrilli",
+          "party": "PSD",
+          "state": "SP",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 4,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-345",
+          "name": "Flávio Arns",
+          "party": "PSB",
+          "state": "PR",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 5,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5979",
+          "name": "Leila Barros",
+          "party": "PDT",
+          "state": "DF",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 6,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5895",
+          "name": "Jorge Kajuru",
+          "party": "PSB",
+          "state": "GO",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 7,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-6369",
+          "name": "Jussara Lima",
+          "party": "PSD",
+          "state": "PI",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 8,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-6335",
+          "name": "Damares Alves",
+          "party": "REPUBLICANOS",
+          "state": "DF",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 9,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5322",
+          "name": "Romário",
+          "party": "PL",
+          "state": "RJ",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 10,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-470",
+          "name": "Chico Rodrigues",
+          "party": "PSB",
+          "state": "RR",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 11,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-825",
+          "name": "Paulo Paim",
+          "party": "PT",
+          "state": "RS",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 12,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5718",
+          "name": "Eliziane Gama",
+          "party": "PSD",
+          "state": "MA",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 13,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5008",
+          "name": "Humberto Costa",
+          "party": "PT",
+          "state": "PE",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 14,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5012",
+          "name": "Randolfe Rodrigues",
+          "party": "PT",
+          "state": "AP",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 15,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5953",
+          "name": "Fabiano Contarato",
+          "party": "PT",
+          "state": "ES",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 16,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5352",
+          "name": "Rogério Carvalho",
+          "party": "PT",
+          "state": "SE",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 17,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-6025",
+          "name": "Roberta Acioly",
+          "party": "REPUBLICANOS",
+          "state": "RR",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 18,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5411",
+          "name": "Weverton",
+          "party": "PDT",
+          "state": "MA",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 19,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-4811",
+          "name": "Laércio Oliveira",
+          "party": "PP",
+          "state": "SE",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 20,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-6009",
+          "name": "Astronauta Marcos Pontes",
+          "party": "PL",
+          "state": "SP",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 21,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-6010",
+          "name": "Ivete da Silveira",
+          "party": "MDB",
+          "state": "SC",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 22,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5998",
+          "name": "Daniella Ribeiro",
+          "party": "PP",
+          "state": "PB",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 23,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5257",
+          "name": "Renzo Braz",
+          "party": "PP",
+          "state": "MG",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 24,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-4531",
+          "name": "Jayme Campos",
+          "party": "UNIÃO",
+          "state": "MT",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 25,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5982",
+          "name": "Alessandro Vieira",
+          "party": "MDB",
+          "state": "SE",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 26,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5906",
+          "name": "Dra. Eudócia",
+          "party": "PSDB",
+          "state": "AL",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 27,
+          "partyContext": "resumo oficial da autoria"
+        },
+        {
+          "id": "senado-parlamentar-5977",
+          "name": "Leany Lemos",
+          "party": "PSB",
+          "state": "DF",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 28,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176900",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9152712",
+      "stage": "AGUARDANDO DESPACHO",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "description": "Autuada a Proposta de Emenda à Constituição nº 27/2026. A proposta vai à publicação"
+        }
+      ],
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta busca assegurar aos membros de Poder e aos agentes públicos o direito à licença à gestante e à licença-paternidade.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "b005bf2898a929751bd221e91d56d8fea8c091b9dfe173eb9aa6620b671083b3"
     }
   ],
   "events": [
+    {
+      "id": "senado-informe-2338296",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-10",
+      "occurredAt": "2026-12-10 01:30:36",
+      "kind": "Tramitação",
+      "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026)  \nAprovado calendário especial para a Proposta, após pedido de verificação de votação (Requerimento nº 863, de 2026, encaminhado à publicação); (Sim: 52; Não: 23; Presidente: 1; Total: 76). \nEmendas nºs 1 a 3 encaminhadas à publicação. \nParecer nº 271/2026-Plen/SF apresentado pelo Senador Camilo Santana e encaminhado à publicação [favorável à proposta, com acolhimento parcial da Emenda nº 3, nos termos da Emenda nº 4 (Substitutivo), que apresenta, e pela rejeição das demais emendas]. \nDiscussão da matéria encerrada em 1º turno. \nDeferido o destaque para votação em separado do art. 165-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 859, de 2026, encaminhado à publicação). \nPrejudicado o destaque para votação em separado do art. 212-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 860, de 2026, encaminhado à publicação). \nRetirado pelo autor o destaque para votação em separado do inciso V do § 21 do art. 166 da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 868, de 2026, encaminhado à publicação). \nPrejudicado o destaque para votação em separado do art. 212-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 873, de 2026, encaminhado à publicação). \nDeferido o destaque para votação em separado do § 8º do art. 165-A do Substitutivo do Relator (Requerimento nº 875, de 2026, encaminhado à publicação). \nA Presidência suspende a presente Sessão Deliberativa, que continuará amanhã, quinta-feira, dia 10 de dezembro, às 10 horas. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-286",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T19:56",
+      "kind": "Tramitação",
+      "description": "Parecer recebido para publicação.",
+      "stage": "Aguardando Instalação de Comissão Temporária",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-287",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T00:00",
+      "kind": "Tramitação",
+      "description": "Encaminhada à publicação. Parecer da Comissão de Constituição e Justiça e de Cidadania Publicado em avulso e no DCD de 10/12/2026, Letra B.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2434636-23",
+      "proposalId": "camara-proposicao-2434636",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Lido o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA), pelo Deputado Tarcísio Motta (PSOL-RJ).",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2434636/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2434636-24",
+      "proposalId": "camara-proposicao-2434636",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Iniciada a Discussão.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2434636/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2434636-25",
+      "proposalId": "camara-proposicao-2434636",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Encerrada a Discussão.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2434636/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2434636-26",
+      "proposalId": "camara-proposicao-2434636",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Iniciada a Votação da Matéria.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2434636/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2434636-27",
+      "proposalId": "camara-proposicao-2434636",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovado o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA)",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2434636/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2462768-31",
+      "proposalId": "camara-proposicao-2462768",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovados os Requerimentos de Adiamentos de Discussão, dos Deputados Capitão Alden e Sanderson.",
+      "stage": "Pronta para Pauta",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462768/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74156",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2467795-19",
+      "proposalId": "camara-proposicao-2467795",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T14:00",
+      "kind": "Tramitação",
+      "description": "Dispensada a leitura do Parecer, de acordo com o inciso VI do art. 57 do RICD, por solicitação da Dep. Amanda Gentil (PP-MA).",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2467795/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220530",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2467795-20",
+      "proposalId": "camara-proposicao-2467795",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T14:00",
+      "kind": "Tramitação",
+      "description": "Aprovado o Parecer.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2467795/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220530",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2494370-32",
+      "proposalId": "camara-proposicao-2494370",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado de pauta, de ofício, em razão da ausência do Relator.",
+      "stage": "Pronta para Pauta",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2494370/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2503998-90",
+      "proposalId": "camara-proposicao-2503998",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T17:12",
+      "kind": "Apresentação",
+      "description": "Apresentação do DOC n. 2145/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1800/2026 comunica restituição de Projeto de Lei sancionado\".",
+      "stage": "Transformado em Norma Jurídica",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2503998/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220703",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2525081-19",
+      "proposalId": "camara-proposicao-2525081",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T11:21",
+      "kind": "Tramitação",
+      "description": "Informativo CONOF.",
+      "stage": "Pronta para Pauta",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525081/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-13",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T20:43",
+      "kind": "Tramitação",
+      "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Daniel Agrobom (PSD/GO).",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-14",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T13:55",
+      "kind": "Tramitação",
+      "description": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2623565-13",
+      "proposalId": "camara-proposicao-2623565",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T13:55",
+      "kind": "Tramitação",
+      "description": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623565/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2652977-9",
+      "proposalId": "camara-proposicao-2652977",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T12:49",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 4645/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelas Deputada Coronel Fernanda (PL/MT) e outros, que \"Requer regime de urgência para a apreciação do PLP 300/2026, que “Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento”\".",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652977/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2663695-1",
+      "proposalId": "camara-proposicao-2663695",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T13:05",
+      "kind": "Apresentação",
+      "description": "Apresentação do PLP n. 340/2026 (Projeto de Lei Complementar), pelo Deputado José Medeiros (PL/MT), que \"Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, e as Leis nº 11.540, de 12 de novembro de 2007, e nº 10.184, de 12 de fevereiro de 2001, para aperfeiçoar medidas de gestão fiscal, preservar a utilização de créditos tributários legítimos, assegurar previsibilidade às transferências federativas, proteger o financiamento da ciência, tecnologia e inovação e resguardar a competitividade das exportações brasileiras\".",
+      "stage": "Apresentação de Proposição",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663695/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2663719-1",
+      "proposalId": "camara-proposicao-2663719",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09T13:48",
+      "kind": "Apresentação",
+      "description": "Apresentação do PLP n. 341/2026 (Projeto de Lei Complementar), pelos Deputados Amom Mandel (REPUBLIC/AM) e Thiago de Joaldo REPUBLIC  , que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público\".",
+      "stage": "Apresentação de Proposição",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663719/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337522",
+      "proposalId": "senado-processo-9142508",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 13:19:48",
+      "kind": "Tramitação",
+      "description": "Matéria aguardando distribuição.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9142508",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337528",
+      "proposalId": "senado-processo-9121553",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 13:29:00",
+      "kind": "Tramitação",
+      "description": "Distribuído ao Senador Veneziano Vital do Rêgo, para emitir relatório.",
+      "stage": "MATÉRIA COM A RELATORIA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9121553",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337529",
+      "proposalId": "senado-processo-9134768",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 13:30:00",
+      "kind": "Tramitação",
+      "description": "Distribuído ao Senador Esperidião Amin, para emitir relatório.",
+      "stage": "MATÉRIA COM A RELATORIA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337595",
+      "proposalId": "senado-processo-9151583",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 14:37:41",
+      "kind": "Tramitação",
+      "description": "Autuado o Projeto de Lei Complementar nº 342/2026. O projeto vai à publicação.",
+      "stage": "AGUARDANDO DESPACHO",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9151583",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337667",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 15:39:57",
+      "kind": "Tramitação",
+      "description": " Recebido o Requerimento nº 857, de 2026, da Liderança do UNIÃO, que solicita destaque para votação em separado do art. 212-A, constante do art. 1º da Proposta.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337915",
+      "proposalId": "senado-processo-9152069",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 16:05:54",
+      "kind": "Tramitação",
+      "description": "Autuado o Projeto de Lei Complementar nº 343/2026. O projeto vai à publicação.",
+      "stage": "AGUARDANDO DESPACHO",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9152069",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337920",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 16:13:22",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 859, de 2026, da Liderança do PL, que solicita destaque para votação em separado do art. 165-A, constante do art. 1º da Proposta. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337934",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 16:48:34",
+      "kind": "Tramitação",
+      "description": "Recebida a Emenda nº 1, do Senador Flávio Arns e outros Senadores.  ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2337975",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 17:06:01",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 860, de 2026, da Liderança do REPUBLICANOS, que solicita destaque para votação em separado do art. 212-A, constante do art. 1º da Proposta.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338026",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 17:38:26",
+      "kind": "Tramitação",
+      "description": "Designado Relator de Plenário o Senador Camilo Santana.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338059",
+      "proposalId": "senado-processo-9152712",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 18:26:59",
+      "kind": "Tramitação",
+      "description": "Autuada a Proposta de Emenda à Constituição nº 27/2026. A proposta vai à publicação",
+      "stage": "AGUARDANDO DESPACHO",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9152712",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338070",
+      "proposalId": "senado-processo-9145055",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:04:32",
+      "kind": "Tramitação",
+      "description": "A matéria vai à Comissão de Constituição, Justiça e Cidadania.  ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9145055",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338085",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:02:18",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338095",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:07:41",
+      "kind": "Tramitação",
+      "description": "Recebidas as Emendas nºs 2 e 3, do Senador Rogerio Marinho e outros Senadores.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338098",
+      "proposalId": "senado-processo-9097244",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:15:23",
+      "kind": "Tramitação",
+      "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026) \nUrgência aprovada para a matéria (Requerimento nº 823, de 2026). \nParecer nº 264/2026-Plen/SF apresentado pelo Senador Styvenson Valentim e encaminhado à publicação (favorável ao projeto). \nDiscussão da matéria encerrada. \nProjeto aprovado (Sim: 72; Não: 0; Presidente: 1; Total: 73). \nA matéria vai à sanção. \nA Câmara dos Deputados será comunicada. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338125",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:44:59",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 865, de 2026, da Liderança do PL, que solicita destaque para votação em separado da Emenda nº 2. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338127",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:50:09",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 866, de 2026, da Liderança do PL, que solicita destaque para votação em separado da Emenda nº 3.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338130",
+      "proposalId": "senado-processo-9145055",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:55:37",
+      "kind": "Tramitação",
+      "description": "Matéria aguardando distribuição.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9145055",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338139",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 19:31:29",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 864, de 2026, da Liderança do UNIÃO, que solicita retirada do Requerimento nº 857, de 2026.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338150",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 20:30:00",
+      "kind": "Tramitação",
+      "description": "Recebido Relatório do Senador Camilo Santana.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338153",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 20:52:35",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 868, de 2026, da Liderança do PP, que solicita destaque para votação em separado do inciso V do § 21 do art. 166 da Constituição Federal. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338166",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 20:46:54",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 867, de 2026, da Liderança do UNIÃO, que solicita destaque para votação em separado da Emenda nº 1.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338167",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 20:54:39",
+      "kind": "Tramitação",
+      "description": "Recebido novo Relatório do Senador Camilo Santana.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338174",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 22:15:24",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 874, de 2026, da Liderança do PL, de retirada do Requerimento nº 870, de 2026, em caráter definitivo.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338198",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 21:04:46",
+      "kind": "Tramitação",
+      "description": "Recebidos os Requerimentos da Liderança do PL: \n- nº 869, de 2026, que solicita retirada do Requerimento nº 866, de 2026;\n- nº 870, de 2026, que solicita destaque para votação em separado do §3º do art. 164-B, constante do art. 1º da Proposta;\n- nº 871, de 2026, que solicita retirada do Requerimento nº 865, de 2026.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338201",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 21:18:48",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 872, de 2026, da Liderança do UNIÃO, que solicita retirada do Requerimento nº 867, de 2026.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338203",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 21:26:11",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 873, de 2026, da Liderança do PL, que solicita destaque do art. 212-A, constante do art. 1º da Proposta.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2338217",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-09",
+      "occurredAt": "2026-12-09 22:25:41",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 875, de 2026, da Liderança do PL, que solicita destaque do §8º do art. 165-A, constante do substitutivo à Proposta.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
     {
       "id": "camara-tramitacao-1228863-225",
       "proposalId": "camara-proposicao-1228863",
@@ -14225,286 +15785,16 @@
       "vote": null
     },
     {
-      "id": "camara-tramitacao-1228863-227",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Votação do Requerimento de Retirada de Pauta, de autoria dos Deputados Talíria Petrone e Tarcísio Motta",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-228",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Rejeitado o Requerimento de Retirada de Pauta.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-229",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Prejudicado o Requerimento de Retirada de Pauta, de autoria da Deputada Juliana Cardoso",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-230",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Prejudicado o Requerimento de Adiamento de Discussão, de autoria do Deputado Reimont (Federação PT-PCdoB-PV)",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-231",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T16:17",
-      "kind": "Tramitação",
-      "description": "Apresentação do PRL n. 2 PEC03215 (Parecer do Relator), pelo Deputado Mendonça Filho (PL/PE).",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-232",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T16:17",
-      "kind": "Tramitação",
-      "description": "Parecer do Relator, Dep. Mendonça Filho (PL-PE), pela aprovação desta, e das PEC 8/2026 e PEC 9/2026, apensadas, na forma do Substitutivo apresentado.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-233",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Iniciada a Discussão.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-234",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Discutiram a Matéria: os Deputados Tarcísio Motta (PSOL/RJ), Delegado Palumbo (PODE/SP), Orlando Silva (PCdoB/SP), Bia Kicis (PL/DF), Juliana Cardoso (PT/SP), Talíria Petrone (PSOL/RJ), Benes Leocádio (UNIÃO/RN), Alencar Santana (PT/SP), Delegado Paulo Bilynskyj (PL/SP) e Da Vitoria (PP/ES).",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-235",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Votação do Requerimento de Encerramento de Discussão, de autoria do Deputado Capitão Alden.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-236",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Encaminhou a votação o Deputado Capitão Alden.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-237",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Aprovado o Requerimento de Encerramento de Discussão. Encerrada a discussão.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-238",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Usou da palavra, para réplica, o Relator, Deputado Mendonça Filho.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-240",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Votação do Requerimento de Adiamento de Votação, de autoria da Deputada Talíria Petrone",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-241",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Encaminhou a votação a Deputada Talíria Petrone",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-242",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Rejeitado o Requerimento de Adiamento de Votação",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-243",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Iniciada a Votação da Matéria",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-244",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Encaminharam a votação os Deputados Guilherme Derrite, Talíria Petrone, Sargento Fahur e Juliana Cardoso",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
-      "id": "camara-tramitacao-1228863-245",
-      "proposalId": "camara-proposicao-1228863",
-      "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
-      "kind": "Tramitação",
-      "description": "Aprovado o Parecer ressalvado o Destaque com o seguinte Resultado: 22 votos 'Sim', 7 votos 'Não'. Quórum de votação: 29 votos., apresentaram votos em separado as Deputadas Juliana Cardoso e Talíria Petrone.",
-      "stage": "Aguardando Encaminhamento",
-      "target": "Objeto não classificado pela coleta",
-      "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
-      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
-      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
-      "vote": null
-    },
-    {
       "id": "camara-tramitacao-1228863-246",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
+      "occurredAt": "2026-12-08T09:06",
       "kind": "Tramitação",
-      "description": "Votação do DTQ 1, de autoria da bancada da Fdr PT-PCdoB-PV",
+      "description": "Apresentação do VTS n. 1 PEC03215 (Voto em Separado), pela Deputada Juliana Cardoso (PT/SP -Fdr PT-PCdoB-PV).",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14513,13 +15803,13 @@
       "id": "camara-tramitacao-1228863-247",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
+      "occurredAt": "2026-12-08T10:06",
       "kind": "Tramitação",
-      "description": "Encaminhou a votação a Deputada Juliana Cardoso.",
+      "description": "Apresentação do VTS n. 2 PEC03215 (Voto em Separado), pelas Deputada Talíria Petrone (PSOL/RJ -Fdr PSOL-REDE) e outros.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14530,11 +15820,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Aprovada a matéria destacada. Fica mantido o texto do Relator.",
+      "description": "Votação do Requerimento de Retirada de Pauta, de autoria dos Deputados Talíria Petrone e Tarcísio Motta",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14545,11 +15835,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Votação do DTQ 6 de autoria da bancada da Fdr PSOL-REDE.",
+      "description": "Encaminhou a votação a Deputada Talíria Petrone",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14560,11 +15850,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Encaminhou a votação a Deputada Talíria Petrone",
+      "description": "Rejeitado o Requerimento de Retirada de Pauta.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14575,11 +15865,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Rejeitada a matéria destacada. Fica modificado o texto do Relator.",
+      "description": "Prejudicado o Requerimento de Retirada de Pauta, de autoria da Deputada Juliana Cardoso",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14590,11 +15880,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Votação do DTQ 4, da bancada da Fdr PT-PCdoB-PV",
+      "description": "Prejudicado o Requerimento de Adiamento de Discussão, de autoria do Deputado Reimont (Federação PT-PCdoB-PV)",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14605,11 +15895,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Encaminharam a votação os Deputados Juliana Cardoso e Guilherme Derrite.",
+      "description": "Iniciada a Discussão.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14620,11 +15910,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Aprovada a matéria destacada. Fica mantido o texto do Relator.",
+      "description": "Discutiram a Matéria: os Deputados Tarcísio Motta (PSOL/RJ), Delegado Palumbo (PODE/SP), Talíria Petrone (PSOL/RJ), Delegado Paulo Bilynskyj (PL/SP), Orlando Silva (PCdoB/SP), Bia Kicis (PL/DF), Juliana Cardoso (PT/SP), Benes Leocádio (UNIÃO/RN), Alencar Santana (PT/SP) e Da Vitoria (PP/ES).",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14633,13 +15923,13 @@
       "id": "camara-tramitacao-1228863-255",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-08",
-      "occurredAt": "2026-12-08T20:02",
+      "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Apresentação do PRR n. 1 PEC03215 (Parecer Reformulado), pelo Deputado Mendonça Filho (PL/PE).",
+      "description": "Votação do Requerimento de Encerramento de Discussão, de autoria do Deputado Capitão Alden.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14650,11 +15940,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Votação do DTQ 3,da bancada da Fdr PT-PCdoB-PV",
+      "description": "Encaminharam a votação o Deputado Capitão Alden e a Deputada Talíria Petrone.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14665,11 +15955,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
-      "description": "Encaminhou a votação a Deputada Juliana Cardoso.",
+      "description": "Aprovado o Requerimento de Encerramento de Discussão. Encerrada a discussão.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14678,13 +15968,13 @@
       "id": "camara-tramitacao-1228863-258",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-08",
-      "occurredAt": "2026-12-08T10:00",
+      "occurredAt": "2026-12-08T16:17",
       "kind": "Tramitação",
-      "description": "Aprovada a matéria destacada. Fica mantido o texto do Relator.",
+      "description": "Apresentação do PRL n. 2 PEC03215 (Parecer do Relator), pelo Deputado Mendonça Filho (PL/PE).",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14693,13 +15983,328 @@
       "id": "camara-tramitacao-1228863-259",
       "proposalId": "camara-proposicao-1228863",
       "date": "2026-12-08",
+      "occurredAt": "2026-12-08T16:17",
+      "kind": "Tramitação",
+      "description": "Parecer do Relator, Dep. Mendonça Filho (PL-PE), pela aprovação desta, e das PEC 8/2026 e PEC 9/2026, apensadas, na forma do Substitutivo apresentado.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-261",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Usou da palavra, para réplica, o Relator, Deputado Mendonça Filho.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-262",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do Requerimento de Adiamento de Votação, de autoria da Deputada Talíria Petrone",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-263",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a votação a Deputada Talíria Petrone",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-264",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Rejeitado o Requerimento de Adiamento de Votação",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-265",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Iniciada a Votação da Matéria",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-266",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a votação os Deputados Guilherme Derrite, Talíria Petrone, Sargento Fahur e Juliana Cardoso",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-267",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovado o Parecer ressalvado o Destaque com o seguinte Resultado: 22 votos 'Sim', 7 votos 'Não'. Quórum de votação: 29 votos., apresentaram votos em separado as Deputadas Juliana Cardoso e Talíria Petrone.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-268",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 1, de autoria da bancada da Fdr PT-PCdoB-PV, para votação em separado do art. 1º do Substitutivo apresentado à PEC 32/2015.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-269",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a votação a Deputada Juliana Cardoso.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-270",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada a matéria destacada. Fica mantido o texto do Relator.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-271",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 6 de autoria da bancada da Fdr PSOL-REDE, para votação em separado do termo \"penais\", com vistas à sua supressão, constante do inciso I do art. 288 da CF, alterado pelo art. 1º do Substitutivo.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-272",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a votação a Deputada Talíria Petrone e o Deputado Mendonça Filho.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-273",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Rejeitada a matéria destacada. Fica modificado o texto do Relator.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-274",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 4, da bancada da Fdr PT-PCdoB-PV, para votação em separado do art. 2º do Substitutivo apresentado à PEC 32/2015, com vista à sua supressão.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-275",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a votação os Deputados Juliana Cardoso e Guilherme Derrite.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-276",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T20:02",
+      "kind": "Tramitação",
+      "description": "Apresentação do PRR n. 1 PEC03215 (Parecer Reformulado), pelo Deputado Mendonça Filho (PL/PE).",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-277",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada a matéria destacada. Fica mantido o texto do Relator.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-278",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 3,da bancada da Fdr PT-PCdoB-PV para votação em separado do art. 3º do Substitutivo apresentado à PEC 32/15.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-279",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a votação a Deputada Juliana Cardoso.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-280",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
+      "occurredAt": "2026-12-08T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada a matéria destacada. Fica mantido o texto do Relator.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-281",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-08",
       "occurredAt": "2026-12-08T10:00",
       "kind": "Tramitação",
       "description": "Concluída a aprovação da matéria após a apreciação dos destaques com Parecer Reformulado, apresentaram votos em separado as Deputadas Juliana Cardoso e Talíria Petrone.",
       "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -14756,10 +16361,10 @@
       "occurredAt": "2026-12-08T14:30",
       "kind": "Tramitação",
       "description": "Prejudicados os Requerimentos de Retirada de Pauta e de Votação Nominal do Requerimento de Retirada de Pauta, de autoria do Deputado Alencar Santana, em razão da ausência do Autor.",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "vote": null
@@ -14771,10 +16376,10 @@
       "occurredAt": "2026-12-08T14:30",
       "kind": "Tramitação",
       "description": "Dispensada a leitura do Parecer.",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "vote": null
@@ -14786,10 +16391,10 @@
       "occurredAt": "2026-12-08T14:30",
       "kind": "Tramitação",
       "description": "Aprovado o Parecer.",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "vote": null
@@ -15115,11 +16720,11 @@
       "date": "2026-12-08",
       "occurredAt": "2026-12-08 21:48:20",
       "kind": "Tramitação",
-      "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)",
+      "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 09/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)",
       "stage": null,
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:12:04.730Z",
+      "collectedAt": "2026-12-10T06:29:23.945Z",
       "source": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
       "conflict": false,
       "vote": null
@@ -15365,16 +16970,31 @@
       "vote": null
     },
     {
+      "id": "camara-tramitacao-1228863-245",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-04",
+      "occurredAt": "2026-12-04T12:43",
+      "kind": "Tramitação",
+      "description": "Prazo de Vista Encerrado",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2441947-20",
       "proposalId": "camara-proposicao-2441947",
       "date": "2026-12-04",
       "occurredAt": "2026-12-04T12:43",
       "kind": "Tramitação",
       "description": "Prazo de Vista Encerrado",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "vote": null
@@ -15716,10 +17336,10 @@
       "occurredAt": "2026-12-04T15:34",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4629/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a apensação do Projeto de Lei Complementar nº 329, de 2026, ao Projeto de Lei Complementar nº 328, de 2026\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -15885,6 +17505,66 @@
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
       "collectedAt": "2026-12-09T02:10:40.992Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-241",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-03",
+      "occurredAt": "2026-12-03T13:37",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 66/2026 (Requerimento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer seja solicitada a órgãos e entidades da União, ao Conselho Nacional de Justiça, ao Tribunal de Contas da União e às unidades da federação a elaboração e o envio de estudostécnicos sobre os impactos da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas, nos sistemas prisional e socioeducativo e nos orçamentos estaduais\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-242",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-03",
+      "occurredAt": "2026-12-03T13:37",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 67/2026 (Requerimento para envio de Requerimento de Informação pela Comissão), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer informações ao Ministro de Estado da Justiça e Segurança Pública sobre a capacidade do sistema prisional e os custos e impactos estimados da redução da maioridade penal proposta na Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-243",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-03",
+      "occurredAt": "2026-12-03T13:37",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 68/2026 (Requerimento para envio de Requerimento de Informação pela Comissão), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer informações ao(à) Ministro(a) de Estado dos Direitos Humanos e da Cidadania sobre a capacidade, os custos e os resultados do Sistema Nacional de Atendimento Socioeducativo e sobre os impactos estimados da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-244",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-03",
+      "occurredAt": "2026-12-03T13:37",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 69/2026 (Requerimento para envio de ofício solicitando informações), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer seja solicitada à Consultoria Legislativa e à Consultoria de Orçamento e Fiscalização Financeira da Câmara dos Deputados a elaboração de estudo técnico que sistematize os estudos recebidos das unidades da federação e analise os cenários da Proposta de Emenda à Constituição nº 32, de 2015, das Propostas apensadas e das emendas apresentadas\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "vote": null
@@ -16310,6 +17990,216 @@
       "vote": null
     },
     {
+      "id": "camara-tramitacao-1228863-227",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Votação do Requerimento para Votação Nominal do Requerimento de Retirada de Pauta da PEC 32/2015, de autoria da Deputada Juliana Cardoso.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-228",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Encaminhou a votação a  Deputada Juliana Cardoso",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-229",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Rejeitado o Requerimento de Votação Nominal",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-230",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Votação do Requerimento de Retirada de Pauta, de autoria da Deputada Juliana Cardoso",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-231",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Rejeitado o Requerimento de Retirada de Pauta.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-232",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Verificação  solicitada pelo Deputado Reimont, Vice-Líder da Federação  PT-PCdoB-PV, em razão do resultado, em votação simbólica, proclamado pelo Presidente: Rejeitado. Passou-se à votação pelo processo nominal.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-233",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Rejeitado o  Requerimento de Retirada de Pauta. Resultado: 6 votos 'Sim', 21 votos 'Não'. Quórum de votação: 27 votos.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-234",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:35",
+      "kind": "Tramitação",
+      "description": "Apresentação do PRL n. 1 PEC03215 (Parecer do Relator), pelo Deputado Mendonça Filho (PL/PE).",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-235",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:35",
+      "kind": "Tramitação",
+      "description": "Parecer do Relator, Dep. Mendonça Filho (PL/PE), pela aprovação da Proposta de Emenda à Constituição n°32/2015 e das PEC n°s 8/2026 e 9/2026, apensadas, na forma do Substitutivo apresentado.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-236",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Lido o Parecer pelo Relator, Deputado Mendonça Filho.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-237",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T14:30",
+      "kind": "Tramitação",
+      "description": "Vista concedida aos membros da Comissão.",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-238",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T17:27",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 63/2026 (Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer a designação de grupo de membros desta Comissão Especial para realizar missão oficial ao exterior, destinada a conhecer e coletar informações sobre a aplicação da legislação de responsabilização de adolescentes em outros países, e o encaminhamento da solicitação ao Presidente da Câmara dos Deputados\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-239",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T17:27",
+      "kind": "Tramitação",
+      "description": "Apresentação do REQ n. 65/2026 (Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer a realização de diligências externas em unidades dos sistemas prisional e socioeducativo e em órgãos do sistema de justiça de diferentes unidades da federação, para instruir a apreciação da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-1228863-240",
+      "proposalId": "camara-proposicao-1228863",
+      "date": "2026-12-02",
+      "occurredAt": "2026-12-02T17:27",
+      "kind": "Apresentação",
+      "description": "Apresentação do REQ n. 64/2026 (Requerimento de Audiência Pública), pelo Orlando Silva (PCdoB-SP), que: \"Requer a realização de ciclo de três audiências públicas, em caráter presencial, para instruir a apreciação da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas, com a participação de gestores dos sistemasprisional e socioeducativo, de organismos internacionais e especialistas, e de familiares de adolescentes e de vítimas da violência\".",
+      "stage": "Aguardando Encaminhamento",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1228863/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2307351-21",
       "proposalId": "camara-proposicao-2307351",
       "date": "2026-12-02",
@@ -16571,10 +18461,10 @@
       "occurredAt": "2026-12-02T10:00",
       "kind": "Tramitação",
       "description": "Dispensada a leitura do Parecer.",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "vote": null
@@ -16586,10 +18476,10 @@
       "occurredAt": "2026-12-02T10:00",
       "kind": "Tramitação",
       "description": "Vista à Deputada Laura Carneiro.",
-      "stage": "Aguardando Vistas",
+      "stage": "Aguardando Encaminhamento",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2441947/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "vote": null
@@ -16706,10 +18596,10 @@
       "occurredAt": "2026-12-02T15:29",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 329/2026 (Projeto de Lei Complementar), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -16721,10 +18611,10 @@
       "occurredAt": "2026-12-02T17:49",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4606/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Paulo Teixeira (PT/SP -Fdr PT-PCdoB-PV) e outros, que \"Requer regime de urgência para apreciação do Projeto de Lei Complementar nº 329, de 2026\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-10T06:28:07.651Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661285/tramitacoes",
       "rapporteurId": null,
       "vote": null
