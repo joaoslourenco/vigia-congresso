@@ -15039,6 +15039,10 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-10",
+          "description": "Apresentação do REQ n. 4659/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Josenildo (PDT/AP), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a Proposta de Emenda à Constituição nº 17, de 2024\"."
+        },
+        {
           "date": "2026-12-08",
           "description": "Apresentação do REQ n. 4634/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Priscila Costa (PL/CE), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
         },
@@ -15067,7 +15071,7 @@
           "description": "Apresentação do REQ n. 4565/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado André Figueiredo (PDT/CE), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 82, de 2007, na Ordem do Dia do Plenário\"."
         }
       ],
-      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "collectedAt": "2026-12-11T08:15:11.891Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -16787,6 +16791,10 @@
       "stage": "APROVADA",
       "history": [
         {
+          "date": "2026-12-10",
+          "description": "Anexado o texto revisado."
+        },
+        {
           "date": "2026-12-09",
           "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026) \nUrgência aprovada para a matéria (Requerimento nº 823, de 2026). \nParecer nº 264/2026-Plen/SF apresentado pelo Senador Styvenson Valentim e encaminhado à publicação (favorável ao projeto). \nDiscussão da matéria encerrada. \nProjeto aprovado (Sim: 72; Não: 0; Presidente: 1; Total: 73). \nA matéria vai à sanção. \nA Câmara dos Deputados será comunicada. "
         },
@@ -16827,7 +16835,7 @@
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "collectedAt": "2026-12-11T08:16:23.759Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
