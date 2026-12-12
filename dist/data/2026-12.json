@@ -67,9 +67,10 @@
     "2026-12-11": {
       "status": "partial",
       "sources": {
-        "camara": "partial"
+        "camara": "partial",
+        "senado": "partial"
       },
-      "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
     }
   },
   "proposals": [
@@ -359,10 +360,234 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2119881",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
-      "stage": "Aguardando Deliberação",
+      "stage": "Arquivada",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-11",
+          "description": "Continuação da votação em primeiro turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do Requerimento do Dep. Gilson Marques, que solicita a retirada de pauta desta Proposta de Emenda à Constituição."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação o Deputado Hildo Rocha (MDB/MA)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° (para rejeição) da PEC 26/2026. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação o Deputado Glauber Braga (PSOL/RJ)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 358; Não: 122; Total: 480."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 14 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, admitidas essas doações exclusivamente na hipótese de aplicação do disposto no § 21 do art. 166 desta Constituição\", constante do § 10 do Art. 17 da Constituição Federal, alterado pelo Art. 1º da PEC 26/2026. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Doutor Luizinho (PP/RJ) e Fernanda Melchionna (PSOL/RS)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 5 (NOVO): Destaque para Votação em Separado do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da PEC nº 26/2026. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Fernanda Melchionna (PSOL/RS)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 367; Não: 120; Total: 487."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 17 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 2º, do art. 2º da PEC 26/20226, apensada, com vista a sua supressão. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação a Deputada Jandira Feghali (PCdoB/RJ)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 421; Não: 38; Total: 459."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 10 (PSB): Destaque para Votação em Separado do art. 5º da Proposta de Emenda à Constituição nº 26, de 2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 10; Não: 446; Total: 456."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "A matéria vai ao segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 2 (NOVO): Destaque para Votação em Separado - Turno 1 - do art. 165A da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 4 (PL): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 6 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 7 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Prejudicado o DTQ 8 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 9 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 11 (PL): Destaque para Votação em Separado do § 5º, do art. 149, constante no artigo 1º do texto da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 12 (PL): Destaque para Votação em Separado do inciso V, do § 21, do art. 166, constante no artigo 1º do texto da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 13 (PL): Destaque para Votação em Separado do §2º, do art. 109 constante do art. 1º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Prejudicado o DTQ 15 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Prejudicado o DTQ 16 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 18 (PL): Destaque para Votação em Separado do § 5º-A do art. 100 da Constituição Federal, constante do art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada à Proposta de Emenda à Constituição nº 287, de 2016, e, por arrastamento, dos §§ 5º-B e 5º-C do mesmo art. 100 e do art. 3º da Proposta de Emenda à Constituição nº 26, de 2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Discussão em segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Discutiram a Matéria: os Deputados Lindbergh Farias (PT/RJ) e Gilson Marques (NOVO/SC)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encerrada a discussão, em segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação em segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação da Matéria: os Deputados Fernanda Melchionna (PSOL/RS), Gilson Marques (NOVO/SC) e Glauber Braga (PSOL/RJ)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 23 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VIII, do § 5º-E, do art. 100, alterado pelo art. 1º da PEC 26/2026 - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação o Deputado Paulo Pimenta (PT/RS)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 22 (NOVO): Destaque para Votação em Separado do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26 - 2º Turno. (161, I) ."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Rogério Correia (PT/MG)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 360; Não: 104; Total: 464."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 19 (Fdr PSOL-REDE): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Fernanda Melchionna (PSOL/RS) e Hildo Rocha (MDB/MA)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 20 (NOVO): Destaque para Votação em Separado Turno 2 do(a) do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada e, apresentado a PEC 287/2016. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 21 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão, apresentado a PEC 287/2016 - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 24 (PL): Destaque para Votação em Separado do inciso II, do § 21, do Art. 166 da CF, constante do Art. 1° da PEC 26/2026 - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 25 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do(a) parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação da Redação Final."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Aprovada a Redação Final."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Vai à promulgação a parte da Proposta de Emenda à Constituição nº 26, de 2026, não alterada por esta Casa, ou seja, a parte comum e autônoma da Proposta."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Matéria aprovada Em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão). Esta proposição fica prejudicada, na forma do art. 191 do RICD."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Desapensação da PEC nº 26, de 2026, apensado, em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026.. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão)"
+        },
         {
           "date": "2026-12-10",
           "description": "Despaho exarado na PEC nº 26/2026, conforme o seguinte teor: \"Apense-se a Proposta de Emenda à Constituição n. 26/2026 à Proposta de Emenda à Constituição n. 287/2016. Publique-se.\"3214215"
@@ -436,12 +661,12 @@
           "description": "Adiada a continuação da votação, em primeiro turno, em face do encerramento da Sessão."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta busca dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "356b85a12de350215178daed538d4038248e321593b972d896dcbfe608c73d1d"
+      "summarySourceHash": "356b85a12de350215178daed538d4038248e321593b972d896dcbfe608c73d1d",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2241832",
@@ -7881,6 +8106,14 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-11",
+          "description": "Adiada a votação em face do encerramento da Sessão."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Matéria não apreciada em face do encerramento da Sessão."
+        },
+        {
           "date": "2026-12-10",
           "description": "Matéria não apreciada em face do encerramento da Sessão."
         },
@@ -7897,7 +8130,7 @@
           "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -8040,6 +8273,14 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-11",
+          "description": "Adiada a votação em face do encerramento da Sessão."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Matéria não apreciada em face do encerramento da Sessão."
+        },
+        {
           "date": "2026-12-10",
           "description": "Matéria não apreciada em face do encerramento da Sessão."
         },
@@ -8064,7 +8305,7 @@
           "description": "Designado Relator, Dep. Marangoni (PODE-SP)."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta busca permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10732,7 +10973,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662080",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662080",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10741,7 +10982,7 @@
           "description": "Apresentação do PLP n. 330/2026 (Projeto de Lei Complementar), pelos Deputados Arnaldo Jardim (CIDADANIA/SP) e Sergio Souza MDB       , que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito\"."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta busca manutenção do adequado tratamento tributário às cooperativas de crédito.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10773,7 +11014,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662103",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662103",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10782,7 +11023,7 @@
           "description": "Apresentação do PLP n. 331/2026 (Projeto de Lei Complementar), pelo Deputado Célio Studart (PSD/CE), que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais) \"."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta busca vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais).",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -10855,7 +11096,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662192",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662192",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -10864,7 +11105,7 @@
           "description": "Apresentação do PLP n. 333/2026 (Projeto de Lei Complementar), pelo Deputado Capitão Augusto (PL/SP), que \"Estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências\"."
         }
       ],
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -11373,12 +11614,12 @@
           "description": "Apresentação do PLP n. 344/2026 (Projeto de Lei Complementar), pelo Deputado Dimas Gadelha (PT/RJ -Fdr PT-PCdoB-PV), que \"Altera a Lei Complementar nº 187, de 16 de dezembro de 2021, para considerar, para fins de certificação das entidades beneficentes de saúde, os serviços prestados ao Sistema Único de Saúde por meio de instrumento celebrado com a Agência Brasileira de Apoio à Gestão do SUS\"."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta busca considerar, para fins de certificação das entidades beneficentes de saúde, os serviços prestados ao Sistema Único de Saúde por meio de instrumento celebrado com a Agência Brasileira de Apoio à Gestão do SUS.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "68b5d2aad447aefe41accede61bddecb733cf4a5c88fd1610ae387a7544cbe5f"
+      "summarySourceHash": "68b5d2aad447aefe41accede61bddecb733cf4a5c88fd1610ae387a7544cbe5f",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2664325",
@@ -11405,10 +11646,238 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2664325",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Promulgação",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-11",
+          "description": "Desapensação desta da PEC nº 287, de 2016, (principal: PEC 287/2016), em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Apresentação do Autógrafo."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Remessa ao Senado Federal por meio do Of. nº 311/2026/SGM-P."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Continuação da votação em primeiro turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do Requerimento do Dep. Gilson Marques, que solicita a retirada de pauta desta Proposta de Emenda à Constituição."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação o Deputado Hildo Rocha (MDB/MA)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° (para rejeição) da PEC 26/2026. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação o Deputado Glauber Braga (PSOL/RJ)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 358; Não: 122; Total: 480."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 14 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, admitidas essas doações exclusivamente na hipótese de aplicação do disposto no § 21 do art. 166 desta Constituição\", constante do § 10 do Art. 17 da Constituição Federal, alterado pelo Art. 1º da PEC 26/2026. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Doutor Luizinho (PP/RJ) e Fernanda Melchionna (PSOL/RS)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 5 (NOVO): Destaque para Votação em Separado do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da PEC nº 26/2026. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Fernanda Melchionna (PSOL/RS)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 367; Não: 120; Total: 487."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 17 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 2º, do art. 2º da PEC 26/20226, apensada, com vista a sua supressão. (161, I)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação a Deputada Jandira Feghali (PCdoB/RJ)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 421; Não: 38; Total: 459."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 10 (PSB): Destaque para Votação em Separado do art. 5º da Proposta de Emenda à Constituição nº 26, de 2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 10; Não: 446; Total: 456."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "A matéria vai ao segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 2 (NOVO): Destaque para Votação em Separado - Turno 1 - do art. 165A da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 4 (PL): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 6 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 7 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Prejudicado o DTQ 8 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 9 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 11 (PL): Destaque para Votação em Separado do § 5º, do art. 149, constante no artigo 1º do texto da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 12 (PL): Destaque para Votação em Separado do inciso V, do § 21, do art. 166, constante no artigo 1º do texto da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 13 (PL): Destaque para Votação em Separado do §2º, do art. 109 constante do art. 1º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Prejudicado o DTQ 15 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Prejudicado o DTQ 16 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 18 (PL): Destaque para Votação em Separado do § 5º-A do art. 100 da Constituição Federal, constante do art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada à Proposta de Emenda à Constituição nº 287, de 2016, e, por arrastamento, dos §§ 5º-B e 5º-C do mesmo art. 100 e do art. 3º da Proposta de Emenda à Constituição nº 26, de 2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Discussão em segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Discutiram a Matéria: os Deputados Lindbergh Farias (PT/RJ) e Gilson Marques (NOVO/SC)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encerrada a discussão, em segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação em segundo turno."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação da Matéria: os Deputados Fernanda Melchionna (PSOL/RS), Gilson Marques (NOVO/SC) e Glauber Braga (PSOL/RJ)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 23 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VIII, do § 5º-E, do art. 100, alterado pelo art. 1º da PEC 26/2026 - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminhou a Votação o Deputado Paulo Pimenta (PT/RS)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 22 (NOVO): Destaque para Votação em Separado do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26 - 2º Turno. (161, I) ."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Rogério Correia (PT/MG)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 360; Não: 104; Total: 464."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação do DTQ 19 (Fdr PSOL-REDE): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Encaminharam a Votação: os Deputados Fernanda Melchionna (PSOL/RS) e Hildo Rocha (MDB/MA)."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 20 (NOVO): Destaque para Votação em Separado Turno 2 do(a) do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada e, apresentado a PEC 287/2016. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 21 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão, apresentado a PEC 287/2016 - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 24 (PL): Destaque para Votação em Separado do inciso II, do § 21, do Art. 166 da CF, constante do Art. 1° da PEC 26/2026 - 2º Turno. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Retirado o DTQ 25 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do(a) parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Votação da Redação Final."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Aprovada a Redação Final."
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Vai à promulgação a parte da Proposta de Emenda à Constituição nº 26, de 2026, não alterada por esta Casa, ou seja, a parte comum e autônoma da Proposta."
+        },
         {
           "date": "2026-12-10",
           "description": "Recebido o Ofício nº 1837/2026 do Senado Federal, que submete à apreciação da Câmara dos Deputados, a Proposta de Emenda à Constituição n° 26, de 2026, constante do autógrafo junto, que \"Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de beneficios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Govemança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de beneficios da seguridade social nas vias administrativa e judicial; e dá outrasprovidências\"."
@@ -11423,6 +11892,10 @@
         },
         {
           "date": "2026-12-10",
+          "description": "16:00 Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)Discussão em primeiro turno.Votação do Requerimento do Dep. Kim Kataguiri, que solicita a retirada de pauta desta Proposta de Emenda à Constituição.Encaminharam a Votação: os Deputados Kim Kataguiri (MISSÃO/SP) e Hildo Rocha (MDB/MA).Rejeitado o Requerimento.Discutiram a Matéria: os Deputados Rogério Correia (PT/MG), Lindbergh Farias (PT/RJ), Hildo Rocha (MDB/MA), Fernanda Melchionna (PSOL/RS), Jandira Feghali (PCdoB/RJ), Chico Alencar (PSOL/RJ), Alencar Santana (PT/SP), Carlos Jordy (PL/RJ), Mauro Benevides Filho (UNIÃO/CE), Sâmia Bomfim (PSOL/SP), Cabo Gilberto Silva (PL/PB) e Glauber Braga (PSOL/RJ).Votação do Requerimento dos Srs. Líderes que solicita o encerramento da discussão.Encaminharam a Votação: os Deputados Paulo Pimenta (PT/RS) e Glauber Braga (PSOL/RJ).Aprovado o Requerimento.Encerrada a discussão em primeiro turno.Votação do DTQ 3 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque de Preferência da PEC 26/2026 apensada (161, IV).Encaminharam a Votação: os Deputados Mauro Benevides Filho (UNIÃO/CE) e Alencar Santana (PT/SP).Verificação da votação, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Sim: 339; Não: 102; Total: 441.  VotaçãoAprovada a Preferência. Sim: 339; Não: 102; Total: 441.  VotaçãoVotação em primeiro turno.Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.  VotaçãoEm consequência, ficam prejudicados o Substitutivo da Comissão Especial e a Proposta de Emenda à Constituição nº 287, de 2016.Adiada a continuação da votação, em primeiro turno, em face do encerramento da Sessão."
+        },
+        {
+          "date": "2026-12-10",
           "description": "Apresentação da PEC n. 26/2026 (Proposta de Emenda à Constituição), pelo Senado Federal, que \"Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências\"."
         },
         {
@@ -11434,12 +11907,53 @@
           "description": "Apresentação do REQ n. 4663/2026 (Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia), pelos Deputado Paulo Pimenta (PT/RS -Fdr PT-PCdoB-PV) e outros, que \"Requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026\"."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta busca dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
+      "summaryMethod": "rules",
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "5de5b113250a8e6f7e1f1b571356aefe4e9e0403b43913eb29ba642150801f2a",
+      "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2664813",
+      "officialMatterId": "2664813",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 345,
+      "year": 2026,
+      "presentedAt": "2026-12-11",
+      "officialSummary": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista.",
+      "authors": [
+        {
+          "id": "camara-deputado-178989",
+          "name": "Renata Abreu",
+          "party": "PODE",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2026-10-15T00:00",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178989.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2664813",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664813",
+      "stage": null,
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "description": "Apresentação do PLP n. 345/2026 (Projeto de Lei Complementar), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista\"."
+        }
+      ],
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "summary": "A proposta busca facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
       "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "5de5b113250a8e6f7e1f1b571356aefe4e9e0403b43913eb29ba642150801f2a"
+      "summarySourceHash": "a768a21b4582c7104a6e989ac60ee0de372019c15632981f562cc671d31108ec"
     },
     {
       "id": "camara-proposicao-354302",
@@ -13561,13 +14075,9 @@
         {
           "date": "2026-12-02",
           "description": "Apresentação do REQ n. 4608/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Rodrigo Gambale (PODE/SP), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
-        },
-        {
-          "date": "2026-11-27",
-          "description": "Apresentação do REQ n. 4565/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado André Figueiredo (PDT/CE), que \"Requer a inclusão da Proposta de Emenda à Constituição nº 82, de 2007, na Ordem do Dia do Plenário\"."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -13599,7 +14109,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/578904",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -13628,7 +14138,7 @@
           "description": "Prejudicados os Requerimentos de Retirada de Pauta e de Votação Nominal do Requerimento de Retirada de Pauta, de autoria do Deputado Helder Salomão, em razão da ausência do Autor."
         }
       ],
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "summary": "A proposta estabelece regras de transparência na aplicação de recursos em eventos públicos patrocinados pelo Poder Público.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -13750,13 +14260,9 @@
         {
           "date": "2026-11-30",
           "description": "Transferido para a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026, devido à decretação de luto oficial no Senado Federal de 29/11/2026 a 1º/12/2026, em razão do falecimento do ex-Presidente do Senado Federal e do Congresso Nacional, o Deputado Federal Eunício Lopes de Oliveira, do Estado do Ceará, nos termos do Ato do Presidente do Senado Federal nº 20, de 2026.\n(Pendente de apresentação de requerimento de urgência.)"
-        },
-        {
-          "date": "2026-11-27",
-          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 02/12/2026.\n(Pendente de apresentação de requerimento de urgência.)"
         }
       ],
-      "collectedAt": "2026-12-11T08:16:23.759Z",
+      "collectedAt": "2026-12-12T08:29:49.847Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -14772,6 +15278,10 @@
       "stage": "REMETIDA À CÂMARA DOS DEPUTADOS",
       "history": [
         {
+          "date": "2026-12-11",
+          "description": "Recebido da Câmara dos Deputados, para promulgação, o autógrafo da Proposta de Emenda à Constituição nº 26, de 2026.\nEstá convocada Sessão Solene do Congresso Nacional para a promulgação da Emenda Constitucional. \n\n \n\n "
+        },
+        {
           "date": "2026-12-10",
           "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026)  \nAprovado calendário especial para a Proposta, após pedido de verificação de votação (Requerimento nº 863, de 2026, encaminhado à publicação); (Sim: 52; Não: 23; Presidente: 1; Total: 76). \nEmendas nºs 1 a 3 encaminhadas à publicação. \nParecer nº 271/2026-Plen/SF apresentado pelo Senador Camilo Santana e encaminhado à publicação [favorável à proposta, com acolhimento parcial da Emenda nº 3, nos termos da Emenda nº 4 (Substitutivo), que apresenta, e pela rejeição das demais emendas]. \nDiscussão da matéria encerrada em 1º turno. \nDeferido o destaque para votação em separado do art. 165-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 859, de 2026, encaminhado à publicação). \nPrejudicado o destaque para votação em separado do art. 212-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 860, de 2026, encaminhado à publicação). \nRetirado pelo autor o destaque para votação em separado do inciso V do § 21 do art. 166 da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 868, de 2026, encaminhado à publicação). \nPrejudicado o destaque para votação em separado do art. 212-A da Constituição Federal, alterado pelo art. 1º da proposta (Requerimento nº 873, de 2026, encaminhado à publicação). \nDeferido o destaque para votação em separado do § 8º do art. 165-A do Substitutivo do Relator (Requerimento nº 875, de 2026, encaminhado à publicação). \nA Presidência suspende a presente Sessão Deliberativa, que continuará amanhã, quinta-feira, dia 10 de dezembro, às 10 horas. "
         },
@@ -14884,7 +15394,7 @@
           "description": "Autuada a Proposta de Emenda à Constituição nº 26/2026. A proposta vai à publicação"
         }
       ],
-      "collectedAt": "2026-12-11T08:16:23.759Z",
+      "collectedAt": "2026-12-12T08:29:49.847Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
@@ -15326,9 +15836,1820 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "b005bf2898a929751bd221e91d56d8fea8c091b9dfe173eb9aa6620b671083b3",
       "aiSummary": false
+    },
+    {
+      "id": "senado-processo-9155695",
+      "officialMatterId": "176949",
+      "officialProcessId": "9155695",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 346,
+      "year": 2026,
+      "presentedAt": "2026-12-11",
+      "officialSummary": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
+      "authorSummary": "Senadora Leany Lemos (PSB/DF)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-5977",
+          "name": "Leany Lemos",
+          "party": "PSB",
+          "state": "DF",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9155695",
+      "stage": "AGUARDANDO DESPACHO",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "description": "Autuado o Projeto de Lei Complementar nº 346/2026. O projeto vai à publicação."
+        }
+      ],
+      "collectedAt": "2026-12-12T08:29:49.847Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta busca autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "5a91e93c56e11194c8dc2d24ea1aa8d49ad72e0296e25e8f28ba00d8e8d4081a"
     }
   ],
   "events": [
+    {
+      "id": "camara-tramitacao-2119881-412",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Continuação da votação em primeiro turno.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-413",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do Requerimento do Dep. Gilson Marques, que solicita a retirada de pauta desta Proposta de Emenda à Constituição.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-414",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação o Deputado Hildo Rocha (MDB/MA).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-415",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-416",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° (para rejeição) da PEC 26/2026. (161, I).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-417",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação o Deputado Glauber Braga (PSOL/RJ).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-418",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-419",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 14 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, admitidas essas doações exclusivamente na hipótese de aplicação do disposto no § 21 do art. 166 desta Constituição\", constante do § 10 do Art. 17 da Constituição Federal, alterado pelo Art. 1º da PEC 26/2026. (161, I).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-420",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Doutor Luizinho (PP/RJ) e Fernanda Melchionna (PSOL/RS).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-421",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-422",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 5 (NOVO): Destaque para Votação em Separado do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da PEC nº 26/2026. (161, I).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-423",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Fernanda Melchionna (PSOL/RS).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-424",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-425",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 17 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 2º, do art. 2º da PEC 26/20226, apensada, com vista a sua supressão. (161, I).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-426",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação a Deputada Jandira Feghali (PCdoB/RJ).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-427",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-428",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 10 (PSB): Destaque para Votação em Separado do art. 5º da Proposta de Emenda à Constituição nº 26, de 2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-429",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-430",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "A matéria vai ao segundo turno.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-431",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 2 (NOVO): Destaque para Votação em Separado - Turno 1 - do art. 165A da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-433",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 4 (PL): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-434",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 6 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-435",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 7 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-436",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Prejudicado o DTQ 8 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-437",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 9 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-438",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 11 (PL): Destaque para Votação em Separado do § 5º, do art. 149, constante no artigo 1º do texto da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-439",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 12 (PL): Destaque para Votação em Separado do inciso V, do § 21, do art. 166, constante no artigo 1º do texto da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-440",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 13 (PL): Destaque para Votação em Separado do §2º, do art. 109 constante do art. 1º da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-441",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Prejudicado o DTQ 15 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-442",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Prejudicado o DTQ 16 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-443",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 18 (PL): Destaque para Votação em Separado do § 5º-A do art. 100 da Constituição Federal, constante do art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada à Proposta de Emenda à Constituição nº 287, de 2016, e, por arrastamento, dos §§ 5º-B e 5º-C do mesmo art. 100 e do art. 3º da Proposta de Emenda à Constituição nº 26, de 2026, com vistas à sua supressão. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-444",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-445",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Discussão em segundo turno.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-446",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Discutiram a Matéria: os Deputados Lindbergh Farias (PT/RJ) e Gilson Marques (NOVO/SC).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-447",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encerrada a discussão, em segundo turno.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-448",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação em segundo turno.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-449",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação da Matéria: os Deputados Fernanda Melchionna (PSOL/RS), Gilson Marques (NOVO/SC) e Glauber Braga (PSOL/RJ).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-450",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-451",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 23 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VIII, do § 5º-E, do art. 100, alterado pelo art. 1º da PEC 26/2026 - 2º Turno. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-452",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação o Deputado Paulo Pimenta (PT/RS).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-453",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-454",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 22 (NOVO): Destaque para Votação em Separado do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26 - 2º Turno. (161, I) .",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-455",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Rogério Correia (PT/MG).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-456",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-457",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 19 (Fdr PSOL-REDE): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão - 2º Turno. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-458",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Fernanda Melchionna (PSOL/RS) e Hildo Rocha (MDB/MA).",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-459",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-460",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 20 (NOVO): Destaque para Votação em Separado Turno 2 do(a) do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada e, apresentado a PEC 287/2016. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-461",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 21 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão, apresentado a PEC 287/2016 - 2º Turno. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-462",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 24 (PL): Destaque para Votação em Separado do inciso II, do § 21, do Art. 166 da CF, constante do Art. 1° da PEC 26/2026 - 2º Turno. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-463",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 25 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do(a) parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-464",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação da Redação Final.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-465",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada a Redação Final.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-466",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Vai à promulgação a parte da Proposta de Emenda à Constituição nº 26, de 2026, não alterada por esta Casa, ou seja, a parte comum e autônoma da Proposta.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-467",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Matéria aprovada Em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão). Esta proposição fica prejudicada, na forma do art. 191 do RICD.",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2119881-468",
+      "proposalId": "camara-proposicao-2119881",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Desapensação da PEC nº 26, de 2026, apensado, em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026.. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão)",
+      "stage": "Arquivada",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-16",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Adiada a votação em face do encerramento da Sessão.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-17",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Matéria não apreciada em face do encerramento da Sessão.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2623565-16",
+      "proposalId": "camara-proposicao-2623565",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Adiada a votação em face do encerramento da Sessão.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623565/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2623565-17",
+      "proposalId": "camara-proposicao-2623565",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Matéria não apreciada em face do encerramento da Sessão.",
+      "stage": "Aguardando Deliberação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623565/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-20",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Continuação da votação em primeiro turno.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-21",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do Requerimento do Dep. Gilson Marques, que solicita a retirada de pauta desta Proposta de Emenda à Constituição.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-22",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação o Deputado Hildo Rocha (MDB/MA).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-23",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-24",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° (para rejeição) da PEC 26/2026. (161, I).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-25",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação o Deputado Glauber Braga (PSOL/RJ).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-26",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-27",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 14 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, admitidas essas doações exclusivamente na hipótese de aplicação do disposto no § 21 do art. 166 desta Constituição\", constante do § 10 do Art. 17 da Constituição Federal, alterado pelo Art. 1º da PEC 26/2026. (161, I).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-28",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Doutor Luizinho (PP/RJ) e Fernanda Melchionna (PSOL/RS).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-29",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-30",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 5 (NOVO): Destaque para Votação em Separado do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da PEC nº 26/2026. (161, I).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-31",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Fernanda Melchionna (PSOL/RS).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-32",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-33",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 17 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 2º, do art. 2º da PEC 26/20226, apensada, com vista a sua supressão. (161, I).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-34",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação a Deputada Jandira Feghali (PCdoB/RJ).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-35",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-36",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 10 (PSB): Destaque para Votação em Separado do art. 5º da Proposta de Emenda à Constituição nº 26, de 2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-37",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-38",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "A matéria vai ao segundo turno.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-39",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 2 (NOVO): Destaque para Votação em Separado - Turno 1 - do art. 165A da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-40",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 4 (PL): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-41",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 6 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-42",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 7 (Federação Brasil da Esperança - Fe Brasil): Destaque para votação em separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-43",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Prejudicado o DTQ 8 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do § 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-44",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 9 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-45",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 11 (PL): Destaque para Votação em Separado do § 5º, do art. 149, constante no artigo 1º do texto da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-46",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 12 (PL): Destaque para Votação em Separado do inciso V, do § 21, do art. 166, constante no artigo 1º do texto da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-47",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 13 (PL): Destaque para Votação em Separado do §2º, do art. 109 constante do art. 1º da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-48",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Prejudicado o DTQ 15 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-49",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Prejudicado o DTQ 16 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado do Art. 5º da PEC 26/2026. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-50",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 18 (PL): Destaque para Votação em Separado do § 5º-A do art. 100 da Constituição Federal, constante do art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada à Proposta de Emenda à Constituição nº 287, de 2016, e, por arrastamento, dos §§ 5º-B e 5º-C do mesmo art. 100 e do art. 3º da Proposta de Emenda à Constituição nº 26, de 2026, com vistas à sua supressão. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-51",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-52",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Discussão em segundo turno.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-53",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Discutiram a Matéria: os Deputados Lindbergh Farias (PT/RJ) e Gilson Marques (NOVO/SC).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-54",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encerrada a discussão, em segundo turno.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-55",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação em segundo turno.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-56",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação da Matéria: os Deputados Fernanda Melchionna (PSOL/RS), Gilson Marques (NOVO/SC) e Glauber Braga (PSOL/RJ).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-57",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-58",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 23 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do inciso VIII, do § 5º-E, do art. 100, alterado pelo art. 1º da PEC 26/2026 - 2º Turno. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-59",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminhou a Votação o Deputado Paulo Pimenta (PT/RS).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-60",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-61",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 22 (NOVO): Destaque para Votação em Separado do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26 - 2º Turno. (161, I) .",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-62",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Rogério Correia (PT/MG).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-63",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-64",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação do DTQ 19 (Fdr PSOL-REDE): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão - 2º Turno. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-65",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Encaminharam a Votação: os Deputados Fernanda Melchionna (PSOL/RS) e Hildo Rocha (MDB/MA).",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-66",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-67",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 20 (NOVO): Destaque para Votação em Separado Turno 2 do(a) do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, apensada e, apresentado a PEC 287/2016. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-68",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 21 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão, apresentado a PEC 287/2016 - 2º Turno. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-69",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 24 (PL): Destaque para Votação em Separado do inciso II, do § 21, do Art. 166 da CF, constante do Art. 1° da PEC 26/2026 - 2º Turno. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-70",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Retirado o DTQ 25 (Fdr PT-PCdoB-PV): Destaque para Votação em Separado do(a) parágrafo 10 do art. 17 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão. (161, I)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-71",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Votação da Redação Final.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-72",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Aprovada a Redação Final.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-73",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T10:00",
+      "kind": "Tramitação",
+      "description": "Vai à promulgação a parte da Proposta de Emenda à Constituição nº 26, de 2026, não alterada por esta Casa, ou seja, a parte comum e autônoma da Proposta.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-74",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T00:00",
+      "kind": "Tramitação",
+      "description": "Desapensação desta da PEC nº 287, de 2016, (principal: PEC 287/2016), em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão)",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-80",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T00:00",
+      "kind": "Tramitação",
+      "description": "Apresentação do Autógrafo.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-81",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T00:00",
+      "kind": "Tramitação",
+      "description": "Remessa ao Senado Federal por meio do Of. nº 311/2026/SGM-P.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664813-1",
+      "proposalId": "camara-proposicao-2664813",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11T15:08",
+      "kind": "Apresentação",
+      "description": "Apresentação do PLP n. 345/2026 (Projeto de Lei Complementar), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista\".",
+      "stage": "Apresentação de Proposição",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664813/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
     {
       "id": "camara-tramitacao-578904-76",
       "proposalId": "camara-proposicao-578904",
@@ -15336,12 +17657,42 @@
       "occurredAt": "2026-12-11T00:00",
       "kind": "Tramitação",
       "description": "Prazo de Vista Encerrado",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2339329",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11 16:48:09",
+      "kind": "Tramitação",
+      "description": "Recebido da Câmara dos Deputados, para promulgação, o autógrafo da Proposta de Emenda à Constituição nº 26, de 2026.\nEstá convocada Sessão Solene do Congresso Nacional para a promulgação da Emenda Constitucional. \n\n \n\n ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:29:49.847Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2339339",
+      "proposalId": "senado-processo-9155695",
+      "date": "2026-12-11",
+      "occurredAt": "2026-12-11 17:36:34",
+      "kind": "Tramitação",
+      "description": "Autuado o Projeto de Lei Complementar nº 346/2026. O projeto vai à publicação.",
+      "stage": "AGUARDANDO DESPACHO",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:29:49.847Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9155695",
+      "conflict": false,
       "vote": null
     },
     {
@@ -15351,10 +17702,10 @@
       "occurredAt": "2026-12-10T00:00",
       "kind": "Tramitação",
       "description": "Despaho exarado na PEC nº 26/2026, conforme o seguinte teor: \"Apense-se a Proposta de Emenda à Constituição n. 26/2026 à Proposta de Emenda à Constituição n. 287/2016. Publique-se.\"3214215",
-      "stage": "Aguardando Deliberação",
+      "stage": "Arquivada",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
       "vote": null
@@ -15786,10 +18137,10 @@
       "occurredAt": "2026-12-10T15:08",
       "kind": "Apresentação",
       "description": "Apresentação da PEC n. 26/2026 (Proposta de Emenda à Constituição), pelo Senado Federal, que \"Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências\".",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Promulgação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -15816,10 +18167,25 @@
       "occurredAt": "2026-12-10T17:51",
       "kind": "Tramitação",
       "description": "Apresentação do REQ n. 4663/2026 (Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia), pelos Deputado Paulo Pimenta (PT/RS -Fdr PT-PCdoB-PV) e outros, que \"Requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026\".",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Promulgação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2664325-16",
+      "proposalId": "camara-proposicao-2664325",
+      "date": "2026-12-10",
+      "occurredAt": "2026-12-10T00:00",
+      "kind": "Tramitação",
+      "description": "16:00 Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)Discussão em primeiro turno.Votação do Requerimento do Dep. Kim Kataguiri, que solicita a retirada de pauta desta Proposta de Emenda à Constituição.Encaminharam a Votação: os Deputados Kim Kataguiri (MISSÃO/SP) e Hildo Rocha (MDB/MA).Rejeitado o Requerimento.Discutiram a Matéria: os Deputados Rogério Correia (PT/MG), Lindbergh Farias (PT/RJ), Hildo Rocha (MDB/MA), Fernanda Melchionna (PSOL/RS), Jandira Feghali (PCdoB/RJ), Chico Alencar (PSOL/RJ), Alencar Santana (PT/SP), Carlos Jordy (PL/RJ), Mauro Benevides Filho (UNIÃO/CE), Sâmia Bomfim (PSOL/SP), Cabo Gilberto Silva (PL/PB) e Glauber Braga (PSOL/RJ).Votação do Requerimento dos Srs. Líderes que solicita o encerramento da discussão.Encaminharam a Votação: os Deputados Paulo Pimenta (PT/RS) e Glauber Braga (PSOL/RJ).Aprovado o Requerimento.Encerrada a discussão em primeiro turno.Votação do DTQ 3 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque de Preferência da PEC 26/2026 apensada (161, IV).Encaminharam a Votação: os Deputados Mauro Benevides Filho (UNIÃO/CE) e Alencar Santana (PT/SP).Verificação da votação, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Sim: 339; Não: 102; Total: 441.  VotaçãoAprovada a Preferência. Sim: 339; Não: 102; Total: 441.  VotaçãoVotação em primeiro turno.Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.  VotaçãoEm consequência, ficam prejudicados o Substitutivo da Comissão Especial e a Proposta de Emenda à Constituição nº 287, de 2016.Adiada a continuação da votação, em primeiro turno, em face do encerramento da Sessão.",
+      "stage": "Aguardando Promulgação",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -15831,10 +18197,10 @@
       "occurredAt": "2026-12-10T00:00",
       "kind": "Tramitação",
       "description": "Recebido o Ofício nº 1837/2026 do Senado Federal, que submete à apreciação da Câmara dos Deputados, a Proposta de Emenda à Constituição n° 26, de 2026, constante do autógrafo junto, que \"Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de beneficios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Govemança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de beneficios da seguridade social nas vias administrativa e judicial; e dá outrasprovidências\".",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Promulgação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -15846,10 +18212,10 @@
       "occurredAt": "2026-12-10T15:31",
       "kind": "Tramitação",
       "description": "Apense-se a Proposta de Emenda à Constituição n. 26/2026 à Proposta de Emenda à Constituição n. 287/2016. Publique-se.",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Promulgação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -15861,10 +18227,10 @@
       "occurredAt": "2026-12-10T00:00",
       "kind": "Tramitação",
       "description": "Recebido o Ofício nº 1.840/2026 (SF). que submete à apreciação da Câmara dos Deputados, a Proposta de Emenda à Constituição nº 26, de 2026, constante do autógrafo junto, que “Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências”.Esclareço que o presente autógrafo é encaminhado em substituição ao anteriormente enviado (Ofício SF nº 1.837/2026, de 10 de dezembro de 2026), para correção de erro.",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Promulgação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-11T08:15:11.891Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664325/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -17646,10 +20012,10 @@
       "occurredAt": "2026-12-08T14:30",
       "kind": "Tramitação",
       "description": "Prejudicado o Requerimento de Retirada de Pauta, de autoria do Deputado Alencar Santana, em razão da ausência do Autor.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "vote": null
@@ -17661,10 +20027,10 @@
       "occurredAt": "2026-12-08T14:30",
       "kind": "Tramitação",
       "description": "Dispensada a leitura do Parecer.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "vote": null
@@ -17676,10 +20042,10 @@
       "occurredAt": "2026-12-08T14:30",
       "kind": "Tramitação",
       "description": "Vista ao Deputado Helder Salomão.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "vote": null
@@ -18321,10 +20687,10 @@
       "occurredAt": "2026-12-04T08:57",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 333/2026 (Projeto de Lei Complementar), pelo Deputado Capitão Augusto (PL/SP), que \"Estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662192/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -18651,10 +21017,10 @@
       "occurredAt": "2026-12-03T16:38",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 330/2026 (Projeto de Lei Complementar), pelos Deputados Arnaldo Jardim (CIDADANIA/SP) e Sergio Souza MDB       , que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662080/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -18666,10 +21032,10 @@
       "occurredAt": "2026-12-03T17:06",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 331/2026 (Projeto de Lei Complementar), pelo Deputado Célio Studart (PSD/CE), que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais) \".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-08T05:28:12.936Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662103/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -19611,10 +21977,10 @@
       "occurredAt": "2026-12-02T10:00",
       "kind": "Tramitação",
       "description": "Retirado de pauta, por acordo, a pedido do Relator.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "vote": null
@@ -19626,10 +21992,10 @@
       "occurredAt": "2026-12-02T10:00",
       "kind": "Tramitação",
       "description": "Prejudicados os Requerimentos de Retirada de Pauta e de Votação Nominal do Requerimento de Retirada de Pauta, de autoria do Deputado Helder Salomão, em razão da ausência do Autor.",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Deliberação",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-09T02:10:40.992Z",
+      "collectedAt": "2026-12-12T08:28:43.367Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/578904/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "vote": null
