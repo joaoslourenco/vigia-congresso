@@ -11948,12 +11948,12 @@
           "description": "Apresentação do PLP n. 345/2026 (Projeto de Lei Complementar), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista\"."
         }
       ],
-      "collectedAt": "2026-12-12T08:28:43.367Z",
+      "collectedAt": "2026-12-13T06:39:27.106Z",
       "summary": "A proposta busca facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "a768a21b4582c7104a6e989ac60ee0de372019c15632981f562cc671d31108ec"
+      "summarySourceHash": "a768a21b4582c7104a6e989ac60ee0de372019c15632981f562cc671d31108ec",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-354302",
@@ -15869,14 +15869,14 @@
           "description": "Autuado o Projeto de Lei Complementar nº 346/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-12T08:29:49.847Z",
+      "collectedAt": "2026-12-13T06:40:36.171Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "5a91e93c56e11194c8dc2d24ea1aa8d49ad72e0296e25e8f28ba00d8e8d4081a"
+      "summarySourceHash": "5a91e93c56e11194c8dc2d24ea1aa8d49ad72e0296e25e8f28ba00d8e8d4081a",
+      "aiSummary": false
     }
   ],
   "events": [
