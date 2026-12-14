@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "coveredPeriod": null,
   "collectionStatus": "partial",
-  "lastUpdated": "2026-12-13T06:40:36.171Z",
+  "lastUpdated": "2026-12-14T06:49:36.159Z",
   "months": [
     {
       "month": "2026-10",
@@ -30,24 +30,24 @@
         "PEC"
       ],
       "requestedPeriod": {
-        "from": "2026-11-29",
-        "to": "2026-12-13"
+        "from": "2026-11-30",
+        "to": "2026-12-14"
       },
       "processesConsulted": 90,
       "proposalsWithRecords": 19,
       "errors": 0,
-      "lastUpdated": "2026-12-13T06:40:36.171Z",
+      "lastUpdated": "2026-12-14T06:49:36.159Z",
       "notes": "PLPs e PECs identificadas em 2026. Histórico de informes no período solicitado; anos anteriores, resultados e votos nominais não têm cobertura completa."
     },
     "camara": {
       "status": "partial",
       "requestedPeriod": {
-        "from": "2026-11-29",
-        "to": "2026-12-13"
+        "from": "2026-11-30",
+        "to": "2026-12-14"
       },
       "proposalsConsulted": 55,
       "errors": 0,
-      "lastUpdated": "2026-12-13T06:39:27.106Z",
+      "lastUpdated": "2026-12-14T06:48:31.867Z",
       "notes": "PLPs e PECs com apresentação ou tramitação no período consultado; votos nominais ainda sem coleta completa."
     }
   },
