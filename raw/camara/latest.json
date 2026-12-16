@@ -1,28 +1,7 @@
 {
-  "from": "2026-12-01",
-  "to": "2026-12-15",
-  "proposalsConsulted": 0,
-  "normalized": 0,
-  "errors": [
-    {
-      "type": "PLP",
-      "window": "dataInicio=2026-12-01&dataFim=2026-12-15",
-      "error": "fetch failed"
-    },
-    {
-      "type": "PLP",
-      "window": "dataApresentacaoInicio=2026-12-01&dataApresentacaoFim=2026-12-15",
-      "error": "fetch failed"
-    },
-    {
-      "type": "PEC",
-      "window": "dataInicio=2026-12-01&dataFim=2026-12-15",
-      "error": "fetch failed"
-    },
-    {
-      "type": "PEC",
-      "window": "dataApresentacaoInicio=2026-12-01&dataApresentacaoFim=2026-12-15",
-      "error": "fetch failed"
-    }
-  ]
+  "from": "2026-12-02",
+  "to": "2026-12-16",
+  "proposalsConsulted": 60,
+  "normalized": 60,
+  "errors": []
 }

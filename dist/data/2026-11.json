@@ -10713,17 +10713,121 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2660024",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024",
-      "stage": "Pronta para Pauta",
+      "stage": "Aguardando Envio ao Senado Federal",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
         {
-          "date": "2026-12-08",
-          "description": "Designado Relator, Dep. Arnaldo Jardim (CIDADANIA-SP)."
+          "date": "2026-12-15",
+          "description": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 16/12/2026."
         },
         {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 4612/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputado Pedro Uczai (PT/SC -Fdr PT-PCdoB-PV) e outros, que \"Requer a urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei Complementar PLP 321/2026 que altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular\"."
+          "date": "2026-12-15",
+          "description": "Discussão em turno único."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Parecer proferido em Plenário pelo Relator Dep. Arnaldo Jardim (CIDADANIA/SP) pela:• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária dos Projetos de Lei Complementar nºs 321 e 329, ambos de 2026, na forma do Substitutivo adotado; e, no mérito, pela aprovação de ambos os projetos, na forma do referido Substitutivo.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa dos Projetos de Lei Complementar nºs 321 e 329, ambos de 2026, e do Substitutivo adotado pelo relator da Comissão de Finanças e Tributação."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Discutiram a Matéria: os Deputados Tarcísio Motta (PSOL/RJ), Hildo Rocha (MDB/MA), Jandira Feghali (PCdoB/RJ), Cabo Gilberto Silva (PL/PB), Luiz Carlos Hauly (PODE/PR) e Kim Kataguiri (MISSÃO/SP)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Encerrada a discussão."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 11."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Arnaldo Jardim (CIDADANIA/SP) pela:• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, por sua rejeição.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Votação em turno único."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Em consequência, ficam prejudicadas a proposição inicial, a apensada e as emendas apresentadas."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Votação das Emendas de Plenário ao Substitutivo, com parecer pela rejeição."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Votação do DTQ 1 (AVANTE): Destaque da Emenda de Plenário n. 8. (161, II)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Encaminhou a Votação o Deputado Fred Costa (PRD/MG)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Rejeitada a Emenda de Plenário n. 8. Sim: 115; Não: 161; Total: 276."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Retirado o DTQ 2 (PL): Destaque de Emenda da emenda de Plenário n. 9. (161, II)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Votação da Redação Final."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Aprovada a Redação Final assinada pelo relator, Dep. Arnaldo Jardim (CIDADANIA/SP)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "A matéria vai ao Senado Federal (PLP 321-A/2026)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Desapensação do Projeto de Lei Complementar nº 329, de 2026, apensado, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. (Sessão Deliberativa Extraordinária Semipresencial de 15/12/2026 - 11:00 - 210ª Sessão)"
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Apresentação do REQ n. 4674/2026 (Requerimento de Apensação), pelo Deputado Fred Costa (PRD/MG), que \"Requer o apensamento do Projeto de Lei Complementar nº 328, de 2026, ao Projeto de Lei Complementar nº 321, de 2026\"."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Apresentação do PRLP n. 3 PLEN (Parecer Preliminar de Plenário), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Apresentação do PRLP n. 4 PLEN (Parecer Preliminar de Plenário), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Às Comissões deFinanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD)."
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Apense-se a este o PLP 329/2026"
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Designado Relator, Dep. Arnaldo Jardim (CIDADANIA-SP)."
         },
         {
           "date": "2026-12-03",
@@ -10734,7 +10838,7 @@
           "description": "Aprovado o requerimento nº 4612/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PLP 321/2026."
         }
       ],
-      "collectedAt": "2026-12-10T06:28:07.651Z",
+      "collectedAt": "2026-12-16T07:48:06.914Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -18642,13 +18746,9 @@
         {
           "date": "2026-12-02",
           "description": "Recebido na comissão nesta data."
-        },
-        {
-          "date": "2026-11-30",
-          "description": "A presente matéria vai à análise da CI e, em seguida, da CAE."
         }
       ],
-      "collectedAt": "2026-12-03T18:32:05.357Z",
+      "collectedAt": "2026-12-16T07:49:26.761Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca disciplinar a dedução, das metas de resultado primário, das despesas com subvenção econômica ao óleo diesel em caso de choque de preços internacionais, e a sua recomposição nos exercícios seguintes; e autoriza, em caráter excepcional, a dedução relativa ao exercício de 2026. Resultado primário é a diferença entre receitas e despesas do governo, sem considerar os juros da dívida.",
@@ -19109,22 +19209,18 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
-      "stage": "MATÉRIA COM A RELATORIA",
+      "stage": "PRONTA PARA A PAUTA NA COMISSÃO",
       "history": [
+        {
+          "date": "2026-12-15",
+          "description": "O relator, senador Esperidião Amin, apresentou relatório pela aprovação do projeto."
+        },
         {
           "date": "2026-12-09",
           "description": "Distribuído ao Senador Esperidião Amin, para emitir relatório."
-        },
-        {
-          "date": "2026-12-01",
-          "description": "Matéria aguardando distribuição."
-        },
-        {
-          "date": "2026-11-30",
-          "description": "A presente matéria vai à análise da CAE. "
         }
       ],
-      "collectedAt": "2026-12-10T06:29:23.945Z",
+      "collectedAt": "2026-12-16T07:49:26.761Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar a União a postergar por doze meses adicionais a suspensão do pagamento da dívida devida pelos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, e faz os devidos ajustes na Lei Complementar nº 212, de 2024, que instituiu o Programa de Pleno Pagamento de Dívidas dos Estados (Propag).",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "coveredPeriod": null,
   "collectionStatus": "partial",
-  "lastUpdated": "2026-12-15T13:04:54.562Z",
+  "lastUpdated": "2026-12-16T07:49:26.761Z",
   "months": [
     {
       "month": "2026-10",
@@ -25,41 +25,44 @@
     "senado": {
       "status": "partial",
       "year": 2026,
-      "types": [],
+      "types": [
+        "PLP",
+        "PEC"
+      ],
       "requestedPeriod": {
-        "from": "2026-12-01",
-        "to": "2026-12-15"
+        "from": "2026-12-02",
+        "to": "2026-12-16"
       },
-      "processesConsulted": 0,
-      "proposalsWithRecords": 0,
-      "errors": 2,
-      "lastUpdated": "2026-12-15T13:04:54.562Z",
+      "processesConsulted": 92,
+      "proposalsWithRecords": 16,
+      "errors": 0,
+      "lastUpdated": "2026-12-16T07:49:26.761Z",
       "notes": "PLPs e PECs identificadas em 2026. Histórico de informes no período solicitado; anos anteriores, resultados e votos nominais não têm cobertura completa."
     },
     "camara": {
       "status": "partial",
       "requestedPeriod": {
-        "from": "2026-12-01",
-        "to": "2026-12-15"
+        "from": "2026-12-02",
+        "to": "2026-12-16"
       },
-      "proposalsConsulted": 0,
-      "errors": 4,
-      "lastUpdated": "2026-12-15T13:02:48.522Z",
+      "proposalsConsulted": 60,
+      "errors": 0,
+      "lastUpdated": "2026-12-16T07:48:06.914Z",
       "notes": "PLPs e PECs com apresentação ou tramitação no período consultado; votos nominais ainda sem coleta completa."
     }
   },
   "availableRecordPeriod": {
     "from": "2026-10-28",
-    "to": "2026-12-11"
+    "to": "2026-12-15"
   },
   "totals": {
     "senado": {
-      "proposals": 46,
-      "events": 233
+      "proposals": 48,
+      "events": 248
     },
     "camara": {
-      "proposals": 141,
-      "events": 671
+      "proposals": 150,
+      "events": 735
     }
   }
 }
