@@ -10711,7 +10711,7 @@
       "history": [
         {
           "date": "2026-12-17",
-          "description": "Apresentação do DOC n. 2245/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº  1929/2026 comunica remessa de Projeto de Lei Complementar à sanção\"."
+          "description": "Recebimento do Ofício nº 1929/2026 (SF) que comunica remessa da matéria à sanção."
         },
         {
           "date": "2026-12-16",
@@ -10724,6 +10724,10 @@
         {
           "date": "2026-12-15",
           "description": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 16/12/2026."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
         },
         {
           "date": "2026-12-15",
@@ -10832,17 +10836,9 @@
         {
           "date": "2026-12-08",
           "description": "Designado Relator, Dep. Arnaldo Jardim (CIDADANIA-SP)."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4612/2026."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Aprovado o requerimento nº 4612/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PLP 321/2026."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",

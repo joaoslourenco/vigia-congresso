@@ -98,11 +98,20 @@
     "2026-12-17": {
       "status": "partial",
       "sources": {
-        "camara": "partial"
+        "camara": "partial",
+        "senado": "partial"
       },
-      "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
     },
     "2026-12-16": {
+      "status": "partial",
+      "sources": {
+        "camara": "partial",
+        "senado": "partial"
+      },
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
+    },
+    "2026-12-18": {
       "status": "partial",
       "sources": {
         "camara": "partial",
@@ -292,30 +301,55 @@
         {
           "date": "2026-12-04",
           "description": "Prazo de Vista Encerrado"
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 66/2026 (Requerimento), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer seja solicitada a órgãos e entidades da União, ao Conselho Nacional de Justiça, ao Tribunal de Contas da União e às unidades da federação a elaboração e o envio de estudostécnicos sobre os impactos da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas, nos sistemas prisional e socioeducativo e nos orçamentos estaduais\"."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 67/2026 (Requerimento para envio de Requerimento de Informação pela Comissão), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer informações ao Ministro de Estado da Justiça e Segurança Pública sobre a capacidade do sistema prisional e os custos e impactos estimados da redução da maioridade penal proposta na Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\"."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 68/2026 (Requerimento para envio de Requerimento de Informação pela Comissão), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer informações ao(à) Ministro(a) de Estado dos Direitos Humanos e da Cidadania sobre a capacidade, os custos e os resultados do Sistema Nacional de Atendimento Socioeducativo e sobre os impactos estimados da Proposta de Emenda à Constituição nº 32, de 2015, e apensadas\"."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 69/2026 (Requerimento para envio de ofício solicitando informações), pelo Deputado Orlando Silva (PCdoB/SP -Fdr PT-PCdoB-PV), que \"Requer seja solicitada à Consultoria Legislativa e à Consultoria de Orçamento e Fiscalização Financeira da Câmara dos Deputados a elaboração de estudo técnico que sistematize os estudos recebidos das unidades da federação e analise os cenários da Proposta de Emenda à Constituição nº 32, de 2015, das Propostas apensadas e das emendas apresentadas\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca estabelecer a plena maioridade civil e penal aos dezesseis anos de idade.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "6377444ec3102e1c2a64cd081edf9ba15af8ca4d6707ae395b1a1e9b1208648a",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2117379",
+      "officialMatterId": "2117379",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 327,
+      "year": 2016,
+      "presentedAt": "2016-11-17",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, com o objetivo de modificar as faixas de receita brutas de empesas optantes do Simples Nacional e dá outras providências.",
+      "authors": [
+        {
+          "id": "camara-deputado-178873",
+          "name": "Helder Salomão",
+          "party": "PT",
+          "state": "ES",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2015-02-01T10:00",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178873.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2117379",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2117379",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, com o objetivo de modificar as faixas de receita brutas de empesas optantes do Simples Nacional e dá outras providências.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "8e8a4048bfa5bc0c60ccbee51c2f815575eb2441976d8e3221bca6e3945ffcb9"
     },
     {
       "id": "camara-proposicao-2119881",
@@ -651,6 +685,211 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2173745",
+      "officialMatterId": "2173745",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 502,
+      "year": 2018,
+      "presentedAt": "2018-05-02",
+      "officialSummary": "Acrescenta dispositivo à Lei Complementar nº 123, de 14 de dezembro de 2006, para estabelecer reajuste do limite de receita bruta anual para opção pelo regime especial do Microempreendedor Individual - MEI, na forma que especifica.",
+      "authors": [
+        {
+          "id": "camara-deputado-160544",
+          "name": "Junji Abe",
+          "party": "PMDB",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2018-04-11T11:37",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/160544.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2173745",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2173745",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca estabelecer reajuste do limite de receita bruta anual para opção pelo regime especial do Microempreendedor Individual - MEI, na forma que especifica. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e09ef53aa1b580376195c570f6e15d582e67136edcdea68af3af9ace9dd33d62"
+    },
+    {
+      "id": "camara-proposicao-2205468",
+      "officialMatterId": "2205468",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 144,
+      "year": 2019,
+      "presentedAt": "2019-05-29",
+      "officialSummary": "Dispõe sobre a opção do Micro Empreendedor Individual pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional independente da atividade econômica por ele exercida.",
+      "authors": [
+        {
+          "id": "camara-deputado-178952",
+          "name": "Walter Alves",
+          "party": "MDB",
+          "state": "RN",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178952.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2205468",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2205468",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta dispõe sobre a opção do Micro Empreendedor Individual pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional independente da atividade econômica por ele exercida.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "629abf0de8696563b58b9e06b84f4ad98e9daeb89a6005cf33f1de1d96f93fdf"
+    },
+    {
+      "id": "camara-proposicao-2224681",
+      "officialMatterId": "2224681",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 234,
+      "year": 2019,
+      "presentedAt": "2019-10-09",
+      "officialSummary": "Altera a Lei Complementar n° 123, de 14 de dezembro de 2006, modificando as faixas de faturamento bruto anual para o Microempreendedor Individual, Microempresa e Empresa de Pequeno Porte",
+      "authors": [
+        {
+          "id": "camara-deputado-204390",
+          "name": "Professor Alcides",
+          "party": "PP",
+          "state": "GO",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204390.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2224681",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224681",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca o Microempreendedor Individual, Microempresa e Empresa de Pequeno Porte.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "d25eb3574cac07967ab481ac1847ada6c9159d06851773db64ffad4ae66d9ed8"
+    },
+    {
+      "id": "camara-proposicao-2238597",
+      "officialMatterId": "2238597",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 23,
+      "year": 2020,
+      "presentedAt": "2020-03-09",
+      "officialSummary": "Altera a Lei Complementar n° 123, de 14 de dezembro de 2006, modificando a faixa de faturamento bruto anual para o Microempreendedor Individual.",
+      "authors": [
+        {
+          "id": "camara-deputado-204541",
+          "name": "Eduardo Bismarck",
+          "party": "PDT",
+          "state": "CE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204541.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2238597",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238597",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca o Microempreendedor Individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "9b34aff7bab84d9264c0f408dde9c93da64e2a181cc8293a12a642e32cdc3c14"
+    },
+    {
+      "id": "camara-proposicao-2241646",
+      "officialMatterId": "2241646",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 32,
+      "year": 2020,
+      "presentedAt": "2020-03-20",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, aumentando o patamar máximo de faturamento bruto anual do microempreendedor individual e da empresa de pequeno porte.",
+      "authors": [
+        {
+          "id": "camara-deputado-204359",
+          "name": "Léo Moraes",
+          "party": "PODE",
+          "state": "RO",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204359.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2241646",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2241646",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, aumentando o patamar máximo de faturamento bruto anual do microempreendedor individual e da empresa de pequeno porte.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "b4f26e732ac16bad002bc8d5c0c3f68e79f0ac1d62201ea135bfbeaa3e5a5a83"
+    },
+    {
       "id": "camara-proposicao-2241832",
       "officialMatterId": "2241832",
       "house": "Câmara",
@@ -696,6 +935,129 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2273533",
+      "officialMatterId": "2273533",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 28,
+      "year": 2021,
+      "presentedAt": "2021-03-10",
+      "officialSummary": "Altera normas relativas ao Microempreendedor Individual (MEI) de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, com o objetivo ampliar o limite de receita bruta para enquadramento na categoria",
+      "authors": [
+        {
+          "id": "camara-deputado-194260",
+          "name": "Nivaldo Albuquerque",
+          "party": "PTB",
+          "state": "AL",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/194260.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2273533",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2273533",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca enquadramento na categoria.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e75cf88317fbc14c4b344707fc38c8e85d14983459871d5e1abc9e8c087c5e38"
+    },
+    {
+      "id": "camara-proposicao-2275134",
+      "officialMatterId": "2275134",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 41,
+      "year": 2021,
+      "presentedAt": "2021-03-24",
+      "officialSummary": "Altera normas relativas ao Microempreendedor Individual (MEI) de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006.",
+      "authors": [
+        {
+          "id": "camara-deputado-204363",
+          "name": "Osires Damaso",
+          "party": "PSC",
+          "state": "TO",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204363.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2275134",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2275134",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera normas relativas ao Microempreendedor Individual (MEI) de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "27f2be4b0dff432183332fadf4b1943208291ca902f02d004e08029496d346bb"
+    },
+    {
+      "id": "camara-proposicao-2275142",
+      "officialMatterId": "2275142",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 42,
+      "year": 2021,
+      "presentedAt": "2021-03-24",
+      "officialSummary": "Altera a Lei Complementar 123, de 14 de dezembro de 2006.",
+      "authors": [
+        {
+          "id": "camara-deputado-204573",
+          "name": "Otto Alencar Filho",
+          "party": "PSD",
+          "state": "BA",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204573.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2275142",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2275142",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera a Lei Complementar 123, de 14 de dezembro de 2006.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "f7d7804c203a257aa8434026eaec51f62f1b7c007597e83b4ddac29d7edc34d9"
+    },
+    {
       "id": "camara-proposicao-2295251",
       "officialMatterId": "2295251",
       "house": "Câmara",
@@ -720,13 +1082,17 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2295251",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2295251",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Pronta para Pauta",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
         {
           "date": "2026-12-17",
           "description": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Jorge Goetten (REPUBLIC/SC)."
+        },
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC)."
         },
         {
           "date": "2026-12-16",
@@ -737,12 +1103,53 @@
           "description": "Matéria não apreciada em face do encerramento da Sessão."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "e8431499881e4196c73088a16ab050bd84f223b915ed6d037477ce2fdafa0461",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2296857",
+      "officialMatterId": "2296857",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 128,
+      "year": 2021,
+      "presentedAt": "2021-08-31",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, relativas ao Microempreendedor Individual (MEI) microempresas e empresas de pequeno porte no âmbito do Simples Nacional, com o objetivo ampliar o limite de receita bruta para enquadramento na categoria e para reduzir, excepcionalmente, a tributação em decorrência dos efeitos negativos provocados pela pandemia da COVID-19.",
+      "authors": [
+        {
+          "id": "camara-deputado-204555",
+          "name": "José Ricardo",
+          "party": "PT",
+          "state": "AM",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204555.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2296857",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2296857",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca enquadramento na categoria e para reduzir, excepcionalmente, a tributação em decorrência dos efeitos negativos provocados pela pandemia da COVID-19.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "6bb4f6729ed8db73302ad5da524e477e7ab65ee082cad0c19dc804bdc14584d7"
     },
     {
       "id": "camara-proposicao-2301509",
@@ -827,6 +1234,129 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2310279",
+      "officialMatterId": "2310279",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 204,
+      "year": 2021,
+      "presentedAt": "2021-12-03",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para estabelecer novos limites de enquadramento como Microempreendedor Individual (MEI), como Microempresa (ME) e como Empresa de Pequeno Porte (EPP) no Simples Nacional e estabelece novas faixas de receita bruta para efeito de determinação das alíquotas dos tributos devidos na forma deste Regime Especial.",
+      "authors": [
+        {
+          "id": "camara-deputado-178966",
+          "name": "Geovania de Sá",
+          "party": "PSDB",
+          "state": "SC",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2019-02-01T11:45",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178966.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2310279",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2310279",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca estabelecer novos limites de enquadramento como Microempreendedor Individual (MEI), como Microempresa (ME) e como Empresa de Pequeno Porte (EPP) no Simples Nacional e estabelece novas faixas de receita bruta para efeito de determinação das alíquotas dos tributos devidos na forma deste Regime Especial. MEI é o regime simplificado de formalização do microempreendedor individual. Alíquota é o percentual usado no cálculo de um tributo.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "b1ee37eaf4807d77b79032aa06696312d9f761753d41347f28c85dc3ea046f43"
+    },
+    {
+      "id": "camara-proposicao-2312630",
+      "officialMatterId": "2312630",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 210,
+      "year": 2021,
+      "presentedAt": "2021-12-15",
+      "officialSummary": "Altera o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, de maneira a estabelecer que os profissionais liberais possam ser inscritos como microempreendedores individuais e que o limite de receita bruta anual auferida aplicável a esses microempreendedores seja, doravante, atualizado pela variação do Índice Nacional de Preços ao Consumidor Amplo – IPCA.",
+      "authors": [
+        {
+          "id": "camara-deputado-141401",
+          "name": "Carlos Bezerra",
+          "party": "MDB",
+          "state": "MT",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2021-10-10T00:00",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/141401.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2312630",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2312630",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, de maneira a estabelecer que os profissionais liberais possam ser inscritos como microempreendedores individuais e que o limite de receita bruta anual auferida aplicável a esses microempreendedores seja, doravante, atualizado pela variação do Índice Nacional de Preços ao Consumidor Amplo – IPCA.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "7d221633a798698fbf0d2b82dce5b3b8c5fc930efaf2e9f067e7652c95f3e30d"
+    },
+    {
+      "id": "camara-proposicao-2329479",
+      "officialMatterId": "2329479",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 93,
+      "year": 2022,
+      "presentedAt": "2022-06-20",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para aumentar o limite de receita bruta autorizado para fins de adesão ao Simples Nacional.",
+      "authors": [
+        {
+          "id": "camara-deputado-204376",
+          "name": "Coronel Armando",
+          "party": "PL",
+          "state": "SC",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2022-03-22T18:34",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204376.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2329479",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2329479",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca aumentar o limite de receita bruta autorizado para fins de adesão ao Simples Nacional.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "538ff59dcfa8d22557599b0b79b3494d524067b90c61cd78f159b1f9a48844f6"
+    },
+    {
       "id": "camara-proposicao-2341099",
       "officialMatterId": "2341099",
       "house": "Câmara",
@@ -892,6 +1422,10 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-18",
+          "description": "Apresentação do DOC n. 2257/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1959/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\"."
+        },
+        {
           "date": "2026-12-15",
           "description": "Apresentação do Autógrafo."
         },
@@ -904,12 +1438,53 @@
           "description": "Devolução à CCP"
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "a99c5ee8b862d7bc045e6270258ac1469e6474ede181b6f40801675dba5abee2",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2350191",
+      "officialMatterId": "2350191",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 38,
+      "year": 2023,
+      "presentedAt": "2023-03-06",
+      "officialSummary": "Altera o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, para elevar para R$ 130.000,00 (cento e trinta mil reais) o limite de receita bruta anual estipulado para possibilitar o enquadramento do empresário individual como Microempreendedor Individual (MEI).",
+      "authors": [
+        {
+          "id": "camara-deputado-220558",
+          "name": "Zé Trovão",
+          "party": "PL",
+          "state": "SC",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220558.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2350191",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2350191",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca elevar para R$ 130.000,00 (cento e trinta mil reais) o limite de receita bruta anual estipulado para possibilitar o enquadramento do empresário individual como Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "065e32fcdda7aa281966a2d3d547c9dda0574ea94969fa5c99f9ebbded880d04"
     },
     {
       "id": "camara-proposicao-2350914",
@@ -953,6 +1528,47 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2351347",
+      "officialMatterId": "2351347",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 56,
+      "year": 2023,
+      "presentedAt": "2023-03-14",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para aumentar o limite máximo de receita bruta para adesão ao Simples Nacional e para revogar o sublimite de que trata o art. 13-A.",
+      "authors": [
+        {
+          "id": "camara-deputado-220558",
+          "name": "Zé Trovão",
+          "party": "PL",
+          "state": "SC",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220558.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2351347",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351347",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca aumentar o limite máximo de receita bruta para adesão ao Simples Nacional e para revogar o sublimite de que trata o art. 13-A.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "5ff7584dbcfca2bcbd857d6f7c5e1842454f3be0463b04a030533a195e56cb3b"
+    },
+    {
       "id": "camara-proposicao-2355790",
       "officialMatterId": "2355790",
       "house": "Câmara",
@@ -992,6 +1608,252 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "d072e366872c8c4e8ad0c32752ca86bec83eddc03510e792d400107d61bf28bd",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2372604",
+      "officialMatterId": "2372604",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 143,
+      "year": 2023,
+      "presentedAt": "2023-07-05",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para reajustar anualmente a receita bruta para enquadramento do MEI, microempresa e empresa de pequeno porte ao índice IPCA.",
+      "authors": [
+        {
+          "id": "camara-deputado-220530",
+          "name": "Messias Donato",
+          "party": "REPUBLICANOS",
+          "state": "ES",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220530.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2372604",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2372604",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca reajustar anualmente a receita bruta para enquadramento do MEI, microempresa e empresa de pequeno porte ao índice IPCA. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "4629c9eb502c36b416b9859294af1f8023bd3c9844c45edd265b42ea21300404"
+    },
+    {
+      "id": "camara-proposicao-2394085",
+      "officialMatterId": "2394085",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 210,
+      "year": 2023,
+      "presentedAt": "2023-10-04",
+      "officialSummary": "Eleva o limite de receita bruta anual do Microempreendedor Individual (MEI).",
+      "authors": [
+        {
+          "id": "camara-deputado-220581",
+          "name": "Luciano Amaral",
+          "party": "PV",
+          "state": "AL",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220581.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394085",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394085",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta eleva o limite de receita bruta anual do Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "3985e2daf6315e12408769f2dd333082416a2f61a218281f23a76aa8859a1bf0"
+    },
+    {
+      "id": "camara-proposicao-2394179",
+      "officialMatterId": "2394179",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 211,
+      "year": 2023,
+      "presentedAt": "2023-10-04",
+      "officialSummary": "Atualiza as faixas de tributação de microempresas e empresas de pequeno porte, atualiza a Lei Complementar nº 123, de 2006 e dá outras providências.",
+      "authors": [
+        {
+          "id": "camara-deputado-204497",
+          "name": "Júnior Ferrari",
+          "party": "PSD",
+          "state": "PA",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204497.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394179",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394179",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta atualiza as faixas de tributação de microempresas e empresas de pequeno porte, atualiza a Lei Complementar nº 123, de 2006 e dá outras providências.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "f0f0d79b3eb6c7af29ebceb841b7b68cf01aa1a8345703059bda94cec9aba6fe"
+    },
+    {
+      "id": "camara-proposicao-2394185",
+      "officialMatterId": "2394185",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 213,
+      "year": 2023,
+      "presentedAt": "2023-10-04",
+      "officialSummary": "Atualiza o limite de renda dos Microempreendedores Individuais, atualiza a Lei Complementar nº 123, de 14 de dezembro de 2006 e dá outras providências.",
+      "authors": [
+        {
+          "id": "camara-deputado-204497",
+          "name": "Júnior Ferrari",
+          "party": "PSD",
+          "state": "PA",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204497.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394185",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394185",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta atualiza o limite de renda dos Microempreendedores Individuais, atualiza a Lei Complementar nº 123, de 14 de dezembro de 2006 e dá outras providências.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e005767cd2e1c8650d871b1805b7128d7a52654bda7c81d5c30f9a72506dbf41"
+    },
+    {
+      "id": "camara-proposicao-2417222",
+      "officialMatterId": "2417222",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 2,
+      "year": 2024,
+      "presentedAt": "2024-02-06",
+      "officialSummary": "Estabelece como critério de reajuste do limite de receita bruta anual para opção pelo regime especial do Microempreendedor Individual – MEI, na forma que especifica.",
+      "authors": [
+        {
+          "id": "camara-deputado-220647",
+          "name": "Mauricio Neves",
+          "party": "PP",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220647.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2417222",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2417222",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta estabelece como critério de reajuste do limite de receita bruta anual para opção pelo regime especial do Microempreendedor Individual – MEI, na forma que especifica. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "ba63bc73d81af0049e83dac4f379cd145196c9543e3a06e4d7efa9d20c0d70ec"
+    },
+    {
+      "id": "camara-proposicao-2419204",
+      "officialMatterId": "2419204",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 10,
+      "year": 2024,
+      "presentedAt": "2024-03-05",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, visando o aprimoramento das relações empresariais dos microempreendedores individuais, reforçando os empreendimentos coletivos de cunho comunitário nos pequenos negócios.",
+      "authors": [
+        {
+          "id": "camara-deputado-220658",
+          "name": "Luiz Gastão",
+          "party": "PSD",
+          "state": "CE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220658.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2419204",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419204",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, visando o aprimoramento das relações empresariais dos microempreendedores individuais, reforçando os empreendimentos coletivos de cunho comunitário nos pequenos negócios.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e4df0ddfae52297b67ac5bd60abe527ab3d8638660e3a3d6bb169c799c721bc0"
     },
     {
       "id": "camara-proposicao-2434636",
@@ -3261,6 +4123,88 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2450021",
+      "officialMatterId": "2450021",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 125,
+      "year": 2024,
+      "presentedAt": "2024-07-18",
+      "officialSummary": "Eleva o limite de receita bruta anual do Microempreendedor Individual (MEI) e o número de empregados que poderá ser contratado por um MEI.",
+      "authors": [
+        {
+          "id": "camara-deputado-220537",
+          "name": "Helena Lima",
+          "party": "MDB",
+          "state": "RR",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220537.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2450021",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2450021",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta eleva o limite de receita bruta anual do Microempreendedor Individual (MEI) e o número de empregados que poderá ser contratado por um MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "c4e3fd00aaee4a81aaf7ddd8a5fd4fc441734dce5b69ed9bb94a4bb1a640ca00"
+    },
+    {
+      "id": "camara-proposicao-2451624",
+      "officialMatterId": "2451624",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 130,
+      "year": 2024,
+      "presentedAt": "2024-08-08",
+      "officialSummary": "Eleva o limite de receita bruta anual do Microempreendedor Individual (MEI).",
+      "authors": [
+        {
+          "id": "camara-deputado-220529",
+          "name": "Gilson Daniel",
+          "party": "PODE",
+          "state": "ES",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220529.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2451624",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2451624",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta eleva o limite de receita bruta anual do Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "3985e2daf6315e12408769f2dd333082416a2f61a218281f23a76aa8859a1bf0"
+    },
+    {
       "id": "camara-proposicao-2458742",
       "officialMatterId": "2458742",
       "house": "Câmara",
@@ -5416,18 +6360,55 @@
         {
           "date": "2026-12-04",
           "description": "A matéria vai ao Senado Federal (PEC 34-C/2024)."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Matéria não apreciada em face do encerramento da Sessão."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "b4cd78d7975b4185f7f7ba2992395fb505a337f8ab1b9703d136421536d8b24f",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2462254",
+      "officialMatterId": "2462254",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 156,
+      "year": 2024,
+      "presentedAt": "2024-10-14",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, a fim de aumentar o limite da receita bruta anual para enquadramento como Microempreendedor Individual (MEI).",
+      "authors": [
+        {
+          "id": "camara-deputado-229225",
+          "name": "Missionária Michele Collins",
+          "party": "PP",
+          "state": "PE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2024-07-03T15:55",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/229225.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2462254",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462254",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca enquadramento como Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "175811b00513470258ddbc698d7fec40c9b49d0d26e509c533488ee4aa037fd0"
     },
     {
       "id": "camara-proposicao-2462768",
@@ -5569,6 +6550,88 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2476673",
+      "officialMatterId": "2476673",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 218,
+      "year": 2024,
+      "presentedAt": "2024-12-06",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para dispor sobre a alteração dos limites de receita bruta para enquadramento como Microempresa (ME) e Empresa de Pequeno Porte (EPP) no Simples Nacional, em conformidade com a atualização monetária pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA).",
+      "authors": [
+        {
+          "id": "camara-deputado-220653",
+          "name": "Fábio Teruel",
+          "party": "MDB",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220653.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2476673",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476673",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca dispor sobre a alteração dos limites de receita bruta para enquadramento como Microempresa (ME) e Empresa de Pequeno Porte (EPP) no Simples Nacional, em conformidade com a atualização monetária pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA).",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "f20cc8333d1b65d3695fb1c6e0488bff27aae53bc1fb2415a68ee5488645e152"
+    },
+    {
+      "id": "camara-proposicao-2479053",
+      "officialMatterId": "2479053",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 225,
+      "year": 2024,
+      "presentedAt": "2024-12-11",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para ampliar o valor da receita bruta do Microempreendedor Individual (MEI).",
+      "authors": [
+        {
+          "id": "camara-deputado-160512",
+          "name": "Aureo Ribeiro",
+          "party": "SOLIDARIEDADE",
+          "state": "RJ",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/160512.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2479053",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2479053",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca ampliar o valor da receita bruta do Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "037bd39cc22435cacac19b504a433db77a60fb3b0a7a9899e6dc9c02c238b1d5"
+    },
+    {
       "id": "camara-proposicao-2481262",
       "officialMatterId": "2481262",
       "house": "Câmara",
@@ -5665,6 +6728,47 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "c95726a1538a912ee3d5a5a3d244933682d96e606478d538f77423437e92222c",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2482945",
+      "officialMatterId": "2482945",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 13,
+      "year": 2025,
+      "presentedAt": "2025-02-05",
+      "officialSummary": "Altera o parágrafo 1º do art. 18-A e o art. 18-C da Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte.",
+      "authors": [
+        {
+          "id": "camara-deputado-204355",
+          "name": "Da Vitoria",
+          "party": "PP",
+          "state": "ES",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204355.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2482945",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2482945",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera o parágrafo 1º do art. 18-A e o art. 18-C da Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "2b4745e884620b9acfb7b1d9370611047c014c9e647c521d888931e2855038bd"
     },
     {
       "id": "camara-proposicao-2483155",
@@ -5776,6 +6880,129 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2484086",
+      "officialMatterId": "2484086",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 35,
+      "year": 2025,
+      "presentedAt": "2025-02-17",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para elevar o limite de receita bruta anual e de contratação de empregados pelo Microempreendedor Individual (MEI).",
+      "authors": [
+        {
+          "id": "camara-deputado-204520",
+          "name": "Junio Amaral",
+          "party": "PL",
+          "state": "MG",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2024-11-08T00:00",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/204520.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484086",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2484086",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca elevar o limite de receita bruta anual e de contratação de empregados pelo Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "b0046f6af84f32b3dc0361f03598bad1ed67e4bef6e19b8fa4777421343567e6"
+    },
+    {
+      "id": "camara-proposicao-2484537",
+      "officialMatterId": "2484537",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 40,
+      "year": 2025,
+      "presentedAt": "2025-02-19",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte e dá outras providências, para adequação dos valores de receita bruta considerados para enquadramento do Microempreendedor do Individual (MEI), da Microempresa e da Empresa de Pequeno Porte.",
+      "authors": [
+        {
+          "id": "camara-deputado-143632",
+          "name": "Domingos Neto",
+          "party": "PSD",
+          "state": "CE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/143632.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484537",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2484537",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca adequação dos valores de receita bruta considerados para enquadramento do Microempreendedor do Individual (MEI), da Microempresa e da Empresa de Pequeno Porte. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "93b647ea8171121c96a9934c64a4f4f071fc37689c6ba1626af461f162f04659"
+    },
+    {
+      "id": "camara-proposicao-2487549",
+      "officialMatterId": "2487549",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 67,
+      "year": 2025,
+      "presentedAt": "2025-03-19",
+      "officialSummary": "Altera o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, para elevar para R$ 150.000,00 (cento e cinquenta mil reais) o limite de receita bruta anual estipulado para possibilitar o enquadramento do empresário individual como Microempreendedor Individual (MEI), estabelece um mecanismo de reajuste anual para o referido limite, e dá outras providências.",
+      "authors": [
+        {
+          "id": "camara-deputado-178964",
+          "name": "Heitor Schuch",
+          "party": "PSB",
+          "state": "RS",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/178964.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2487549",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2487549",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca elevar para R$ 150.000,00 (cento e cinquenta mil reais) o limite de receita bruta anual estipulado para possibilitar o enquadramento do empresário individual como Microempreendedor Individual (MEI), estabelece um mecanismo de reajuste anual para o referido limite, e dá outras providências. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "ff7e9f7d01287f7bdfa88cc741fd512fbb0037daf10fde45432bde53c5a91f06"
+    },
+    {
       "id": "camara-proposicao-2494370",
       "officialMatterId": "2494370",
       "house": "Câmara",
@@ -5841,10 +7068,14 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2498294",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2498294",
-      "stage": "Aguardando Encaminhamento",
+      "stage": "Aguardando Designação de Relator(a)",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-18",
+          "description": "Recebimento pelo(a) CCJC."
+        },
         {
           "date": "2026-12-16",
           "description": "Dispensada a leitura do Parecer."
@@ -5874,7 +7105,7 @@
           "description": "Apresentação do PRL n. 1 CFT (Parecer do Relator), pelo Deputado Merlong Solano (PT/PI -Fdr PT-PCdoB-PV)."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta institui o Fundo para Aparelhamento e Operacionalização das Atividades da Polícia Rodoviária Federal - FUNPRF, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -8211,6 +9442,88 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2528446",
+      "officialMatterId": "2528446",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 140,
+      "year": 2025,
+      "presentedAt": "2025-06-25",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, de maneira a ampliar para três o número de empregados que poderá ser contratado pelo Microempreendedor Individual (MEI), e para elevar para R$ 150.000,00 (cento e cinquenta mil reais) o limite de receita bruta que poderá ser auferido pelo MEI.",
+      "authors": [
+        {
+          "id": "camara-deputado-220557",
+          "name": "Daniela Reinehr",
+          "party": "PL",
+          "state": "SC",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/220557.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2528446",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2528446",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca três o número de empregados que poderá ser contratado pelo Microempreendedor Individual (MEI), e para elevar para R$ 150.000,00 (cento e cinquenta mil reais) o limite de receita bruta que poderá ser auferido pelo MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e207094c4b1da2529e16368861733a716992024f29ff3ecd794c77a548747963"
+    },
+    {
+      "id": "camara-proposicao-2552069",
+      "officialMatterId": "2552069",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 178,
+      "year": 2025,
+      "presentedAt": "2025-08-26",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para elevar a R$ 120.000,00 o valor de receita bruta anual que permite o enquadramento como Microempreendedor Individual (MEI), prever a correção anual do limite pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e estabelecer medidas de simplificação e proteção ao microempreendedor.",
+      "authors": [
+        {
+          "id": "camara-deputado-141533",
+          "name": "Rodrigo Rollemberg",
+          "party": "PSB",
+          "state": "DF",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2025-07-31T16:30",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/141533.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2552069",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2552069",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca elevar a R$ 120.000,00 o valor de receita bruta anual que permite o enquadramento como Microempreendedor Individual (MEI), prever a correção anual do limite pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e estabelecer medidas de simplificação e proteção ao microempreendedor. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "4a46924806d6d0416288fd6b56a744fb39bed4f59393b418f2b89209c0bf9d92"
+    },
+    {
       "id": "camara-proposicao-2579088",
       "officialMatterId": "2579088",
       "house": "Câmara",
@@ -8333,6 +9646,88 @@
       "aiSummary": false
     },
     {
+      "id": "camara-proposicao-2592114",
+      "officialMatterId": "2592114",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 253,
+      "year": 2025,
+      "presentedAt": "2025-12-03",
+      "officialSummary": "Atualiza os valores previstos para o enquadramento como microempresa ou empresa de pequeno porte",
+      "authors": [
+        {
+          "id": "camara-deputado-141421",
+          "name": "Eduardo da Fonte",
+          "party": "PP",
+          "state": "PE",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/141421.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2592114",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2592114",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta atualiza os valores previstos para o enquadramento como microempresa ou empresa de pequeno porte.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "74d543b61820cbcc8518e791ad55bfa14a02071dbb1396a695d77718340309c3"
+    },
+    {
+      "id": "camara-proposicao-2593773",
+      "officialMatterId": "2593773",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 257,
+      "year": 2025,
+      "presentedAt": "2025-12-09",
+      "officialSummary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, aumentando o patamar máximo de faturamento bruto anual do microempreendedor individual e da empresa de pequeno porte.",
+      "authors": [
+        {
+          "id": "camara-deputado-233594",
+          "name": "Rafael Fera",
+          "party": "PODE",
+          "state": "RO",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2025-07-31T19:14",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/233594.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2593773",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2593773",
+      "stage": "Tramitando em Conjunto",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, aumentando o patamar máximo de faturamento bruto anual do microempreendedor individual e da empresa de pequeno porte.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "b4f26e732ac16bad002bc8d5c0c3f68e79f0ac1d62201ea135bfbeaa3e5a5a83"
+    },
+    {
       "id": "camara-proposicao-2598973",
       "officialMatterId": "2598973",
       "house": "Câmara",
@@ -8372,6 +9767,47 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "1858093e6d4636ac677eb8b02e4e56879869359a40158f19a3a81ac139ea8393",
       "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2611992",
+      "officialMatterId": "2611992",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 80,
+      "year": 2026,
+      "presentedAt": "2026-03-25",
+      "officialSummary": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) prevista no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+      "authors": [
+        {
+          "id": "camara-deputado-109429",
+          "name": "Benes Leocádio",
+          "party": "UNIÃO",
+          "state": "RN",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/109429.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2611992",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611992",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-18",
+          "description": "Apresentação do DOC n. 2256/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1820/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\"."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) prevista no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "3be8ec3afee6e494c5af9c5af1e3ce9279a046a81c0c37af86d8594e7117d119"
     },
     {
       "id": "camara-proposicao-2623565",
@@ -10865,7 +12301,7 @@
       "history": [
         {
           "date": "2026-12-17",
-          "description": "Apresentação do DOC n. 2245/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº  1929/2026 comunica remessa de Projeto de Lei Complementar à sanção\"."
+          "description": "Recebimento do Ofício nº 1929/2026 (SF) que comunica remessa da matéria à sanção."
         },
         {
           "date": "2026-12-16",
@@ -10878,6 +12314,10 @@
         {
           "date": "2026-12-15",
           "description": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 16/12/2026."
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
         },
         {
           "date": "2026-12-15",
@@ -10986,17 +12426,9 @@
         {
           "date": "2026-12-08",
           "description": "Designado Relator, Dep. Arnaldo Jardim (CIDADANIA-SP)."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4612/2026."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Aprovado o requerimento nº 4612/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PLP 321/2026."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -11691,7 +13123,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2662753",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662753",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -11700,7 +13132,7 @@
           "description": "Apresentação do PLP n. 337/2026 (Projeto de Lei Complementar), pelo Deputado Pedro Lupion (REPUBLIC/PR), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas\"."
         }
       ],
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -12205,7 +13637,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2664813",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664813",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -12214,7 +13646,7 @@
           "description": "Apresentação do PLP n. 345/2026 (Projeto de Lei Complementar), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista\"."
         }
       ],
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -14610,12 +16042,12 @@
           "description": "Apresentação do PLP n. 356/2026 (Projeto de Lei Complementar), pelo Deputado Capitão Alberto Neto (PL/AM), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, e a Lei Complementar nº 227, de 13 de janeiro de 2026, para extinguir o mecanismo de recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na liquidação financeira da transação (split payment)\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca extinguir o mecanismo de recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na liquidação financeira da transação (split payment). CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "2ee6d8c6e1596f9010dc8eba99304cae03b7fba67bfc951af24da968e71e5108"
+      "summarySourceHash": "2ee6d8c6e1596f9010dc8eba99304cae03b7fba67bfc951af24da968e71e5108",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2666901",
@@ -14663,12 +16095,12 @@
           "description": "Apresentação do PLP n. 357/2026 (Projeto de Lei Complementar), pelos Deputados Julio Lopes (PP/RJ) e Vitor Lippi PSD       , que \"Altera a Lei Complementar nº 225, de 8 de janeiro de 2026, para dispor sobre a caracterização do devedor contumaz envolvido com mercadoria de origem ilícita ou irregular e sobre as medidas aplicáveis, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir os efeitos sobre o mercado ilegal na avaliação do Imposto Seletivo\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca dispor sobre a caracterização do devedor contumaz envolvido com mercadoria de origem ilícita ou irregular e sobre as medidas aplicáveis, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir os efeitos sobre o mercado ilegal na avaliação do Imposto Seletivo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "6c88a3688621cd15e0a6077dd56f380dfc35126ca0d625e881ee13d730db3847"
+      "summarySourceHash": "6c88a3688621cd15e0a6077dd56f380dfc35126ca0d625e881ee13d730db3847",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2666902",
@@ -14716,12 +16148,12 @@
           "description": "Apresentação do PLP n. 358/2026 (Projeto de Lei Complementar), pelos Deputados Julio Lopes (PP/RJ) e Vitor Lippi PSD       , que \"Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "b93886bc52cf6e979ba26548fd02092b6e6f8fdc3e0d6ddb7cb0b564550d0f3d"
+      "summarySourceHash": "b93886bc52cf6e979ba26548fd02092b6e6f8fdc3e0d6ddb7cb0b564550d0f3d",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2666998",
@@ -14757,12 +16189,12 @@
           "description": "Apresentação do PLP n. 359/2026 (Projeto de Lei Complementar), pelo Deputado Helder Salomão (PT/ES -Fdr PT-PCdoB-PV), que \"Altera o art. 493-A da Lei Complementar nº 214, de 16 de janeiro de 2025, para prever que o desenvolvimento e a gestão dos módulos, dos sistemas e dos componentes relativos à administração compartilhada do IBS e da CBS deverão objetivar a previsibilidade orçamentária, a desburocratização administrativa e a redução dos custos de conformidade tributária\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca prever que o desenvolvimento e a gestão dos módulos, dos sistemas e dos componentes relativos à administração compartilhada do IBS e da CBS deverão objetivar a previsibilidade orçamentária, a desburocratização administrativa e a redução dos custos de conformidade tributária. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "099db881c16d34b8b346830e23f4de0086e62d0b0fbcd34371a5dbb177b22ae3"
+      "summarySourceHash": "099db881c16d34b8b346830e23f4de0086e62d0b0fbcd34371a5dbb177b22ae3",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2667176",
@@ -14957,12 +16389,12 @@
         {
           "id": "camara-deputado-220573",
           "name": "Dorinaldo Malafaia",
-          "party": "PDT",
+          "party": "PT",
           "state": "AP",
           "office": "deputado federal",
           "role": "principal",
           "order": 48,
-          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "partyContext": "histórico oficial em 2026-12-17T16:00",
           "conflict": false,
           "photo": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg"
         },
@@ -15458,12 +16890,53 @@
           "description": "Apresentação do PLP n. 360/2026 (Projeto de Lei Complementar), pelos Deputado Pedro Uczai (PT/SC -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta busca assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "summaryMethod": "rules",
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "afec1812e7bcc13b55428e8ff7e214fc2d51df087723a076c434b2a3f26f373a",
+      "aiSummary": false
+    },
+    {
+      "id": "camara-proposicao-2667579",
+      "officialMatterId": "2667579",
+      "house": "Câmara",
+      "type": "PLP",
+      "number": 361,
+      "year": 2026,
+      "presentedAt": "2026-12-18",
+      "officialSummary": "Autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências.",
+      "authors": [
+        {
+          "id": "camara-deputado-73433",
+          "name": "Arlindo Chinaglia",
+          "party": "PT",
+          "state": "SP",
+          "office": "deputado federal",
+          "role": "principal",
+          "order": 1,
+          "partyContext": "histórico oficial em 2023-02-01T12:05",
+          "conflict": false,
+          "photo": "https://www.camara.leg.br/internet/deputado/bandep/73433.jpg"
+        }
+      ],
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667579",
+      "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667579",
+      "stage": null,
+      "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
+      "conflict": false,
+      "history": [
+        {
+          "date": "2026-12-18",
+          "description": "Apresentação do PLP n. 361/2026 (Projeto de Lei Complementar), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências. \"."
+        }
+      ],
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "summary": "A proposta autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências.",
       "summaryMethod": "rules",
       "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "afec1812e7bcc13b55428e8ff7e214fc2d51df087723a076c434b2a3f26f373a"
+      "summarySourceHash": "46f5f1d5c99187938e90c49e787a3df769be28b30eb96669931fc009fe6fb4f0"
     },
     {
       "id": "camara-proposicao-354302",
@@ -17573,21 +19046,9 @@
         {
           "date": "2026-12-08",
           "description": "Apresentação do REQ n. 4640/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Priscila Costa (PL/CE), que \"Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, à qual se encontra apensada a PEC nº 17, de 2024\"."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 4614/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Yury Bruno (MDB/CE), que \"Requer a inclusão na Ordem do Dia da Proposta de Emenda à Constituição n.º 82, de 2007\"."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 4621/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Adriano do Baldy (PP/GO), que \"Requer a inclusão na Ordem do dia da Proposta de Emenda à Constituição 82 de 2007 que acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal\"."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Apresentação do REQ n. 4623/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pelo Deputado Isnaldo Bulhões Jr. (MDB/AL), que \"Requeremos, nos termos do art. 114, inciso XIV, do Regimento Interno da Câmara dos Deputados, a INCLUSÃO NA ORDEM DO DIA, a Proposta de Emenda à Constituição nº 82 de 2007, que acrescenta os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal para atribuir autonomia funcional e prerrogativas aos membros da Defensoria Pública, Advocacia da União, Procuradoria da Fazenda Nacional, Procuradoria Geral Federal, Procuradoria das autarquias e às Procuradorias dos Estados, do Distrito Federal e dos Municípios\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "summary": "A proposta acresce os arts. 132-A e 135-A e altera o art. 168 da Constituição Federal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -17752,14 +19213,14 @@
           "description": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nUrgência aprovada para a matéria (Requerimento nº 100, de 2026, da Comissão de Assuntos Sociais).   \nParecer nº 301/2026-Plen/SF apresentado pela Senadora Damares Alves e encaminhado à publicação (favorável ao projeto e à Emenda nº 1, bem como à Emenda nº 2, na forma da subemenda que apresenta).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, com as Emendas nºs 1 e 2, esta na forma de subemenda (Sim: 54; Não: 12; Presidente: 1; Total: 67). \nParecer nº 302/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à Câmara dos Deputados. "
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-18T20:52:17.424Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca proteger a imunidade tributária de instituições filantrópicas que atuam em educação, saúde e assistência social, incluindo organizações assistenciais e beneficentes ligadas a entidades religiosas. Imunidade é uma proteção da Constituição contra a cobrança de determinados tributos nas situações abrangidas por ela. O projeto altera a regulamentação da reforma tributária com o objetivo declarado de evitar aumento da carga de tributos para esse segmento.",
       "summaryMethod": "editorial",
-      "aiSummary": true,
       "summaryLabel": "Resumo elaborado com auxílio de IA",
-      "summarySourceHash": "e43f43bbbe2f25cf809269cef6f70bb1790e6982a3cedc9627c1c2c4d2335c25"
+      "summarySourceHash": "e43f43bbbe2f25cf809269cef6f70bb1790e6982a3cedc9627c1c2c4d2335c25",
+      "aiSummary": true
     },
     {
       "id": "senado-processo-9097244",
@@ -17786,8 +19247,16 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
-      "stage": "APROVADA",
+      "stage": "REMETIDA À SANÇÃO",
       "history": [
+        {
+          "date": "2026-12-18",
+          "description": "Recebido pela Casa Civil, em 18/12/2026 às 14:54:44, Ofício SF nº 1821, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, pelo qual se encaminhou a Mensagem SF nº 288, de 2026, ao Presidente da República, submetendo à sanção presidencial autógrafo do Projeto. Recebido no destino em 18/12/2026 às 14:54:44."
+        },
+        {
+          "date": "2026-12-18",
+          "description": "Remetido Ofício SF n.º 1820, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial.\n\n"
+        },
         {
           "date": "2026-12-10",
           "description": "Anexado o texto revisado."
@@ -17807,17 +19276,9 @@
         {
           "date": "2026-12-04",
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 08/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)"
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Recebido Relatório do Senador Styvenson Valentim."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Cancelada a Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026."
         }
       ],
-      "collectedAt": "2026-12-16T07:49:26.761Z",
+      "collectedAt": "2026-12-18T20:52:17.424Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -18983,8 +20444,12 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176821",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9150003",
-      "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "stage": "MATÉRIA COM A RELATORIA",
       "history": [
+        {
+          "date": "2026-12-18",
+          "description": "Distribuído ao Senador Alessandro Vieira, para emitir relatório."
+        },
         {
           "date": "2026-12-15",
           "description": "A matéria vai à CDH, à CTFC e à CAE."
@@ -18998,7 +20463,7 @@
           "description": "Autuado o Projeto de Lei Complementar nº 339/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-18T20:52:17.424Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta estabelece normas gerais de finanças públicas para a incorporação das perspectivas da criança e do adolescente, da mulher e do meio ambiente ao ciclo orçamentário, institui os marcadores transversais da criança e do adolescente, da mulher e do meio ambiente nas propostas de plano plurianual, de lei de diretrizes orçamentárias e de lei orçamentária anual da União, dos Estados, do Distrito Federal e dos Municípios, institui os respectivos Relatórios de Agendas Transversais e altera a Lei Complementar nº 101, de 4 de maio de 2000.",
@@ -19607,14 +21072,14 @@
           "description": "Autuado o Projeto de Lei Complementar nº 355/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-18T20:52:17.424Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre a emissão de moeda soberana no formato digital e sobre sua integração com infraestruturas financeiras digitais.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "19a0215be53d7a22da56c28a51093443a1e9aec9866c7e4716a27cc90ff8c329"
+      "summarySourceHash": "19a0215be53d7a22da56c28a51093443a1e9aec9866c7e4716a27cc90ff8c329",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9162804",
@@ -19644,6 +21109,18 @@
       "stage": "REMETIDA À SANÇÃO",
       "history": [
         {
+          "date": "2026-12-18",
+          "description": "Remetido Ofício SF nº 1928, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, pelo qual se encaminhou a Mensagem SF nº 314, de 2026, ao Presidente da República, submetendo à sanção presidencial autógrafo do Projeto. Recebido no destino em 17/12/2026 às 15:21:55."
+        },
+        {
+          "date": "2026-12-18",
+          "description": "Remetido Ofício SF n.º 1929, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial."
+        },
+        {
+          "date": "2026-12-17",
+          "description": "Anexado o texto revisado. "
+        },
+        {
           "date": "2026-12-16",
           "description": "Autuado o Projeto de Lei Complementar nº 321/2026, proveniente da Câmara dos Deputados. O projeto vai à publicação."
         },
@@ -19668,17 +21145,287 @@
           "description": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nEmendas nºs 1 e 2 encaminhadas à publicação. \nUrgência aprovada para a matéria (Requerimento nº 952, de 2026, encaminhado à publicação).   \nParecer nº 305/2026-Plen/SF apresentado pelo Senador Randolfe Rodrigues e encaminhado à publicação (favorável ao projeto, com a Emenda nº 3, de redação, que apresenta, e pela rejeição das emendas de Plenário).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, com a Emenda nº 3, de redação (Sim: 61; Não: 8; Presidente: 1; Total: 70). \nParecer nº 306/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à sanção.  \nA Câmara dos Deputados será comunicada. "
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-18T20:52:17.424Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "c050ec1013174711cb7e555886ceb132170cf99a350eed5409eaa751dd16afdf"
+      "summarySourceHash": "c050ec1013174711cb7e555886ceb132170cf99a350eed5409eaa751dd16afdf",
+      "aiSummary": false
     }
   ],
   "events": [
+    {
+      "id": "camara-tramitacao-2341099-93",
+      "proposalId": "camara-proposicao-2341099",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18T14:50",
+      "kind": "Apresentação",
+      "description": "Apresentação do DOC n. 2257/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1959/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2341099/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141533",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2498294-54",
+      "proposalId": "camara-proposicao-2498294",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18T14:25",
+      "kind": "Tramitação",
+      "description": "Recebimento pelo(a) CCJC.",
+      "stage": "Aguardando Designação de Relator(a)",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2498294/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2611992-39",
+      "proposalId": "camara-proposicao-2611992",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18T14:47",
+      "kind": "Apresentação",
+      "description": "Apresentação do DOC n. 2256/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1820/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611992/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204497",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2667579-1",
+      "proposalId": "camara-proposicao-2667579",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18T15:07",
+      "kind": "Apresentação",
+      "description": "Apresentação do PLP n. 361/2026 (Projeto de Lei Complementar), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências. \".",
+      "stage": "Apresentação de Proposição",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667579/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2344843",
+      "proposalId": "senado-processo-9150003",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18 09:07:00",
+      "kind": "Tramitação",
+      "description": "Distribuído ao Senador Alessandro Vieira, para emitir relatório.",
+      "stage": "MATÉRIA COM A RELATORIA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9150003",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2344871",
+      "proposalId": "senado-processo-9162804",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18 10:51:56",
+      "kind": "Tramitação",
+      "description": "Remetido Ofício SF nº 1928, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, pelo qual se encaminhou a Mensagem SF nº 314, de 2026, ao Presidente da República, submetendo à sanção presidencial autógrafo do Projeto. Recebido no destino em 17/12/2026 às 15:21:55.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9162804",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2344872",
+      "proposalId": "senado-processo-9162804",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18 10:54:28",
+      "kind": "Tramitação",
+      "description": "Remetido Ofício SF n.º 1929, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9162804",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2344954",
+      "proposalId": "senado-processo-9097244",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18 15:10:14",
+      "kind": "Tramitação",
+      "description": "Remetido Ofício SF n.º 1820, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial.\n\n",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2345000",
+      "proposalId": "senado-processo-9097244",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18 14:54:44",
+      "kind": "Tramitação",
+      "description": "Recebido pela Casa Civil, em 18/12/2026 às 14:54:44, Ofício SF nº 1821, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, pelo qual se encaminhou a Mensagem SF nº 288, de 2026, ao Presidente da República, submetendo à sanção presidencial autógrafo do Projeto. Recebido no destino em 18/12/2026 às 14:54:44.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2117379-70",
+      "proposalId": "camara-proposicao-2117379",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2117379/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/178879",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2173745-38",
+      "proposalId": "camara-proposicao-2173745",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2173745/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2205468-27",
+      "proposalId": "camara-proposicao-2205468",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2205468/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2224681-28",
+      "proposalId": "camara-proposicao-2224681",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224681/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2238597-57",
+      "proposalId": "camara-proposicao-2238597",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238597/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2241646-38",
+      "proposalId": "camara-proposicao-2241646",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2241646/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2273533-31",
+      "proposalId": "camara-proposicao-2273533",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2273533/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2275134-28",
+      "proposalId": "camara-proposicao-2275134",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2275134/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2275142-28",
+      "proposalId": "camara-proposicao-2275142",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2275142/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
     {
       "id": "camara-tramitacao-2295251-203",
       "proposalId": "camara-proposicao-2295251",
@@ -19695,16 +21442,406 @@
       "vote": null
     },
     {
-      "id": "camara-tramitacao-2660024-51",
+      "id": "camara-tramitacao-2295251-205",
+      "proposalId": "camara-proposicao-2295251",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC).",
+      "stage": "Pronta para Pauta",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2295251/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2296857-20",
+      "proposalId": "camara-proposicao-2296857",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2296857/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2310279-25",
+      "proposalId": "camara-proposicao-2310279",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2310279/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2312630-25",
+      "proposalId": "camara-proposicao-2312630",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2312630/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2329479-27",
+      "proposalId": "camara-proposicao-2329479",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2329479/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2350191-19",
+      "proposalId": "camara-proposicao-2350191",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2350191/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2351347-19",
+      "proposalId": "camara-proposicao-2351347",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351347/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2372604-22",
+      "proposalId": "camara-proposicao-2372604",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2372604/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2394085-19",
+      "proposalId": "camara-proposicao-2394085",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394085/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2394179-19",
+      "proposalId": "camara-proposicao-2394179",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394179/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2394185-22",
+      "proposalId": "camara-proposicao-2394185",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394185/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2417222-21",
+      "proposalId": "camara-proposicao-2417222",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2417222/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2419204-20",
+      "proposalId": "camara-proposicao-2419204",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419204/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2450021-20",
+      "proposalId": "camara-proposicao-2450021",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2450021/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2451624-20",
+      "proposalId": "camara-proposicao-2451624",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2451624/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2462254-20",
+      "proposalId": "camara-proposicao-2462254",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462254/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2476673-20",
+      "proposalId": "camara-proposicao-2476673",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476673/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2479053-20",
+      "proposalId": "camara-proposicao-2479053",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2479053/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2482945-19",
+      "proposalId": "camara-proposicao-2482945",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2482945/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2484086-22",
+      "proposalId": "camara-proposicao-2484086",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2484086/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2484537-21",
+      "proposalId": "camara-proposicao-2484537",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2484537/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2487549-42",
+      "proposalId": "camara-proposicao-2487549",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2487549/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220683",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2528446-19",
+      "proposalId": "camara-proposicao-2528446",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2528446/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2552069-22",
+      "proposalId": "camara-proposicao-2552069",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2552069/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2592114-19",
+      "proposalId": "camara-proposicao-2592114",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2592114/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2593773-19",
+      "proposalId": "camara-proposicao-2593773",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T20:02",
+      "kind": "Tramitação",
+      "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "stage": "Tramitando em Conjunto",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2593773/tramitacoes",
+      "rapporteurId": null,
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2660024-52",
       "proposalId": "camara-proposicao-2660024",
       "date": "2026-12-17",
       "occurredAt": "2026-12-17T15:34",
       "kind": "Apresentação",
-      "description": "Apresentação do DOC n. 2245/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº  1929/2026 comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "description": "Recebimento do Ofício nº 1929/2026 (SF) que comunica remessa da matéria à sanção.",
       "stage": "Aguardando Sanção",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
       "vote": null
@@ -19740,16 +21877,31 @@
       "vote": null
     },
     {
+      "id": "senado-informe-2344904",
+      "proposalId": "senado-processo-9162804",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17 14:43:11",
+      "kind": "Tramitação",
+      "description": "Anexado o texto revisado. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9162804",
+      "conflict": false,
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2295251-202",
       "proposalId": "camara-proposicao-2295251",
       "date": "2026-12-16",
       "occurredAt": "2026-12-16T12:00",
       "kind": "Tramitação",
       "description": "Matéria não apreciada em face do encerramento da Sessão.",
-      "stage": "Aguardando Deliberação",
+      "stage": "Pronta para Pauta",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2295251/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694",
       "vote": null
@@ -19955,11 +22107,26 @@
       "date": "2026-12-16",
       "occurredAt": "2026-12-16T00:00",
       "kind": "Tramitação",
+      "description": "Apresentação do autógrafo.",
+      "stage": "Aguardando Sanção",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2660024-51",
+      "proposalId": "camara-proposicao-2660024",
+      "date": "2026-12-16",
+      "occurredAt": "2026-12-16T00:00",
+      "kind": "Tramitação",
       "description": "Remessa ao Senado Federal por meio do Of. nº 325/2026/SGM-P.",
       "stage": "Aguardando Sanção",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
       "vote": null
@@ -20271,10 +22438,10 @@
       "occurredAt": "2026-12-15T11:00",
       "kind": "Tramitação",
       "description": "Matéria não apreciada em face do encerramento da Sessão.",
-      "stage": "Aguardando Deliberação",
+      "stage": "Pronta para Pauta",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2295251/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694",
       "vote": null
@@ -20740,6 +22907,21 @@
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
       "collectedAt": "2026-12-17T20:49:45.106Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2660024-41",
+      "proposalId": "camara-proposicao-2660024",
+      "date": "2026-12-15",
+      "occurredAt": "2026-12-15T00:00",
+      "kind": "Tramitação",
+      "description": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Arnaldo Jardim (CIDADANIA/SP).",
+      "stage": "Aguardando Sanção",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
       "vote": null
@@ -23226,10 +25408,10 @@
       "occurredAt": "2026-12-11T15:08",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 345/2026 (Projeto de Lei Complementar), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664813/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -25551,10 +27733,10 @@
       "occurredAt": "2026-12-08T11:42",
       "kind": "Apresentação",
       "description": "Apresentação do PLP n. 337/2026 (Projeto de Lei Complementar), pelo Deputado Pedro Lupion (REPUBLIC/PR), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas\".",
-      "stage": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-18T20:50:56.314Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662753/tramitacoes",
       "rapporteurId": null,
       "vote": null

@@ -8,7 +8,7 @@
       "actionAt": "2026-11-17T13:44",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:02.762Z",
+      "checkedAt": "2026-12-18T20:52:26.256Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2260638"
     },
     "camara-proposicao-2488594": {
@@ -19,7 +19,7 @@
       "actionAt": "2026-11-03T19:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:03.421Z",
+      "checkedAt": "2026-12-18T20:52:26.980Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2488594"
     },
     "camara-proposicao-1228863": {
@@ -30,7 +30,7 @@
       "actionAt": "2026-12-09T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:02.601Z",
+      "checkedAt": "2026-12-18T20:52:26.072Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/1228863"
     },
     "camara-proposicao-2140446": {
@@ -41,7 +41,7 @@
       "actionAt": "2026-11-30T06:50",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141422",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:02.603Z",
+      "checkedAt": "2026-12-18T20:52:26.065Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2140446"
     },
     "camara-proposicao-2648653": {
@@ -52,7 +52,7 @@
       "actionAt": "2026-10-29T11:36",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:03.427Z",
+      "checkedAt": "2026-12-18T20:52:27.215Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2648653"
     },
     "camara-proposicao-2362526": {
@@ -63,7 +63,7 @@
       "actionAt": "2026-10-29T11:36",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/162067",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:02.794Z",
+      "checkedAt": "2026-12-18T20:52:26.220Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2362526"
     },
     "camara-proposicao-2615068": {
@@ -74,7 +74,7 @@
       "actionAt": "2026-11-30T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178910",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:03.631Z",
+      "checkedAt": "2026-12-18T20:52:26.856Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2615068"
     },
     "camara-proposicao-2649422": {
@@ -85,7 +85,7 @@
       "actionAt": "2026-10-28T17:49",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:03.415Z",
+      "checkedAt": "2026-12-18T20:52:27.387Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649422"
     },
     "camara-proposicao-2649538": {
@@ -96,7 +96,7 @@
       "actionAt": "2026-10-29T12:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:03.879Z",
+      "checkedAt": "2026-12-18T20:52:27.335Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649538"
     },
     "camara-proposicao-2649667": {
@@ -107,7 +107,7 @@
       "actionAt": "2026-10-30T15:58",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:04.076Z",
+      "checkedAt": "2026-12-18T20:52:27.614Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649667"
     },
     "camara-proposicao-2649647": {
@@ -118,7 +118,7 @@
       "actionAt": "2026-10-30T09:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:04.019Z",
+      "checkedAt": "2026-12-18T20:52:27.596Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649647"
     },
     "senado-processo-9104654": {
@@ -127,7 +127,7 @@
       "lastAction": "Recebido o Requerimento nº  733, de 2026, do Senador Veneziano Vital do Rêgo, solicitando tramitação conjunta da PEC 16/2019 com a PEC 77/2019, a PEC 41/2023, a PEC 51/2023, a PEC 39/2025, a PEC 45/2025, a PEC 47/2025 e a PEC 17/2026.",
       "actionAt": "2026-10-29 11:14:53",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.425Z",
+      "checkedAt": "2026-12-18T20:52:28.760Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175716"
     },
     "camara-proposicao-2649648": {
@@ -138,7 +138,7 @@
       "actionAt": "2026-10-30T10:01",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:03.823Z",
+      "checkedAt": "2026-12-18T20:52:27.791Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649648"
     },
     "camara-proposicao-2194074": {
@@ -149,7 +149,7 @@
       "actionAt": "2026-11-10T19:52",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:04.466Z",
+      "checkedAt": "2026-12-18T20:52:28.003Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2194074"
     },
     "camara-proposicao-565008": {
@@ -160,7 +160,7 @@
       "actionAt": "2026-11-05T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:04.238Z",
+      "checkedAt": "2026-12-18T20:52:27.774Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/565008"
     },
     "camara-proposicao-1279086": {
@@ -171,7 +171,7 @@
       "actionAt": "2026-11-10T11:47",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220554",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:04.262Z",
+      "checkedAt": "2026-12-18T20:52:27.807Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/1279086"
     },
     "camara-proposicao-2222776": {
@@ -182,7 +182,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.225Z",
+      "checkedAt": "2026-12-18T20:52:28.774Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2222776"
     },
     "camara-proposicao-2251858": {
@@ -193,7 +193,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.419Z",
+      "checkedAt": "2026-12-18T20:52:28.734Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2251858"
     },
     "camara-proposicao-2196107": {
@@ -204,7 +204,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:04.684Z",
+      "checkedAt": "2026-12-18T20:52:28.404Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2196107"
     },
     "camara-proposicao-2087915": {
@@ -215,18 +215,18 @@
       "actionAt": "2026-11-11T09:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:04.423Z",
+      "checkedAt": "2026-12-18T20:52:27.961Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2087915"
     },
     "camara-proposicao-2295251": {
-      "situation": "Aguardando Encaminhamento",
-      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Jorge Goetten (REPUBLIC/SC).",
-      "actionAt": "2026-12-17T16:34",
+      "situation": "Pronta para Pauta",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC).",
+      "actionAt": "2026-12-17T20:02",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.433Z",
+      "checkedAt": "2026-12-18T20:52:29.109Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2295251"
     },
     "camara-proposicao-2355790": {
@@ -237,7 +237,7 @@
       "actionAt": "2026-12-02T16:32",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141450",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:06.644Z",
+      "checkedAt": "2026-12-18T20:52:30.660Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2355790"
     },
     "camara-proposicao-2308992": {
@@ -248,7 +248,7 @@
       "actionAt": "2026-11-09T13:45",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.857Z",
+      "checkedAt": "2026-12-18T20:52:29.152Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2308992"
     },
     "camara-proposicao-2363310": {
@@ -259,18 +259,18 @@
       "actionAt": "2026-11-04T18:56",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:06.828Z",
+      "checkedAt": "2026-12-18T20:52:30.316Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2363310"
     },
     "camara-proposicao-2341099": {
       "situation": "Aguardando Apreciação pelo Senado Federal",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Remessa ao Senado Federal por meio do Of. nº  289/2026/SGM-P.",
-      "actionAt": "2026-12-15T00:00",
+      "lastAction": "Apresentação do DOC n. 2257/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1959/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "actionAt": "2026-12-18T14:50",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141533",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:06.216Z",
+      "checkedAt": "2026-12-18T20:52:30.128Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2341099"
     },
     "camara-proposicao-2400108": {
@@ -281,7 +281,7 @@
       "actionAt": "2026-11-04T18:56",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:07.020Z",
+      "checkedAt": "2026-12-18T20:52:30.784Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2400108"
     },
     "camara-proposicao-2350914": {
@@ -292,7 +292,7 @@
       "actionAt": "2026-12-02T11:48",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:06.256Z",
+      "checkedAt": "2026-12-18T20:52:29.931Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2350914"
     },
     "camara-proposicao-2382012": {
@@ -303,7 +303,7 @@
       "actionAt": "2026-11-04T18:56",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:06.859Z",
+      "checkedAt": "2026-12-18T20:52:30.522Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2382012"
     },
     "camara-proposicao-2443533": {
@@ -314,7 +314,7 @@
       "actionAt": "2026-11-09T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220611",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:07.857Z",
+      "checkedAt": "2026-12-18T20:52:31.337Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2443533"
     },
     "camara-proposicao-2436224": {
@@ -325,7 +325,7 @@
       "actionAt": "2026-12-10T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220555",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:07.060Z",
+      "checkedAt": "2026-12-18T20:52:31.128Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2436224"
     },
     "camara-proposicao-2469516": {
@@ -336,7 +336,7 @@
       "actionAt": "2026-11-12T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74253",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:08.623Z",
+      "checkedAt": "2026-12-18T20:52:31.770Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2469516"
     },
     "camara-proposicao-2449678": {
@@ -347,7 +347,7 @@
       "actionAt": "2026-11-03T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:07.630Z",
+      "checkedAt": "2026-12-18T20:52:31.532Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2449678"
     },
     "camara-proposicao-2414847": {
@@ -358,7 +358,7 @@
       "actionAt": "2026-11-03T19:43",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220658",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:07.064Z",
+      "checkedAt": "2026-12-18T20:52:30.938Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2414847"
     },
     "camara-proposicao-2451871": {
@@ -369,18 +369,18 @@
       "actionAt": "2026-11-25T20:24",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:08.639Z",
+      "checkedAt": "2026-12-18T20:52:31.976Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2451871"
     },
     "camara-proposicao-2498294": {
-      "situation": "Aguardando Encaminhamento",
-      "body": "Comissão de Finanças e Tributação (CFT)",
-      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
-      "lastAction": "Aprovado o Parecer. Contra o voto do Dep. Kim Kataguiri.",
-      "actionAt": "2026-12-16T11:00",
+      "situation": "Aguardando Designação de Relator(a)",
+      "body": "Comissão de Constituição e Justiça e de Cidadania (CCJC)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "lastAction": "Recebimento pelo(a) CCJC.",
+      "actionAt": "2026-12-18T14:25",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
-      "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:11.185Z",
+      "awaitingRapporteur": true,
+      "checkedAt": "2026-12-18T20:52:33.656Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2498294"
     },
     "camara-proposicao-2484039": {
@@ -391,7 +391,7 @@
       "actionAt": "2026-11-04T18:04",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204517",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:10.224Z",
+      "checkedAt": "2026-12-18T20:52:33.105Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2484039"
     },
     "camara-proposicao-2483205": {
@@ -402,7 +402,7 @@
       "actionAt": "2026-11-04T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:09.429Z",
+      "checkedAt": "2026-12-18T20:52:32.924Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2483205"
     },
     "camara-proposicao-2538208": {
@@ -413,7 +413,7 @@
       "actionAt": "2026-11-11T09:57",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:11.479Z",
+      "checkedAt": "2026-12-18T20:52:34.475Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2538208"
     },
     "camara-proposicao-2518140": {
@@ -424,7 +424,7 @@
       "actionAt": "2026-12-07T09:04",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204360",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:11.224Z",
+      "checkedAt": "2026-12-18T20:52:33.856Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2518140"
     },
     "camara-proposicao-2538327": {
@@ -435,7 +435,7 @@
       "actionAt": "2026-11-06T10:54",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:11.410Z",
+      "checkedAt": "2026-12-18T20:52:34.116Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2538327"
     },
     "camara-proposicao-2567973": {
@@ -446,7 +446,7 @@
       "actionAt": "2025-10-07T14:46",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:11.631Z",
+      "checkedAt": "2026-12-18T20:52:34.446Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2567973"
     },
     "camara-proposicao-2636138": {
@@ -457,7 +457,7 @@
       "actionAt": "2026-11-03T19:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.277Z",
+      "checkedAt": "2026-12-18T20:52:36.261Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2636138"
     },
     "camara-proposicao-2579088": {
@@ -468,7 +468,7 @@
       "actionAt": "2026-12-16T12:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:12.027Z",
+      "checkedAt": "2026-12-18T20:52:34.647Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2579088"
     },
     "camara-proposicao-2602249": {
@@ -479,7 +479,7 @@
       "actionAt": "2026-11-05T12:20",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:12.449Z",
+      "checkedAt": "2026-12-18T20:52:35.066Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2602249"
     },
     "camara-proposicao-2649712": {
@@ -490,7 +490,7 @@
       "actionAt": "2026-11-03T11:36",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:14.285Z",
+      "checkedAt": "2026-12-18T20:52:36.257Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649712"
     },
     "camara-proposicao-2623565": {
@@ -501,7 +501,7 @@
       "actionAt": "2026-12-16T12:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.451Z",
+      "checkedAt": "2026-12-18T20:52:35.858Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2623565"
     },
     "camara-proposicao-2649733": {
@@ -512,7 +512,7 @@
       "actionAt": "2026-11-03T12:53",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.851Z",
+      "checkedAt": "2026-12-18T20:52:36.292Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2649733"
     },
     "camara-proposicao-2651858": {
@@ -523,7 +523,7 @@
       "actionAt": "2026-11-09T17:33",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:14.357Z",
+      "checkedAt": "2026-12-18T20:52:36.674Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651858"
     },
     "camara-proposicao-2651228": {
@@ -534,7 +534,7 @@
       "actionAt": "2026-11-05T16:19",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.060Z",
+      "checkedAt": "2026-12-18T20:52:36.686Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651228"
     },
     "camara-proposicao-2651866": {
@@ -545,7 +545,7 @@
       "actionAt": "2026-11-09T18:30",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:14.488Z",
+      "checkedAt": "2026-12-18T20:52:36.857Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651866"
     },
     "camara-proposicao-2650684": {
@@ -556,7 +556,7 @@
       "actionAt": "2026-11-04T14:18",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:14.457Z",
+      "checkedAt": "2026-12-18T20:52:36.559Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2650684"
     },
     "camara-proposicao-2651984": {
@@ -567,7 +567,7 @@
       "actionAt": "2026-11-10T17:15",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:14.860Z",
+      "checkedAt": "2026-12-18T20:52:36.842Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651984"
     },
     "camara-proposicao-2652026": {
@@ -578,7 +578,7 @@
       "actionAt": "2026-11-10T12:03",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.257Z",
+      "checkedAt": "2026-12-18T20:52:37.066Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652026"
     },
     "camara-proposicao-2651102": {
@@ -589,7 +589,7 @@
       "actionAt": "2026-11-05T09:35",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:14.083Z",
+      "checkedAt": "2026-12-18T20:52:36.432Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2651102"
     },
     "camara-proposicao-2652023": {
@@ -600,7 +600,7 @@
       "actionAt": "2026-11-10T12:01",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.072Z",
+      "checkedAt": "2026-12-18T20:52:36.853Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652023"
     },
     "camara-proposicao-2652227": {
@@ -611,7 +611,7 @@
       "actionAt": "2026-11-10T17:05",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.453Z",
+      "checkedAt": "2026-12-18T20:52:37.044Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652227"
     },
     "camara-proposicao-2652867": {
@@ -622,7 +622,7 @@
       "actionAt": "2026-11-11T12:14",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.566Z",
+      "checkedAt": "2026-12-18T20:52:37.291Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652867"
     },
     "camara-proposicao-2652890": {
@@ -633,7 +633,7 @@
       "actionAt": "2026-11-11T15:07",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.664Z",
+      "checkedAt": "2026-12-18T20:52:37.445Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652890"
     },
     "camara-proposicao-2652510": {
@@ -644,7 +644,7 @@
       "actionAt": "2026-11-10T17:40",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.335Z",
+      "checkedAt": "2026-12-18T20:52:37.632Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652510"
     },
     "camara-proposicao-2652992": {
@@ -655,7 +655,7 @@
       "actionAt": "2026-11-11T17:39",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.910Z",
+      "checkedAt": "2026-12-18T20:52:37.472Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652992"
     },
     "camara-proposicao-2652512": {
@@ -666,7 +666,7 @@
       "actionAt": "2026-11-10T17:42",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.708Z",
+      "checkedAt": "2026-12-18T20:52:37.064Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652512"
     },
     "camara-proposicao-354302": {
@@ -677,7 +677,7 @@
       "actionAt": "2026-12-17T16:15",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141562",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:18.333Z",
+      "checkedAt": "2026-12-18T20:52:39.950Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/354302"
     },
     "camara-proposicao-2652677": {
@@ -688,7 +688,7 @@
       "actionAt": "2026-11-10T21:26",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.465Z",
+      "checkedAt": "2026-12-18T20:52:37.259Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652677"
     },
     "senado-processo-8990439": {
@@ -697,7 +697,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-04 18:13:58",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:19.600Z",
+      "checkedAt": "2026-12-18T20:52:41.314Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172557"
     },
     "senado-processo-8990997": {
@@ -706,7 +706,7 @@
       "lastAction": "Distribuído ao Senador Renzo Braz, para emitir relatório.",
       "actionAt": "2026-11-17 06:06:00",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:19.958Z",
+      "checkedAt": "2026-12-18T20:52:41.336Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172575"
     },
     "senado-processo-8993995": {
@@ -715,7 +715,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-09 08:57:22",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:19.784Z",
+      "checkedAt": "2026-12-18T20:52:41.462Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172685"
     },
     "senado-processo-8994746": {
@@ -724,7 +724,7 @@
       "lastAction": "Em reunião realizada em 08/12/2026, a apreciação da matéria foi adiada.",
       "actionAt": "2026-12-08 13:53:08",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:19.960Z",
+      "checkedAt": "2026-12-18T20:52:41.477Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172719"
     },
     "senado-processo-8990673": {
@@ -733,7 +733,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-04 18:15:55",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:19.777Z",
+      "checkedAt": "2026-12-18T20:52:41.319Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172563"
     },
     "senado-processo-9000000": {
@@ -742,7 +742,7 @@
       "lastAction": "Distribuído ao Senador Renzo Braz, para emitir relatório.",
       "actionAt": "2026-11-17 06:07:00",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:19.968Z",
+      "checkedAt": "2026-12-18T20:52:41.479Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842"
     },
     "senado-processo-9004358": {
@@ -751,7 +751,7 @@
       "lastAction": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nUrgência aprovada para a matéria (Requerimento nº 100, de 2026, da Comissão de Assuntos Sociais).   \nParecer nº 301/2026-Plen/SF apresentado pela Senadora Damares Alves e encaminhado à publicação (favorável ao projeto e à Emenda nº 1, bem como à Emenda nº 2, na forma da subemenda que apresenta).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, com as Emendas nºs 1 e 2, esta na forma de subemenda (Sim: 54; Não: 12; Presidente: 1; Total: 67). \nParecer nº 302/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à Câmara dos Deputados. ",
       "actionAt": "2026-12-16 20:34:45",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.142Z",
+      "checkedAt": "2026-12-18T20:52:41.501Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921"
     },
     "senado-processo-9011510": {
@@ -760,7 +760,7 @@
       "lastAction": "Recebido na CTFC.\nA matéria aguarda designação de relator.",
       "actionAt": "2026-11-05 13:57:13",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.144Z",
+      "checkedAt": "2026-12-18T20:52:41.620Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173062"
     },
     "senado-processo-9107861": {
@@ -769,7 +769,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-05 16:36:30",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.707Z",
+      "checkedAt": "2026-12-18T20:52:42.123Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175782"
     },
     "senado-processo-9038714": {
@@ -778,7 +778,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-09 18:39:21",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.326Z",
+      "checkedAt": "2026-12-18T20:52:41.641Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173814"
     },
     "senado-processo-9119724": {
@@ -787,7 +787,7 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 282/2026. O projeto vai à publicação.",
       "actionAt": "2026-11-03 15:45:18",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.879Z",
+      "checkedAt": "2026-12-18T20:52:42.166Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176169"
     },
     "senado-processo-9120051": {
@@ -796,7 +796,7 @@
       "lastAction": "Recebido o Requerimento nº 747, de 2026, de Líderes, que solicita calendário especial para a matéria.",
       "actionAt": "2026-11-04 17:10:22",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.882Z",
+      "checkedAt": "2026-12-18T20:52:42.262Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176178"
     },
     "senado-processo-9120058": {
@@ -805,7 +805,7 @@
       "lastAction": "Recebido o Requerimento nº 747, de 2026, de Líderes, que solicita calendário especial para a matéria.",
       "actionAt": "2026-11-04 17:10:22",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.901Z",
+      "checkedAt": "2026-12-18T20:52:42.285Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176179"
     },
     "camara-proposicao-2652977": {
@@ -816,7 +816,7 @@
       "actionAt": "2026-12-09T12:49",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.737Z",
+      "checkedAt": "2026-12-18T20:52:37.650Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2652977"
     },
     "senado-processo-9120441": {
@@ -825,7 +825,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-30 19:03:08",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.067Z",
+      "checkedAt": "2026-12-18T20:52:42.291Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176190"
     },
     "senado-processo-9121553": {
@@ -834,7 +834,7 @@
       "lastAction": "O relator, senador Veneziano Vital do Rêgo, apresentou relatório favorável ao projeto.",
       "actionAt": "2026-12-15 16:19:52",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.064Z",
+      "checkedAt": "2026-12-18T20:52:42.330Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176206"
     },
     "senado-processo-9124144": {
@@ -843,7 +843,7 @@
       "lastAction": "Recebido na CDH.\nMatéria aguarda distribuição.",
       "actionAt": "2026-12-01 14:03:04",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.086Z",
+      "checkedAt": "2026-12-18T20:52:42.445Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176259"
     },
     "senado-processo-9126043": {
@@ -852,7 +852,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-30 19:02:50",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.249Z",
+      "checkedAt": "2026-12-18T20:52:42.453Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176304"
     },
     "senado-processo-9127383": {
@@ -861,7 +861,7 @@
       "lastAction": "Encaminhado à publicação o Ofício da Câmara dos Deputados nº 887, de 2026, na origem, que comunica a restituição do autógrafo do Projeto de Lei Complementar nº 299, de 2026, sancionado e convertido na Lei Complementar nº 239, de 2026. \nA matéria vai ao Arquivo. ",
       "actionAt": "2026-12-04 15:23:08",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.255Z",
+      "checkedAt": "2026-12-18T20:52:42.499Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328"
     },
     "camara-proposicao-361065": {
@@ -872,7 +872,7 @@
       "actionAt": "2026-11-23T16:21",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204559",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:18.138Z",
+      "checkedAt": "2026-12-18T20:52:40.215Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/361065"
     },
     "senado-processo-9122817": {
@@ -881,7 +881,7 @@
       "lastAction": "Recebido na CTFC.\nA matéria aguarda designação de relator.",
       "actionAt": "2026-12-01 15:12:22",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.066Z",
+      "checkedAt": "2026-12-18T20:52:42.420Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176228"
     },
     "camara-proposicao-2483155": {
@@ -892,7 +892,7 @@
       "actionAt": "2026-12-01T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/233592",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:09.439Z",
+      "checkedAt": "2026-12-18T20:52:32.740Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2483155"
     },
     "senado-processo-9128515": {
@@ -901,7 +901,7 @@
       "lastAction": "Recebido na comissão nesta data.",
       "actionAt": "2026-12-02 13:33:56",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.254Z",
+      "checkedAt": "2026-12-18T20:52:42.579Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176351"
     },
     "camara-proposicao-2653937": {
@@ -912,7 +912,7 @@
       "actionAt": "2026-11-13T15:32",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.064Z",
+      "checkedAt": "2026-12-18T20:52:37.630Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2653937"
     },
     "camara-proposicao-2653940": {
@@ -923,7 +923,7 @@
       "actionAt": "2026-11-13T17:27",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:15.904Z",
+      "checkedAt": "2026-12-18T20:52:37.822Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2653940"
     },
     "camara-proposicao-2336953": {
@@ -934,7 +934,7 @@
       "actionAt": "2026-11-16T09:12",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204559",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:06.258Z",
+      "checkedAt": "2026-12-18T20:52:29.562Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2336953"
     },
     "camara-proposicao-2503998": {
@@ -945,7 +945,7 @@
       "actionAt": "2026-12-09T17:12",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220703",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:10.816Z",
+      "checkedAt": "2026-12-18T20:52:33.695Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2503998"
     },
     "camara-proposicao-2580259": {
@@ -956,7 +956,7 @@
       "actionAt": "2026-12-04T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:12.275Z",
+      "checkedAt": "2026-12-18T20:52:34.837Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2580259"
     },
     "camara-proposicao-2538793": {
@@ -967,7 +967,7 @@
       "actionAt": "2026-11-18T10:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/133439",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:11.431Z",
+      "checkedAt": "2026-12-18T20:52:34.288Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2538793"
     },
     "camara-proposicao-2654237": {
@@ -978,7 +978,7 @@
       "actionAt": "2026-11-17T18:24",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.154Z",
+      "checkedAt": "2026-12-18T20:52:38.044Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2654237"
     },
     "camara-proposicao-2654174": {
@@ -989,7 +989,7 @@
       "actionAt": "2026-11-16T15:39",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.111Z",
+      "checkedAt": "2026-12-18T20:52:37.890Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2654174"
     },
     "senado-processo-9038492": {
@@ -998,7 +998,7 @@
       "lastAction": "Matéria retirada de pauta.\n\nMatéria pronta para pauta na Comissão, com relatório com voto favorável ao Projeto com Emenda de redação que apresenta.",
       "actionAt": "2026-11-16 08:04:28",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.152Z",
+      "checkedAt": "2026-12-18T20:52:41.642Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173802"
     },
     "senado-processo-9064862": {
@@ -1007,7 +1007,7 @@
       "lastAction": "Recebido nesta data na Comissão.",
       "actionAt": "2026-11-17 07:37:51",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.326Z",
+      "checkedAt": "2026-12-18T20:52:41.666Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174647"
     },
     "senado-processo-9068639": {
@@ -1016,7 +1016,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-16 19:28:32",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.335Z",
+      "checkedAt": "2026-12-18T20:52:41.804Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174770"
     },
     "senado-processo-9070516": {
@@ -1025,7 +1025,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-16 19:30:11",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.511Z",
+      "checkedAt": "2026-12-18T20:52:41.802Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174855"
     },
     "senado-processo-9079259": {
@@ -1034,7 +1034,7 @@
       "lastAction": "Recebido nesta Comissão. Matéria aguardando distribuição.",
       "actionAt": "2026-11-17 08:11:59",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.512Z",
+      "checkedAt": "2026-12-18T20:52:41.830Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174996"
     },
     "senado-processo-9082762": {
@@ -1043,7 +1043,7 @@
       "lastAction": "Recebido nesta Comissão. Matéria aguardando distribuição.",
       "actionAt": "2026-11-17 08:12:46",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.511Z",
+      "checkedAt": "2026-12-18T20:52:41.942Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175121"
     },
     "camara-proposicao-2482436": {
@@ -1054,7 +1054,7 @@
       "actionAt": "2026-11-17T16:12",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:08.655Z",
+      "checkedAt": "2026-12-18T20:52:32.309Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2482436"
     },
     "camara-proposicao-2654382": {
@@ -1065,7 +1065,7 @@
       "actionAt": "2026-11-17T10:55",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.311Z",
+      "checkedAt": "2026-12-18T20:52:38.271Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2654382"
     },
     "senado-processo-9132020": {
@@ -1074,7 +1074,7 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 308/2026. O projeto vai à publicação.",
       "actionAt": "2026-11-17 14:44:12",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.271Z",
+      "checkedAt": "2026-12-18T20:52:42.605Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176440"
     },
     "senado-processo-9132363": {
@@ -1083,7 +1083,7 @@
       "lastAction": "Recebido na CDH.\nMatéria aguarda distribuição.",
       "actionAt": "2026-12-01 14:03:04",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.433Z",
+      "checkedAt": "2026-12-18T20:52:42.615Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176447"
     },
     "camara-proposicao-2466394": {
@@ -1094,7 +1094,7 @@
       "actionAt": "2026-12-03T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:08.056Z",
+      "checkedAt": "2026-12-18T20:52:32.104Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2466394"
     },
     "camara-proposicao-2484146": {
@@ -1105,7 +1105,7 @@
       "actionAt": "2026-11-18T18:07",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:09.816Z",
+      "checkedAt": "2026-12-18T20:52:33.132Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2484146"
     },
     "camara-proposicao-2503216": {
@@ -1116,7 +1116,7 @@
       "actionAt": "2026-11-18T18:06",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:10.829Z",
+      "checkedAt": "2026-12-18T20:52:33.936Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2503216"
     },
     "camara-proposicao-2619055": {
@@ -1127,7 +1127,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.054Z",
+      "checkedAt": "2026-12-18T20:52:35.487Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2619055"
     },
     "camara-proposicao-2607375": {
@@ -1138,7 +1138,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:12.632Z",
+      "checkedAt": "2026-12-18T20:52:35.466Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2607375"
     },
     "camara-proposicao-2621388": {
@@ -1149,7 +1149,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.256Z",
+      "checkedAt": "2026-12-18T20:52:35.483Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2621388"
     },
     "camara-proposicao-2612756": {
@@ -1160,7 +1160,7 @@
       "actionAt": "2026-11-24T19:26",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220529",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:12.869Z",
+      "checkedAt": "2026-12-18T20:52:35.666Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2612756"
     },
     "camara-proposicao-2638475": {
@@ -1171,7 +1171,7 @@
       "actionAt": "2026-11-18T15:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.471Z",
+      "checkedAt": "2026-12-18T20:52:36.068Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2638475"
     },
     "camara-proposicao-2655012": {
@@ -1182,7 +1182,7 @@
       "actionAt": "2026-11-17T20:55",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.282Z",
+      "checkedAt": "2026-12-18T20:52:38.443Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655012"
     },
     "camara-proposicao-2655019": {
@@ -1193,7 +1193,7 @@
       "actionAt": "2026-11-18T07:35",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.322Z",
+      "checkedAt": "2026-12-18T20:52:38.076Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655019"
     },
     "camara-proposicao-2655210": {
@@ -1204,7 +1204,7 @@
       "actionAt": "2026-11-18T13:32",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.172Z",
+      "checkedAt": "2026-12-18T20:52:38.428Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655210"
     },
     "senado-processo-9133708": {
@@ -1213,7 +1213,7 @@
       "lastAction": "Autuada a Proposta de Emenda à Constituição nº 24/2026. A proposta vai à publicação",
       "actionAt": "2026-11-18 15:05:41",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.437Z",
+      "checkedAt": "2026-12-18T20:52:42.664Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176489"
     },
     "camara-proposicao-2440783": {
@@ -1224,7 +1224,7 @@
       "actionAt": "2026-11-16T10:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204453",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:07.227Z",
+      "checkedAt": "2026-12-18T20:52:31.353Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2440783"
     },
     "camara-proposicao-2655570": {
@@ -1235,7 +1235,7 @@
       "actionAt": "2026-12-03T19:09",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.716Z",
+      "checkedAt": "2026-12-18T20:52:38.401Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2655570"
     },
     "senado-processo-9134768": {
@@ -1244,7 +1244,7 @@
       "lastAction": "O relator, senador Esperidião Amin, apresentou relatório pela aprovação do projeto.",
       "actionAt": "2026-12-15 09:41:20",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.439Z",
+      "checkedAt": "2026-12-18T20:52:42.759Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509"
     },
     "camara-proposicao-2656713": {
@@ -1255,7 +1255,7 @@
       "actionAt": "2026-11-19T20:00",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.554Z",
+      "checkedAt": "2026-12-18T20:52:38.649Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2656713"
     },
     "camara-proposicao-2657784": {
@@ -1266,7 +1266,7 @@
       "actionAt": "2026-11-23T14:18",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.714Z",
+      "checkedAt": "2026-12-18T20:52:38.604Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2657784"
     },
     "camara-proposicao-2657818": {
@@ -1277,7 +1277,7 @@
       "actionAt": "2026-11-23T12:12",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:16.956Z",
+      "checkedAt": "2026-12-18T20:52:38.832Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2657818"
     },
     "camara-proposicao-2659011": {
@@ -1288,7 +1288,7 @@
       "actionAt": "2026-12-08T16:26",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220616",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.109Z",
+      "checkedAt": "2026-12-18T20:52:38.839Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659011"
     },
     "senado-processo-9097852": {
@@ -1297,7 +1297,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-23 18:27:06",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.694Z",
+      "checkedAt": "2026-12-18T20:52:41.966Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175528"
     },
     "senado-processo-9098956": {
@@ -1306,7 +1306,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-24 09:15:03",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.695Z",
+      "checkedAt": "2026-12-18T20:52:41.997Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175545"
     },
     "senado-processo-9104876": {
@@ -1315,7 +1315,7 @@
       "lastAction": "Matéria aguardando distribuição. ",
       "actionAt": "2026-11-24 09:50:22",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.697Z",
+      "checkedAt": "2026-12-18T20:52:42.103Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175719"
     },
     "senado-processo-9109525": {
@@ -1324,7 +1324,7 @@
       "lastAction": "Distribuído ao Senador Romário, para emitir relatório.",
       "actionAt": "2026-11-24 17:10:00",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.878Z",
+      "checkedAt": "2026-12-18T20:52:42.127Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175827"
     },
     "camara-proposicao-2525081": {
@@ -1335,7 +1335,7 @@
       "actionAt": "2026-12-16T11:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:11.036Z",
+      "checkedAt": "2026-12-18T20:52:34.267Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2525081"
     },
     "camara-proposicao-2302040": {
@@ -1346,7 +1346,7 @@
       "actionAt": "2026-11-26T12:19",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.639Z",
+      "checkedAt": "2026-12-18T20:52:28.944Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2302040"
     },
     "camara-proposicao-2482440": {
@@ -1357,7 +1357,7 @@
       "actionAt": "2026-11-24T17:50",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220690",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:09.345Z",
+      "checkedAt": "2026-12-18T20:52:32.290Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2482440"
     },
     "camara-proposicao-2496997": {
@@ -1368,7 +1368,7 @@
       "actionAt": "2026-11-25T18:56",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141450",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:10.618Z",
+      "checkedAt": "2026-12-18T20:52:33.085Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2496997"
     },
     "camara-proposicao-2659674": {
@@ -1379,7 +1379,7 @@
       "actionAt": "2026-11-25T12:06",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.515Z",
+      "checkedAt": "2026-12-18T20:52:39.069Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659674"
     },
     "camara-proposicao-2481262": {
@@ -1390,7 +1390,7 @@
       "actionAt": "2026-12-10T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:08.820Z",
+      "checkedAt": "2026-12-18T20:52:32.095Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2481262"
     },
     "camara-proposicao-2659286": {
@@ -1401,18 +1401,18 @@
       "actionAt": "2026-11-24T16:40",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.328Z",
+      "checkedAt": "2026-12-18T20:52:39.049Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659286"
     },
     "camara-proposicao-2660024": {
       "situation": "Aguardando Sanção",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
-      "lastAction": "Apresentação do DOC n. 2245/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº  1929/2026 comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "lastAction": "Recebimento do Ofício nº 1929/2026 (SF) que comunica remessa da matéria à sanção.",
       "actionAt": "2026-12-17T15:34",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.575Z",
+      "checkedAt": "2026-12-18T20:52:39.600Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660024"
     },
     "camara-proposicao-2419252": {
@@ -1423,7 +1423,7 @@
       "actionAt": "2026-11-26T11:05",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:07.212Z",
+      "checkedAt": "2026-12-18T20:52:30.907Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2419252"
     },
     "camara-proposicao-2660269": {
@@ -1434,7 +1434,7 @@
       "actionAt": "2026-11-26T14:37",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.926Z",
+      "checkedAt": "2026-12-18T20:52:39.808Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660269"
     },
     "camara-proposicao-2659917": {
@@ -1445,7 +1445,7 @@
       "actionAt": "2026-11-25T14:52",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.380Z",
+      "checkedAt": "2026-12-18T20:52:39.203Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2659917"
     },
     "camara-proposicao-328385": {
@@ -1456,7 +1456,7 @@
       "actionAt": "2026-11-26T11:05",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/73434",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:18.157Z",
+      "checkedAt": "2026-12-18T20:52:39.619Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/328385"
     },
     "senado-processo-8992908": {
@@ -1465,7 +1465,7 @@
       "lastAction": "Recebida a Emenda nº 1, de autoria da Senadora Roberta Acioly. ",
       "actionAt": "2026-11-26 17:14:17",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.140Z",
+      "checkedAt": "2026-12-18T20:52:41.299Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172668"
     },
     "camara-proposicao-2601121": {
@@ -1476,7 +1476,7 @@
       "actionAt": "2026-11-27T17:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/109429",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:11.839Z",
+      "checkedAt": "2026-12-18T20:52:34.880Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2601121"
     },
     "camara-proposicao-2647189": {
@@ -1487,7 +1487,7 @@
       "actionAt": "2026-11-27T10:41",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:13.848Z",
+      "checkedAt": "2026-12-18T20:52:36.031Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2647189"
     },
     "camara-proposicao-2660453": {
@@ -1498,7 +1498,7 @@
       "actionAt": "2026-11-27T13:48",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:17.717Z",
+      "checkedAt": "2026-12-18T20:52:39.384Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660453"
     },
     "senado-processo-9065675": {
@@ -1507,16 +1507,16 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-11-27 17:58:37",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:20.327Z",
+      "checkedAt": "2026-12-18T20:52:41.782Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174667"
     },
     "senado-processo-9097244": {
-      "situation": "APROVADA",
+      "situation": "REMETIDA À SANÇÃO",
       "body": "Secretaria de Expediente",
-      "lastAction": "Anexado o texto revisado.",
-      "actionAt": "2026-12-10 14:00:38",
+      "lastAction": "Remetido Ofício SF n.º 1820, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial.\n\n",
+      "actionAt": "2026-12-18 15:10:14",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:20.518Z",
+      "checkedAt": "2026-12-18T20:52:41.962Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
     },
     "camara-proposicao-2660762": {
@@ -1527,7 +1527,7 @@
       "actionAt": "2026-11-30T16:51",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:18.114Z",
+      "checkedAt": "2026-12-18T20:52:39.999Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660762"
     },
     "camara-proposicao-2273757": {
@@ -1538,7 +1538,7 @@
       "actionAt": "2026-11-30T15:58",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220569",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:05.229Z",
+      "checkedAt": "2026-12-18T20:52:28.947Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2273757"
     },
     "camara-proposicao-2660937": {
@@ -1549,7 +1549,7 @@
       "actionAt": "2026-12-01T16:46",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.282Z",
+      "checkedAt": "2026-12-18T20:52:48.393Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2660937"
     },
     "senado-processo-9142508": {
@@ -1558,7 +1558,7 @@
       "lastAction": "Matéria aguardando distribuição.",
       "actionAt": "2026-12-09 13:19:48",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:27.208Z",
+      "checkedAt": "2026-12-18T20:52:52.708Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176659"
     },
     "camara-proposicao-2661127": {
@@ -1569,7 +1569,7 @@
       "actionAt": "2026-12-15T19:35",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.483Z",
+      "checkedAt": "2026-12-18T20:52:48.652Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2661127"
     },
     "camara-proposicao-2307351": {
@@ -1580,7 +1580,7 @@
       "actionAt": "2026-12-02T23:59",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:21.839Z",
+      "checkedAt": "2026-12-18T20:52:44.013Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2307351"
     },
     "camara-proposicao-2458742": {
@@ -1591,7 +1591,7 @@
       "actionAt": "2026-12-08T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.240Z",
+      "checkedAt": "2026-12-18T20:52:46.005Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2458742"
     },
     "camara-proposicao-2441947": {
@@ -1602,7 +1602,7 @@
       "actionAt": "2026-12-10T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.039Z",
+      "checkedAt": "2026-12-18T20:52:45.423Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2441947"
     },
     "camara-proposicao-2631190": {
@@ -1613,7 +1613,7 @@
       "actionAt": "2026-12-08T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.081Z",
+      "checkedAt": "2026-12-18T20:52:48.207Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2631190"
     },
     "camara-proposicao-2661285": {
@@ -1624,7 +1624,7 @@
       "actionAt": "2026-12-15T11:00",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.687Z",
+      "checkedAt": "2026-12-18T20:52:48.607Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2661285"
     },
     "senado-processo-9145055": {
@@ -1633,7 +1633,7 @@
       "lastAction": "Distribuído ao Senador Alessandro Vieira, para emitir relatório.",
       "actionAt": "2026-12-14 13:30:00",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.238Z",
+      "checkedAt": "2026-12-18T20:52:52.730Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176719"
     },
     "camara-proposicao-578904": {
@@ -1644,7 +1644,7 @@
       "actionAt": "2026-12-15T14:30",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.951Z",
+      "checkedAt": "2026-12-18T20:52:51.618Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/578904"
     },
     "camara-proposicao-2500080": {
@@ -1655,7 +1655,7 @@
       "actionAt": "2026-12-03T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.838Z",
+      "checkedAt": "2026-12-18T20:52:47.641Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2500080"
     },
     "camara-proposicao-2662192": {
@@ -1666,7 +1666,7 @@
       "actionAt": "2026-12-04T08:57",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.078Z",
+      "checkedAt": "2026-12-18T20:52:48.831Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662192"
     },
     "camara-proposicao-2662080": {
@@ -1677,7 +1677,7 @@
       "actionAt": "2026-12-03T16:38",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.881Z",
+      "checkedAt": "2026-12-18T20:52:48.816Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662080"
     },
     "camara-proposicao-2662393": {
@@ -1688,7 +1688,7 @@
       "actionAt": "2026-12-04T16:28",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.890Z",
+      "checkedAt": "2026-12-18T20:52:49.218Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662393"
     },
     "camara-proposicao-2662103": {
@@ -1699,7 +1699,7 @@
       "actionAt": "2026-12-03T17:06",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.514Z",
+      "checkedAt": "2026-12-18T20:52:48.784Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662103"
     },
     "camara-proposicao-2662172": {
@@ -1710,7 +1710,7 @@
       "actionAt": "2026-12-03T19:04",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:23.695Z",
+      "checkedAt": "2026-12-18T20:52:49.013Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662172"
     },
     "camara-proposicao-2662330": {
@@ -1721,7 +1721,7 @@
       "actionAt": "2026-12-04T13:58",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.286Z",
+      "checkedAt": "2026-12-18T20:52:49.030Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662330"
     },
     "camara-proposicao-2241832": {
@@ -1732,7 +1732,7 @@
       "actionAt": "2026-12-07T14:37",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178887",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.640Z",
+      "checkedAt": "2026-12-18T20:52:43.422Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2241832"
     },
     "camara-proposicao-2598973": {
@@ -1743,7 +1743,7 @@
       "actionAt": "2026-12-08T12:57",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.880Z",
+      "checkedAt": "2026-12-18T20:52:48.007Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2598973"
     },
     "camara-proposicao-2504516": {
@@ -1754,7 +1754,7 @@
       "actionAt": "2026-12-07T20:09",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220559",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.680Z",
+      "checkedAt": "2026-12-18T20:52:47.642Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2504516"
     },
     "camara-proposicao-2662687": {
@@ -1765,7 +1765,7 @@
       "actionAt": "2026-12-08T16:18",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.137Z",
+      "checkedAt": "2026-12-18T20:52:49.186Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662687"
     },
     "camara-proposicao-2662695": {
@@ -1776,7 +1776,7 @@
       "actionAt": "2026-12-08T10:12",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.478Z",
+      "checkedAt": "2026-12-18T20:52:49.235Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662695"
     },
     "camara-proposicao-2662773": {
@@ -1787,18 +1787,18 @@
       "actionAt": "2026-12-08T12:11",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.131Z",
+      "checkedAt": "2026-12-18T20:52:49.607Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662773"
     },
     "camara-proposicao-2662753": {
-      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "situation": "Aguardando Autorização do Despacho",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
       "lastAction": "Apresentação do PLP n. 337/2026 (Projeto de Lei Complementar), pelo Deputado Pedro Lupion (REPUBLIC/PR), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas\".",
       "actionAt": "2026-12-08T11:42",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.293Z",
+      "checkedAt": "2026-12-18T20:52:49.410Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2662753"
     },
     "senado-processo-9149935": {
@@ -1807,16 +1807,16 @@
       "lastAction": "Realizada Sessão Solene em 11 de dezembro de 2026 para promulgação da Emenda Constitucional 143/2026.",
       "actionAt": "2026-12-14 17:33:48",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.415Z",
+      "checkedAt": "2026-12-18T20:52:52.856Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820"
     },
     "senado-processo-9150003": {
-      "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "situation": "MATÉRIA COM A RELATORIA",
       "body": "Comissão de Direitos Humanos e Legislação Participativa (CDH)",
-      "lastAction": "Recebido na CDH.\nMatéria aguarda distribuição.",
-      "actionAt": "2026-12-15 19:10:39",
-      "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:27.413Z",
+      "lastAction": "Distribuído ao Senador Alessandro Vieira, para emitir relatório.",
+      "actionAt": "2026-12-18 09:07:00",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:52.878Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176821"
     },
     "camara-proposicao-2462768": {
@@ -1827,7 +1827,7 @@
       "actionAt": "2026-12-09T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74156",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.075Z",
+      "checkedAt": "2026-12-18T20:52:46.404Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2462768"
     },
     "camara-proposicao-2434636": {
@@ -1838,7 +1838,7 @@
       "actionAt": "2026-12-14T17:45",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:22.068Z",
+      "checkedAt": "2026-12-18T20:52:45.205Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2434636"
     },
     "camara-proposicao-2494370": {
@@ -1849,7 +1849,7 @@
       "actionAt": "2026-12-09T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.479Z",
+      "checkedAt": "2026-12-18T20:52:47.208Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2494370"
     },
     "camara-proposicao-2467795": {
@@ -1860,7 +1860,7 @@
       "actionAt": "2026-12-14T00:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220530",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:22.636Z",
+      "checkedAt": "2026-12-18T20:52:46.617Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2467795"
     },
     "camara-proposicao-2663695": {
@@ -1871,7 +1871,7 @@
       "actionAt": "2026-12-09T13:05",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.882Z",
+      "checkedAt": "2026-12-18T20:52:49.403Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2663695"
     },
     "camara-proposicao-2663719": {
@@ -1882,7 +1882,7 @@
       "actionAt": "2026-12-09T13:48",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.541Z",
+      "checkedAt": "2026-12-18T20:52:49.599Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2663719"
     },
     "senado-processo-9151583": {
@@ -1891,7 +1891,7 @@
       "lastAction": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nEmenda nº 1 encaminhada à publicação. \nUrgência aprovada para a matéria (Requerimento nº 921, de 2026).   \nParecer nº 318/2026-Plen/SF apresentado pelo Senador Wellington Fagundes e encaminhado à publicação (favorável ao projeto, com as Emendas nºs 2 a 6, que apresenta, e pela rejeição da Emenda nº 1).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, nos termos do parecer (Sim: 48; Não: 8; Presidente: 1; Total: 57). \nParecer nº 319/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à Câmara dos Deputados. ",
       "actionAt": "2026-12-16 23:37:35",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.394Z",
+      "checkedAt": "2026-12-18T20:52:52.871Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176875"
     },
     "senado-processo-9152069": {
@@ -1900,7 +1900,7 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 343/2026. O projeto vai à publicação.",
       "actionAt": "2026-12-09 16:05:54",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.424Z",
+      "checkedAt": "2026-12-18T20:52:52.896Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176891"
     },
     "senado-processo-9152712": {
@@ -1909,7 +1909,7 @@
       "lastAction": "Recebida nesta Comissão. Matéria aguardando designação de relator.",
       "actionAt": "2026-12-15 17:11:32",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:27.578Z",
+      "checkedAt": "2026-12-18T20:52:53.016Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176900"
     },
     "camara-proposicao-2119881": {
@@ -1920,7 +1920,7 @@
       "actionAt": "2026-12-11T10:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.472Z",
+      "checkedAt": "2026-12-18T20:52:42.799Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2119881"
     },
     "camara-proposicao-2664325": {
@@ -1931,7 +1931,7 @@
       "actionAt": "2026-12-11T00:00",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.882Z",
+      "checkedAt": "2026-12-18T20:52:49.809Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2664325"
     },
     "camara-proposicao-2664212": {
@@ -1942,18 +1942,18 @@
       "actionAt": "2026-12-10T11:25",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.677Z",
+      "checkedAt": "2026-12-18T20:52:49.585Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2664212"
     },
     "camara-proposicao-2664813": {
-      "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "situation": "Aguardando Autorização do Despacho",
       "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
       "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
       "lastAction": "Apresentação do PLP n. 345/2026 (Projeto de Lei Complementar), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista\".",
       "actionAt": "2026-12-11T15:08",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:24.880Z",
+      "checkedAt": "2026-12-18T20:52:50.011Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2664813"
     },
     "senado-processo-9155695": {
@@ -1962,7 +1962,7 @@
       "lastAction": "Recebido na comissão nesta data. A matéria aguarda designação de relatoria.",
       "actionAt": "2026-12-16 18:16:15",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:27.603Z",
+      "checkedAt": "2026-12-18T20:52:53.032Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949"
     },
     "camara-proposicao-2301509": {
@@ -1973,7 +1973,7 @@
       "actionAt": "2026-12-15T14:00",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204535",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:21.640Z",
+      "checkedAt": "2026-12-18T20:52:44.049Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2301509"
     },
     "camara-proposicao-2482421": {
@@ -1984,7 +1984,7 @@
       "actionAt": "2026-12-15T18:17",
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141555",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:22.446Z",
+      "checkedAt": "2026-12-18T20:52:47.004Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2482421"
     },
     "camara-proposicao-2665209": {
@@ -1995,7 +1995,7 @@
       "actionAt": "2026-12-14T20:34",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.088Z",
+      "checkedAt": "2026-12-18T20:52:50.411Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2665209"
     },
     "camara-proposicao-2665702": {
@@ -2006,7 +2006,7 @@
       "actionAt": "2026-12-15T17:26",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.296Z",
+      "checkedAt": "2026-12-18T20:52:51.007Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2665702"
     },
     "camara-proposicao-2664852": {
@@ -2017,7 +2017,7 @@
       "actionAt": "2026-12-14T09:54",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.082Z",
+      "checkedAt": "2026-12-18T20:52:50.207Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2664852"
     },
     "camara-proposicao-2665704": {
@@ -2028,7 +2028,7 @@
       "actionAt": "2026-12-15T17:29",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.505Z",
+      "checkedAt": "2026-12-18T20:52:50.619Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2665704"
     },
     "camara-proposicao-2665772": {
@@ -2039,7 +2039,7 @@
       "actionAt": "2026-12-15T18:28",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.330Z",
+      "checkedAt": "2026-12-18T20:52:50.782Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2665772"
     },
     "camara-proposicao-2665442": {
@@ -2050,7 +2050,7 @@
       "actionAt": "2026-12-15T12:42",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.082Z",
+      "checkedAt": "2026-12-18T20:52:50.607Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2665442"
     },
     "camara-proposicao-2665687": {
@@ -2061,7 +2061,7 @@
       "actionAt": "2026-12-15T17:15",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.283Z",
+      "checkedAt": "2026-12-18T20:52:50.811Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2665687"
     },
     "senado-processo-9158017": {
@@ -2070,7 +2070,7 @@
       "lastAction": "Recebido na comissão nesta data. A matéria aguarda designação de relatoria.",
       "actionAt": "2026-12-16 18:16:15",
       "awaitingRapporteur": true,
-      "checkedAt": "2026-12-17T20:51:27.602Z",
+      "checkedAt": "2026-12-18T20:52:53.037Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176987"
     },
     "senado-processo-9159442": {
@@ -2079,7 +2079,7 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 354/2026. O projeto vai à publicação.",
       "actionAt": "2026-12-15 19:19:01",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.612Z",
+      "checkedAt": "2026-12-18T20:52:53.061Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177035"
     },
     "camara-proposicao-2666851": {
@@ -2090,7 +2090,7 @@
       "actionAt": "2026-12-16T18:14",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.549Z",
+      "checkedAt": "2026-12-18T20:52:50.986Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2666851"
     },
     "camara-proposicao-2666901": {
@@ -2101,7 +2101,7 @@
       "actionAt": "2026-12-16T19:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.681Z",
+      "checkedAt": "2026-12-18T20:52:51.216Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2666901"
     },
     "camara-proposicao-2666998": {
@@ -2112,7 +2112,7 @@
       "actionAt": "2026-12-16T20:10",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.706Z",
+      "checkedAt": "2026-12-18T20:52:51.337Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2666998"
     },
     "camara-proposicao-2667176": {
@@ -2123,7 +2123,7 @@
       "actionAt": "2026-12-17T11:07",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.745Z",
+      "checkedAt": "2026-12-18T20:52:51.419Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2667176"
     },
     "camara-proposicao-2666902": {
@@ -2134,7 +2134,7 @@
       "actionAt": "2026-12-16T19:13",
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:25.884Z",
+      "checkedAt": "2026-12-18T20:52:51.410Z",
       "source": "https://www.camara.leg.br/propostas-legislativas/2666902"
     },
     "senado-processo-9162578": {
@@ -2143,17 +2143,413 @@
       "lastAction": "Autuado o Projeto de Lei Complementar nº 355/2026. O projeto vai à publicação.",
       "actionAt": "2026-12-16 18:00:45",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.763Z",
+      "checkedAt": "2026-12-18T20:52:53.173Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177117"
     },
     "senado-processo-9162804": {
       "situation": "REMETIDA À SANÇÃO",
-      "body": "Plenário do Senado Federal (PLEN)",
-      "lastAction": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nEmendas nºs 1 e 2 encaminhadas à publicação. \nUrgência aprovada para a matéria (Requerimento nº 952, de 2026, encaminhado à publicação).   \nParecer nº 305/2026-Plen/SF apresentado pelo Senador Randolfe Rodrigues e encaminhado à publicação (favorável ao projeto, com a Emenda nº 3, de redação, que apresenta, e pela rejeição das emendas de Plenário).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, com a Emenda nº 3, de redação (Sim: 61; Não: 8; Presidente: 1; Total: 70). \nParecer nº 306/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à sanção.  \nA Câmara dos Deputados será comunicada. ",
-      "actionAt": "2026-12-16 21:55:24",
+      "body": "Secretaria de Expediente",
+      "lastAction": "Remetido Ofício SF n.º 1929, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial.",
+      "actionAt": "2026-12-18 10:54:28",
       "awaitingRapporteur": false,
-      "checkedAt": "2026-12-17T20:51:27.787Z",
+      "checkedAt": "2026-12-18T20:52:53.193Z",
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177138"
+    },
+    "camara-proposicao-2173745": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:42.860Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2173745"
+    },
+    "camara-proposicao-2205468": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.002Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2205468"
+    },
+    "camara-proposicao-2117379": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178879",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:42.812Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2117379"
+    },
+    "camara-proposicao-2241646": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.227Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2241646"
+    },
+    "camara-proposicao-2224681": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.254Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2224681"
+    },
+    "camara-proposicao-2273533": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.419Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2273533"
+    },
+    "camara-proposicao-2238597": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.450Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2238597"
+    },
+    "camara-proposicao-2275134": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.633Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2275134"
+    },
+    "camara-proposicao-2275142": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.824Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2275142"
+    },
+    "camara-proposicao-2296857": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:43.828Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2296857"
+    },
+    "camara-proposicao-2312630": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.018Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2312630"
+    },
+    "camara-proposicao-2310279": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.205Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2310279"
+    },
+    "camara-proposicao-2350191": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.244Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2350191"
+    },
+    "camara-proposicao-2329479": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.250Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2329479"
+    },
+    "camara-proposicao-2351347": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.422Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2351347"
+    },
+    "camara-proposicao-2394185": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.597Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394185"
+    },
+    "camara-proposicao-2394085": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.612Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394085"
+    },
+    "camara-proposicao-2372604": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.672Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2372604"
+    },
+    "camara-proposicao-2419204": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.804Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2419204"
+    },
+    "camara-proposicao-2394179": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:44.805Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394179"
+    },
+    "camara-proposicao-2417222": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:45.005Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2417222"
+    },
+    "camara-proposicao-2450021": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:45.607Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2450021"
+    },
+    "camara-proposicao-2451624": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:45.824Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2451624"
+    },
+    "camara-proposicao-2462254": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:46.158Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2462254"
+    },
+    "camara-proposicao-2479053": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:46.386Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2479053"
+    },
+    "camara-proposicao-2482945": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:46.761Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2482945"
+    },
+    "camara-proposicao-2476673": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:46.809Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2476673"
+    },
+    "camara-proposicao-2484086": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:46.848Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484086"
+    },
+    "camara-proposicao-2484537": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:47.006Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484537"
+    },
+    "camara-proposicao-2487549": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220683",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:46.993Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2487549"
+    },
+    "camara-proposicao-2528446": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:47.407Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2528446"
+    },
+    "camara-proposicao-2552069": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:47.780Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2552069"
+    },
+    "camara-proposicao-2592114": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:47.807Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2592114"
+    },
+    "camara-proposicao-2593773": {
+      "situation": "Tramitando em Conjunto",
+      "body": "Plenário (PLEN)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "lastAction": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada.",
+      "actionAt": "2026-12-17T20:02",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:47.813Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2593773"
+    },
+    "camara-proposicao-2611992": {
+      "situation": "Aguardando Apreciação pelo Senado Federal",
+      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "lastAction": "Apresentação do DOC n. 2256/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1820/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "actionAt": "2026-12-18T14:47",
+      "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204497",
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:48.179Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2611992"
+    },
+    "camara-proposicao-2667579": {
+      "situation": null,
+      "body": "Mesa Diretora da Câmara dos Deputados (MESA)",
+      "bodyUrl": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "lastAction": "Apresentação do PLP n. 361/2026 (Projeto de Lei Complementar), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências. \".",
+      "actionAt": "2026-12-18T15:07",
+      "lastRapporteurUrl": null,
+      "awaitingRapporteur": false,
+      "checkedAt": "2026-12-18T20:52:51.405Z",
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667579"
     }
   }
 }
