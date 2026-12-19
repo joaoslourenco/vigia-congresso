@@ -297,13 +297,9 @@
         {
           "date": "2026-12-08",
           "description": "Apresentação do PRR n. 1 PEC03215 (Parecer Reformulado), pelo Deputado Mendonça Filho (PL/PE)."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Prazo de Vista Encerrado"
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca estabelecer a plena maioridade civil e penal aos dezesseis anos de idade.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -344,12 +340,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, com o objetivo de modificar as faixas de receita brutas de empesas optantes do Simples Nacional e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "8e8a4048bfa5bc0c60ccbee51c2f815575eb2441976d8e3221bca6e3945ffcb9"
+      "summarySourceHash": "8e8a4048bfa5bc0c60ccbee51c2f815575eb2441976d8e3221bca6e3945ffcb9",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2119881",
@@ -718,12 +714,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca estabelecer reajuste do limite de receita bruta anual para opção pelo regime especial do Microempreendedor Individual - MEI, na forma que especifica. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e09ef53aa1b580376195c570f6e15d582e67136edcdea68af3af9ace9dd33d62"
+      "summarySourceHash": "e09ef53aa1b580376195c570f6e15d582e67136edcdea68af3af9ace9dd33d62",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2205468",
@@ -759,12 +755,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta dispõe sobre a opção do Micro Empreendedor Individual pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional independente da atividade econômica por ele exercida.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "629abf0de8696563b58b9e06b84f4ad98e9daeb89a6005cf33f1de1d96f93fdf"
+      "summarySourceHash": "629abf0de8696563b58b9e06b84f4ad98e9daeb89a6005cf33f1de1d96f93fdf",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2224681",
@@ -800,12 +796,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca o Microempreendedor Individual, Microempresa e Empresa de Pequeno Porte.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "d25eb3574cac07967ab481ac1847ada6c9159d06851773db64ffad4ae66d9ed8"
+      "summarySourceHash": "d25eb3574cac07967ab481ac1847ada6c9159d06851773db64ffad4ae66d9ed8",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2238597",
@@ -841,12 +837,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca o Microempreendedor Individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "9b34aff7bab84d9264c0f408dde9c93da64e2a181cc8293a12a642e32cdc3c14"
+      "summarySourceHash": "9b34aff7bab84d9264c0f408dde9c93da64e2a181cc8293a12a642e32cdc3c14",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2241646",
@@ -882,12 +878,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, aumentando o patamar máximo de faturamento bruto anual do microempreendedor individual e da empresa de pequeno porte.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "b4f26e732ac16bad002bc8d5c0c3f68e79f0ac1d62201ea135bfbeaa3e5a5a83"
+      "summarySourceHash": "b4f26e732ac16bad002bc8d5c0c3f68e79f0ac1d62201ea135bfbeaa3e5a5a83",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2241832",
@@ -968,12 +964,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca enquadramento na categoria.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e75cf88317fbc14c4b344707fc38c8e85d14983459871d5e1abc9e8c087c5e38"
+      "summarySourceHash": "e75cf88317fbc14c4b344707fc38c8e85d14983459871d5e1abc9e8c087c5e38",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2275134",
@@ -1009,12 +1005,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera normas relativas ao Microempreendedor Individual (MEI) de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "27f2be4b0dff432183332fadf4b1943208291ca902f02d004e08029496d346bb"
+      "summarySourceHash": "27f2be4b0dff432183332fadf4b1943208291ca902f02d004e08029496d346bb",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2275142",
@@ -1050,12 +1046,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera a Lei Complementar 123, de 14 de dezembro de 2006.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f7d7804c203a257aa8434026eaec51f62f1b7c007597e83b4ddac29d7edc34d9"
+      "summarySourceHash": "f7d7804c203a257aa8434026eaec51f62f1b7c007597e83b4ddac29d7edc34d9",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2295251",
@@ -1144,12 +1140,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca enquadramento na categoria e para reduzir, excepcionalmente, a tributação em decorrência dos efeitos negativos provocados pela pandemia da COVID-19.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "6bb4f6729ed8db73302ad5da524e477e7ab65ee082cad0c19dc804bdc14584d7"
+      "summarySourceHash": "6bb4f6729ed8db73302ad5da524e477e7ab65ee082cad0c19dc804bdc14584d7",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2301509",
@@ -1267,12 +1263,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca estabelecer novos limites de enquadramento como Microempreendedor Individual (MEI), como Microempresa (ME) e como Empresa de Pequeno Porte (EPP) no Simples Nacional e estabelece novas faixas de receita bruta para efeito de determinação das alíquotas dos tributos devidos na forma deste Regime Especial. MEI é o regime simplificado de formalização do microempreendedor individual. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "b1ee37eaf4807d77b79032aa06696312d9f761753d41347f28c85dc3ea046f43"
+      "summarySourceHash": "b1ee37eaf4807d77b79032aa06696312d9f761753d41347f28c85dc3ea046f43",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2312630",
@@ -1308,12 +1304,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, de maneira a estabelecer que os profissionais liberais possam ser inscritos como microempreendedores individuais e que o limite de receita bruta anual auferida aplicável a esses microempreendedores seja, doravante, atualizado pela variação do Índice Nacional de Preços ao Consumidor Amplo – IPCA.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "7d221633a798698fbf0d2b82dce5b3b8c5fc930efaf2e9f067e7652c95f3e30d"
+      "summarySourceHash": "7d221633a798698fbf0d2b82dce5b3b8c5fc930efaf2e9f067e7652c95f3e30d",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2329479",
@@ -1349,12 +1345,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca aumentar o limite de receita bruta autorizado para fins de adesão ao Simples Nacional.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "538ff59dcfa8d22557599b0b79b3494d524067b90c61cd78f159b1f9a48844f6"
+      "summarySourceHash": "538ff59dcfa8d22557599b0b79b3494d524067b90c61cd78f159b1f9a48844f6",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2341099",
@@ -1479,12 +1475,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca elevar para R$ 130.000,00 (cento e trinta mil reais) o limite de receita bruta anual estipulado para possibilitar o enquadramento do empresário individual como Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "065e32fcdda7aa281966a2d3d547c9dda0574ea94969fa5c99f9ebbded880d04"
+      "summarySourceHash": "065e32fcdda7aa281966a2d3d547c9dda0574ea94969fa5c99f9ebbded880d04",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2350914",
@@ -1561,12 +1557,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca aumentar o limite máximo de receita bruta para adesão ao Simples Nacional e para revogar o sublimite de que trata o art. 13-A.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "5ff7584dbcfca2bcbd857d6f7c5e1842454f3be0463b04a030533a195e56cb3b"
+      "summarySourceHash": "5ff7584dbcfca2bcbd857d6f7c5e1842454f3be0463b04a030533a195e56cb3b",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2355790",
@@ -1643,12 +1639,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca reajustar anualmente a receita bruta para enquadramento do MEI, microempresa e empresa de pequeno porte ao índice IPCA. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "4629c9eb502c36b416b9859294af1f8023bd3c9844c45edd265b42ea21300404"
+      "summarySourceHash": "4629c9eb502c36b416b9859294af1f8023bd3c9844c45edd265b42ea21300404",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2394085",
@@ -1684,12 +1680,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta eleva o limite de receita bruta anual do Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "3985e2daf6315e12408769f2dd333082416a2f61a218281f23a76aa8859a1bf0"
+      "summarySourceHash": "3985e2daf6315e12408769f2dd333082416a2f61a218281f23a76aa8859a1bf0",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2394179",
@@ -1725,12 +1721,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta atualiza as faixas de tributação de microempresas e empresas de pequeno porte, atualiza a Lei Complementar nº 123, de 2006 e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f0f0d79b3eb6c7af29ebceb841b7b68cf01aa1a8345703059bda94cec9aba6fe"
+      "summarySourceHash": "f0f0d79b3eb6c7af29ebceb841b7b68cf01aa1a8345703059bda94cec9aba6fe",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2394185",
@@ -1766,12 +1762,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta atualiza o limite de renda dos Microempreendedores Individuais, atualiza a Lei Complementar nº 123, de 14 de dezembro de 2006 e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e005767cd2e1c8650d871b1805b7128d7a52654bda7c81d5c30f9a72506dbf41"
+      "summarySourceHash": "e005767cd2e1c8650d871b1805b7128d7a52654bda7c81d5c30f9a72506dbf41",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2417222",
@@ -1807,12 +1803,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta estabelece como critério de reajuste do limite de receita bruta anual para opção pelo regime especial do Microempreendedor Individual – MEI, na forma que especifica. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "ba63bc73d81af0049e83dac4f379cd145196c9543e3a06e4d7efa9d20c0d70ec"
+      "summarySourceHash": "ba63bc73d81af0049e83dac4f379cd145196c9543e3a06e4d7efa9d20c0d70ec",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2419204",
@@ -1848,12 +1844,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, visando o aprimoramento das relações empresariais dos microempreendedores individuais, reforçando os empreendimentos coletivos de cunho comunitário nos pequenos negócios.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e4df0ddfae52297b67ac5bd60abe527ab3d8638660e3a3d6bb169c799c721bc0"
+      "summarySourceHash": "e4df0ddfae52297b67ac5bd60abe527ab3d8638660e3a3d6bb169c799c721bc0",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2434636",
@@ -4109,13 +4105,9 @@
         {
           "date": "2026-12-08",
           "description": "Aprovado o Parecer."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Prazo de Vista Encerrado"
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca estabelecer mecanismos de padronização, modernização e simplificação dos Atos Normativos infra legais.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -4156,12 +4148,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta eleva o limite de receita bruta anual do Microempreendedor Individual (MEI) e o número de empregados que poderá ser contratado por um MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "c4e3fd00aaee4a81aaf7ddd8a5fd4fc441734dce5b69ed9bb94a4bb1a640ca00"
+      "summarySourceHash": "c4e3fd00aaee4a81aaf7ddd8a5fd4fc441734dce5b69ed9bb94a4bb1a640ca00",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2451624",
@@ -4197,12 +4189,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta eleva o limite de receita bruta anual do Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "3985e2daf6315e12408769f2dd333082416a2f61a218281f23a76aa8859a1bf0"
+      "summarySourceHash": "3985e2daf6315e12408769f2dd333082416a2f61a218281f23a76aa8859a1bf0",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2458742",
@@ -6280,89 +6272,9 @@
         {
           "date": "2026-12-08",
           "description": "Remessa ao Senado Federal por meio do Of. nº 299/2026/SGM-P."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Apresentação da RDF n. 1 PLEN (Redação Final), pela Deputada Amanda Gentil (PP/MA)."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Discussão em primeiro turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Rejeitado o Requerimento."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Rejeitado o Requerimento."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Encerrada a discussão em primeiro turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Rejeitado o Requerimento."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Votação em primeiro turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "A matéria vai ao segundo turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Discussão em segundo turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Encerrada a discussão em segundo turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Votação em segundo turno."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Votação da Redação Final."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA)."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "A matéria vai ao Senado Federal (PEC 34-C/2024)."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6403,12 +6315,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca enquadramento como Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "175811b00513470258ddbc698d7fec40c9b49d0d26e509c533488ee4aa037fd0"
+      "summarySourceHash": "175811b00513470258ddbc698d7fec40c9b49d0d26e509c533488ee4aa037fd0",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2462768",
@@ -6583,12 +6495,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca dispor sobre a alteração dos limites de receita bruta para enquadramento como Microempresa (ME) e Empresa de Pequeno Porte (EPP) no Simples Nacional, em conformidade com a atualização monetária pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA).",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f20cc8333d1b65d3695fb1c6e0488bff27aae53bc1fb2415a68ee5488645e152"
+      "summarySourceHash": "f20cc8333d1b65d3695fb1c6e0488bff27aae53bc1fb2415a68ee5488645e152",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2479053",
@@ -6624,12 +6536,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca ampliar o valor da receita bruta do Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "037bd39cc22435cacac19b504a433db77a60fb3b0a7a9899e6dc9c02c238b1d5"
+      "summarySourceHash": "037bd39cc22435cacac19b504a433db77a60fb3b0a7a9899e6dc9c02c238b1d5",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2481262",
@@ -6763,12 +6675,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera o parágrafo 1º do art. 18-A e o art. 18-C da Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "2b4745e884620b9acfb7b1d9370611047c014c9e647c521d888931e2855038bd"
+      "summarySourceHash": "2b4745e884620b9acfb7b1d9370611047c014c9e647c521d888931e2855038bd",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2483155",
@@ -6913,12 +6825,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca elevar o limite de receita bruta anual e de contratação de empregados pelo Microempreendedor Individual (MEI). MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "b0046f6af84f32b3dc0361f03598bad1ed67e4bef6e19b8fa4777421343567e6"
+      "summarySourceHash": "b0046f6af84f32b3dc0361f03598bad1ed67e4bef6e19b8fa4777421343567e6",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2484537",
@@ -6954,12 +6866,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca adequação dos valores de receita bruta considerados para enquadramento do Microempreendedor do Individual (MEI), da Microempresa e da Empresa de Pequeno Porte. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "93b647ea8171121c96a9934c64a4f4f071fc37689c6ba1626af461f162f04659"
+      "summarySourceHash": "93b647ea8171121c96a9934c64a4f4f071fc37689c6ba1626af461f162f04659",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2487549",
@@ -6995,12 +6907,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca elevar para R$ 150.000,00 (cento e cinquenta mil reais) o limite de receita bruta anual estipulado para possibilitar o enquadramento do empresário individual como Microempreendedor Individual (MEI), estabelece um mecanismo de reajuste anual para o referido limite, e dá outras providências. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "ff7e9f7d01287f7bdfa88cc741fd512fbb0037daf10fde45432bde53c5a91f06"
+      "summarySourceHash": "ff7e9f7d01287f7bdfa88cc741fd512fbb0037daf10fde45432bde53c5a91f06",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2494370",
@@ -9475,12 +9387,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca três o número de empregados que poderá ser contratado pelo Microempreendedor Individual (MEI), e para elevar para R$ 150.000,00 (cento e cinquenta mil reais) o limite de receita bruta que poderá ser auferido pelo MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e207094c4b1da2529e16368861733a716992024f29ff3ecd794c77a548747963"
+      "summarySourceHash": "e207094c4b1da2529e16368861733a716992024f29ff3ecd794c77a548747963",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2552069",
@@ -9516,12 +9428,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca elevar a R$ 120.000,00 o valor de receita bruta anual que permite o enquadramento como Microempreendedor Individual (MEI), prever a correção anual do limite pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e estabelecer medidas de simplificação e proteção ao microempreendedor. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "4a46924806d6d0416288fd6b56a744fb39bed4f59393b418f2b89209c0bf9d92"
+      "summarySourceHash": "4a46924806d6d0416288fd6b56a744fb39bed4f59393b418f2b89209c0bf9d92",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2579088",
@@ -9679,12 +9591,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta atualiza os valores previstos para o enquadramento como microempresa ou empresa de pequeno porte.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "74d543b61820cbcc8518e791ad55bfa14a02071dbb1396a695d77718340309c3"
+      "summarySourceHash": "74d543b61820cbcc8518e791ad55bfa14a02071dbb1396a695d77718340309c3",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2593773",
@@ -9720,12 +9632,12 @@
           "description": "Designado Relator, Dep. Jorge Goetten (REPUBLIC-SC), para o PLP 108/2021, ao qual esta proposição está apensada."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta altera a Lei Complementar nº 123, de 14 de dezembro de 2006, aumentando o patamar máximo de faturamento bruto anual do microempreendedor individual e da empresa de pequeno porte.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "b4f26e732ac16bad002bc8d5c0c3f68e79f0ac1d62201ea135bfbeaa3e5a5a83"
+      "summarySourceHash": "b4f26e732ac16bad002bc8d5c0c3f68e79f0ac1d62201ea135bfbeaa3e5a5a83",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2598973",
@@ -9802,12 +9714,12 @@
           "description": "Apresentação do DOC n. 2256/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1820/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\"."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) prevista no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "3be8ec3afee6e494c5af9c5af1e3ce9279a046a81c0c37af86d8594e7117d119"
+      "summarySourceHash": "3be8ec3afee6e494c5af9c5af1e3ce9279a046a81c0c37af86d8594e7117d119",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2623565",
@@ -12536,13 +12448,9 @@
         {
           "date": "2026-12-15",
           "description": "Apresentação do REQ n. 4688/2026 (Requerimento de Apensação), pelo Deputado Newton Cardoso Jr (MDB/MG), que \"Requer a apensação do Projeto de Lei Complementar nº 328, de 2026, ao Projeto de Lei Complementar nº 321, de 2026, nos termos dos arts. 142 e 143 do Regimento Interno da Câmara dos Deputados\"."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Apresentação do REQ n. 4629/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a apensação do Projeto de Lei Complementar nº 329, de 2026, ao Projeto de Lei Complementar nº 328, de 2026\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas públicas sociais, culturais, esportivas e de saúde das reduções lineares previstas na legislação.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -12617,13 +12525,9 @@
         {
           "date": "2026-12-14",
           "description": "Apense-se à(ao) PLP 321/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD)."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Apresentação do REQ n. 4629/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a apensação do Projeto de Lei Complementar nº 329, de 2026, ao Projeto de Lei Complementar nº 328, de 2026\"."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta busca excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -16931,12 +16835,12 @@
           "description": "Apresentação do PLP n. 361/2026 (Projeto de Lei Complementar), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências. \"."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-19T19:58:19.262Z",
       "summary": "A proposta autoriza a União a participar do Fundo Nacional de Mobilidade Urbana e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "46f5f1d5c99187938e90c49e787a3df769be28b30eb96669931fc009fe6fb4f0"
+      "summarySourceHash": "46f5f1d5c99187938e90c49e787a3df769be28b30eb96669931fc009fe6fb4f0",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-354302",
@@ -19154,13 +19058,9 @@
         {
           "date": "2026-12-08",
           "description": "Em reunião realizada em 08/12/2026, a apreciação da matéria foi adiada."
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Matéria constante da Pauta da 13ª Reunião da Comissão de Esporte, agendada para o dia 08/12/2026."
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-19T19:59:34.634Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta inclui entidades esportivas sem fins lucrativos entre as exceções à redução de benefícios tributários prevista em lei. Em termos práticos, essas entidades poderiam ficar fora do corte abrangido pela mudança. Benefícios tributários são tratamentos que reduzem ou dispensam a cobrança de tributos em determinadas situações; as condições exatas precisam ser consultadas no texto.",
@@ -19272,13 +19172,9 @@
         {
           "date": "2026-12-08",
           "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 09/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)"
-        },
-        {
-          "date": "2026-12-04",
-          "description": "Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 08/12/2026.\n(Pendente de deliberação do Requerimento nº 823, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)"
         }
       ],
-      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "collectedAt": "2026-12-19T19:59:34.634Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
