@@ -118,6 +118,13 @@
         "senado": "partial"
       },
       "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
+    },
+    "2026-12-21": {
+      "status": "partial",
+      "sources": {
+        "senado": "partial"
+      },
+      "reason": "Consultados processos PLP/PEC de 2026; proposições de outros anos e votações ainda sem cobertura completa."
     }
   },
   "proposals": [
@@ -19097,6 +19104,10 @@
       "stage": "APROVADA",
       "history": [
         {
+          "date": "2026-12-21",
+          "description": "Anexado o texto revisado."
+        },
+        {
           "date": "2026-12-16",
           "description": "Incluído em Ordem do Dia da continuação da Sessão Deliberativa Ordinária Semipresencial de 15/12/2026, a ser realizada em 16/12/2026, às 12 horas.\n\n(Pendente de deliberação do Requerimento nº 100, de 2026, da Comissão de Assuntos Sociais, que solicita urgência para a matéria, nos termos dos arts. 336, II, e 338, IV, do Regimento Interno do Senado Federal.)"
         },
@@ -19113,7 +19124,7 @@
           "description": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nUrgência aprovada para a matéria (Requerimento nº 100, de 2026, da Comissão de Assuntos Sociais).   \nParecer nº 301/2026-Plen/SF apresentado pela Senadora Damares Alves e encaminhado à publicação (favorável ao projeto e à Emenda nº 1, bem como à Emenda nº 2, na forma da subemenda que apresenta).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, com as Emendas nºs 1 e 2, esta na forma de subemenda (Sim: 54; Não: 12; Presidente: 1; Total: 67). \nParecer nº 302/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à Câmara dos Deputados. "
         }
       ],
-      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "collectedAt": "2026-12-21T23:19:26.173Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca proteger a imunidade tributária de instituições filantrópicas que atuam em educação, saúde e assistência social, incluindo organizações assistenciais e beneficentes ligadas a entidades religiosas. Imunidade é uma proteção da Constituição contra a cobrança de determinados tributos nas situações abrangidas por ela. O projeto altera a regulamentação da reforma tributária com o objetivo declarado de evitar aumento da carga de tributos para esse segmento.",
@@ -20182,6 +20193,10 @@
       "stage": "TRANSFORMADA EM NORMA JURÍDICA",
       "history": [
         {
+          "date": "2026-12-21",
+          "description": "Remetido Ofício CN n.º 445, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, encaminhando a Mensagem CN n.º 163/26 ao Excelentíssimo Senhor Presidente da República, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetido Ofício CN n.º 446, de 2026, ao Presidente da Câmara dos Deputados, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetida Mensagem CN n.º 164, de 2026, ao Presidente do Supremo Tribunal Federal, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetido Ofício CN n.º 447, de 2026, à Diretora-Geral do Arquivo Nacional, encaminhando para um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nÀ COARQ."
+        },
+        {
           "date": "2026-12-14",
           "description": "Realizada Sessão Solene em 11 de dezembro de 2026 para promulgação da Emenda Constitucional 143/2026."
         },
@@ -20306,7 +20321,7 @@
           "description": "Autuada a Proposta de Emenda à Constituição nº 26/2026. A proposta vai à publicação"
         }
       ],
-      "collectedAt": "2026-12-16T07:49:26.761Z",
+      "collectedAt": "2026-12-21T23:19:26.173Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
@@ -20396,6 +20411,10 @@
       "stage": "APROVADA",
       "history": [
         {
+          "date": "2026-12-21",
+          "description": "Anexado o texto revisado."
+        },
+        {
           "date": "2026-12-16",
           "description": "Recebida a Emenda nº 1, do Senador Weverton."
         },
@@ -20428,7 +20447,7 @@
           "description": "Autuado o Projeto de Lei Complementar nº 342/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-21T23:19:26.173Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
@@ -20920,14 +20939,22 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177035",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9159442",
-      "stage": "AGUARDANDO DESPACHO",
+      "stage": "RETIRADA PELO AUTOR",
       "history": [
+        {
+          "date": "2026-12-21",
+          "description": "Recebido o Requerimento nº 965, de 2026, da Senadora Dra. Eudócia, que solicita a retirada da matéria em caráter definitivo. "
+        },
+        {
+          "date": "2026-12-21",
+          "description": "Encaminhado à publicação o Requerimento nº 965, de 2026.\nA Presidência defere o Requerimento, e encaminha o Projeto de Lei Complementar nº 354, de 2026, ao Arquivo. "
+        },
         {
           "date": "2026-12-15",
           "description": "Autuado o Projeto de Lei Complementar nº 354/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-17T20:50:51.882Z",
+      "collectedAt": "2026-12-21T23:19:26.173Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta institui e regulamenta o Conselho Nacional da Defensoria Pública, para dispor sobre o controle administrativo, financeiro e disciplinar da Defensoria Pública e altera a Lei Complementar nº 80, de 12 de janeiro de 1994.",
@@ -21002,7 +21029,7 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177138",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9162804",
-      "stage": "REMETIDA À SANÇÃO",
+      "stage": "TRANSFORMADA EM NORMA JURÍDICA",
       "history": [
         {
           "date": "2026-12-18",
@@ -21011,6 +21038,10 @@
         {
           "date": "2026-12-18",
           "description": "Remetido Ofício SF n.º 1929, de 2026, ao Primeiro-Secretário da Câmara dos Deputados, comunicando que o Projeto foi encaminhado à sanção presidencial."
+        },
+        {
+          "date": "2026-12-18",
+          "description": "(PR) PRESIDÊNCIA DA REPÚBLICA.\nSANCIONADA. LEI COMPLEMENTAR 242 DE 2026.\nDOUE (Diário Oficial da União - Edição Extra) - 18/12/2026 - Seção I - págs. 1 e 1.\nSancionada em 18/12/2026."
         },
         {
           "date": "2026-12-17",
@@ -21041,7 +21072,7 @@
           "description": "(Sessão Deliberativa Ordinária de 15 de dezembro de 2026 - continuação em 16 de dezembro de 2026)  \nEmendas nºs 1 e 2 encaminhadas à publicação. \nUrgência aprovada para a matéria (Requerimento nº 952, de 2026, encaminhado à publicação).   \nParecer nº 305/2026-Plen/SF apresentado pelo Senador Randolfe Rodrigues e encaminhado à publicação (favorável ao projeto, com a Emenda nº 3, de redação, que apresenta, e pela rejeição das emendas de Plenário).  \nDiscussão da matéria encerrada.  \nProjeto aprovado, com a Emenda nº 3, de redação (Sim: 61; Não: 8; Presidente: 1; Total: 70). \nParecer nº 306/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nRedação final aprovada. \nA matéria vai à sanção.  \nA Câmara dos Deputados será comunicada. "
         }
       ],
-      "collectedAt": "2026-12-18T20:52:17.424Z",
+      "collectedAt": "2026-12-21T23:19:26.173Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
@@ -21052,6 +21083,81 @@
     }
   ],
   "events": [
+    {
+      "id": "senado-informe-2347271",
+      "proposalId": "senado-processo-9159442",
+      "date": "2026-12-21",
+      "occurredAt": "2026-12-21 13:51:39",
+      "kind": "Tramitação",
+      "description": "Recebido o Requerimento nº 965, de 2026, da Senadora Dra. Eudócia, que solicita a retirada da matéria em caráter definitivo. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9159442",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2347293",
+      "proposalId": "senado-processo-9159442",
+      "date": "2026-12-21",
+      "occurredAt": "2026-12-21 14:54:56",
+      "kind": "Tramitação",
+      "description": "Encaminhado à publicação o Requerimento nº 965, de 2026.\nA Presidência defere o Requerimento, e encaminha o Projeto de Lei Complementar nº 354, de 2026, ao Arquivo. ",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9159442",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2347314",
+      "proposalId": "senado-processo-9004358",
+      "date": "2026-12-21",
+      "occurredAt": "2026-12-21 16:04:57",
+      "kind": "Tramitação",
+      "description": "Anexado o texto revisado.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9004358",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2347341",
+      "proposalId": "senado-processo-9151583",
+      "date": "2026-12-21",
+      "occurredAt": "2026-12-21 16:16:55",
+      "kind": "Tramitação",
+      "description": "Anexado o texto revisado.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9151583",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2347384",
+      "proposalId": "senado-processo-9149935",
+      "date": "2026-12-21",
+      "occurredAt": "2026-12-21 17:17:08",
+      "kind": "Tramitação",
+      "description": "Remetido Ofício CN n.º 445, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, encaminhando a Mensagem CN n.º 163/26 ao Excelentíssimo Senhor Presidente da República, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetido Ofício CN n.º 446, de 2026, ao Presidente da Câmara dos Deputados, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetida Mensagem CN n.º 164, de 2026, ao Presidente do Supremo Tribunal Federal, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetido Ofício CN n.º 447, de 2026, à Diretora-Geral do Arquivo Nacional, encaminhando para um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nÀ COARQ.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9149935",
+      "conflict": false,
+      "vote": null
+    },
     {
       "id": "camara-tramitacao-2341099-93",
       "proposalId": "camara-proposicao-2341099",
@@ -21184,6 +21290,21 @@
       "scheduled": false,
       "collectedAt": "2026-12-18T20:52:17.424Z",
       "source": "https://legis.senado.leg.br/dadosabertos/processo/9097244",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2345441",
+      "proposalId": "senado-processo-9162804",
+      "date": "2026-12-18",
+      "occurredAt": "2026-12-18 12:00:00",
+      "kind": "Tramitação",
+      "description": "(PR) PRESIDÊNCIA DA REPÚBLICA.\nSANCIONADA. LEI COMPLEMENTAR 242 DE 2026.\nDOUE (Diário Oficial da União - Edição Extra) - 18/12/2026 - Seção I - págs. 1 e 1.\nSancionada em 18/12/2026.",
+      "stage": "TRANSFORMADA EM NORMA JURÍDICA",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9162804",
       "conflict": false,
       "vote": null
     },
