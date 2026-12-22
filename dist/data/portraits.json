@@ -2020,6 +2020,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220613.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220613/historico"
     },
+    "camara-deputado-220614": {
+      "name": "Dr. Daniel Soranz",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220614.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220614/historico"
+    },
     "camara-deputado-220615": {
       "name": "Pastor Henrique Vieira",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220615.jpg",
