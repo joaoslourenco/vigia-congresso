@@ -3178,6 +3178,88 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "328769bba72d41fd7eac27cd0e35a99eebeee1850a77c46846d2f6968259f683",
       "aiSummary": false
+    },
+    {
+      "id": "senado-processo-9114400",
+      "officialMatterId": "175966",
+      "officialProcessId": "9114400",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 268,
+      "year": 2026,
+      "presentedAt": "2026-10-15",
+      "officialSummary": "Altera a Lei Complementar nº 64, de 18 de maio de 1990 (Lei das Inelegibilidades), para tornar inelegíveis, pelo prazo de 8 (oito) anos contados do afastamento, os que tenham ocupado o cargo de Ministro do Supremo Tribunal Federal.",
+      "authorSummary": "Senador Astronauta Marcos Pontes (PL/SP)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-6009",
+          "name": "Astronauta Marcos Pontes",
+          "party": "PL",
+          "state": "SP",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175966",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9114400",
+      "stage": "AGUARDANDO DESPACHO",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
+        }
+      ],
+      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta busca tornar inelegíveis, pelo prazo de 8 (oito) anos contados do afastamento, os que tenham ocupado o cargo de Ministro do Supremo Tribunal Federal. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "4f43c1ecccbf8cb0ebe13050f28deceea19da4c016e21495da63e170276a75da"
+    },
+    {
+      "id": "senado-processo-9115051",
+      "officialMatterId": "175984",
+      "officialProcessId": "9115051",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 271,
+      "year": 2026,
+      "presentedAt": "2026-10-16",
+      "officialSummary": "Dispõe sobre a devolução excepcional de valores correspondentes às contribuições previdenciárias recolhidas por microempreendedores individuais – MEI.",
+      "authorSummary": "Senador Angelo Coronel (REPUBLICANOS/BA)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-5967",
+          "name": "Angelo Coronel",
+          "party": "REPUBLICANOS",
+          "state": "BA",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175984",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9115051",
+      "stage": "AGUARDANDO DESPACHO",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
+        }
+      ],
+      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta dispõe sobre a devolução excepcional de valores correspondentes às contribuições previdenciárias recolhidas por microempreendedores individuais – MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
+      "summaryMethod": "rules",
+      "aiSummary": false,
+      "summaryLabel": "Texto oficial simplificado automaticamente",
+      "summarySourceHash": "e180aead999084efe20ec39f495d348c84176e0801fe07829ec5f5a22e88d86f"
     }
   ],
   "events": [

@@ -1370,6 +1370,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204488.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204488/historico"
     },
+    "camara-deputado-204489": {
+      "name": "Robério Monteiro",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204489.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204489/historico"
+    },
     "camara-deputado-204491": {
       "name": "Gilberto Abramo",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204491.jpg",
@@ -1379,6 +1384,11 @@
       "name": "Paulo Guedes",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/204492.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204492/historico"
+    },
+    "camara-deputado-204494": {
+      "name": "Fred Costa",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/204494.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/204494/historico"
     },
     "camara-deputado-204495": {
       "name": "Airton Faleiro",
@@ -2090,6 +2100,11 @@
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629/historico"
     },
+    "camara-deputado-220630": {
+      "name": "Pedro Aihara",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220630.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220630/historico"
+    },
     "camara-deputado-220631": {
       "name": "Samuel Viana",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220631.jpg",
@@ -2134,6 +2149,11 @@
       "name": "Rodrigo Gambale",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/220641.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220641/historico"
+    },
+    "camara-deputado-220642": {
+      "name": "Delegado Bruno Lima",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/220642.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/220642/historico"
     },
     "camara-deputado-220643": {
       "name": "Sônia Guajajara",
@@ -2589,6 +2609,11 @@
       "name": "Lúcia Braga",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/65987.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/65987/historico"
+    },
+    "camara-deputado-66385": {
+      "name": "Julio Arcoverde",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/66385.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/66385/historico"
     },
     "camara-deputado-66828": {
       "name": "Fausto Pinato",
@@ -3899,6 +3924,11 @@
       "name": "Clodoaldo Magalhães",
       "photo": "https://www.camara.leg.br/internet/deputado/bandep/88256.jpg",
       "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/88256/historico"
+    },
+    "camara-deputado-91228": {
+      "name": "Waldemar Oliveira",
+      "photo": "https://www.camara.leg.br/internet/deputado/bandep/91228.jpg",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/deputados/91228/historico"
     },
     "camara-deputado-92102": {
       "name": "Leur Lomanto Júnior",
