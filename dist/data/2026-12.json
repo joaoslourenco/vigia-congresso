@@ -1863,29 +1863,9 @@
         {
           "date": "2026-12-14",
           "description": "Recebimento pelo(a) CFT."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Lido o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA), pelo Deputado Tarcísio Motta (PSOL-RJ)."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Iniciada a Discussão."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Encerrada a Discussão."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Iniciada a Votação da Matéria."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Aprovado o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA)"
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca possibilitar o compartilhamento de informação pelas administrações tributárias da União, dos Estados, do Distrito Federal e dos Munícipios com a instituição financeira pública federal, agente operador, nos termos do inciso II do art. 3° da Lei 10.260, de 12 de julho de 2001, de estudantes beneficiados por financiamento estudantil com recursos do Fundo de Financiamento Estudantil (Fies).",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6352,17 +6332,9 @@
         {
           "date": "2026-12-14",
           "description": "Recebimento pelo(a) CFT."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Dispensada a leitura do Parecer, de acordo com o inciso VI do art. 57 do RICD, por solicitação da Dep. Amanda Gentil (PP-MA)."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Aprovado o Parecer."
         }
       ],
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca incluir a assistência social no rol de áreas prioritárias para provimento de cargo público, admissão ou contratação de pessoal.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9273,13 +9245,9 @@
         {
           "date": "2026-12-16",
           "description": "Vista ao Deputado Mauro Benevides Filho."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Informativo CONOF."
         }
       ],
-      "collectedAt": "2026-12-22T21:42:40.766Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca permitir a destinação de emendas parlamentares individuais e de bancada a órgãos do Poder Judiciário.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9468,17 +9436,9 @@
         {
           "date": "2026-12-10",
           "description": "Matéria não apreciada em face do encerramento da Sessão."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Daniel Agrobom (PSD/GO)."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9819,13 +9779,9 @@
         {
           "date": "2026-12-10",
           "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Marangoni (PODE/SP)."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -19557,12 +19513,12 @@
           "description": "Apresentação da PEC n. 30/2026 (Proposta de Emenda à Constituição), pelas Deputada Célia Xakriabá (PSOL/MG -Fdr PSOL-REDE) e outros, que \"Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação\"."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "7cd6b8f2f36f39acaed38208faf695e6cba6be788482c332d45635d3e01b1848"
+      "summarySourceHash": "7cd6b8f2f36f39acaed38208faf695e6cba6be788482c332d45635d3e01b1848",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2668476",
@@ -19598,12 +19554,12 @@
           "description": "Apresentação do PLP n. 377/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir da redução linear de incentivos e benefícios federais de natureza tributária a redução a 0 (zero) das alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que trata o art. 2º da Lei nº 10.996, de 15 de dezembro de 2004, aplicável às operações destinadas à Zona Franca de Manaus\"."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca excluir da redução linear de incentivos e benefícios federais de natureza tributária a redução a 0 (zero) das alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que trata o art. 2º da Lei nº 10.996, de 15 de dezembro de 2004, aplicável às operações destinadas à Zona Franca de Manaus. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "c23dac4dcb204bf6d6c8341af057bb51ba83b6f76cef276d745cae2f8f4516e8"
+      "summarySourceHash": "c23dac4dcb204bf6d6c8341af057bb51ba83b6f76cef276d745cae2f8f4516e8",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2668531",
@@ -19639,12 +19595,12 @@
           "description": "Apresentação do PLP n. 378/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir da redução linear de incentivos e benefícios federais de natureza tributária a redução a 0 (zero) das alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que trata o art. 2º da Lei nº 10.996, de 15 de dezembro de 2004, aplicável às operações destinadas à Zona Franca de Manaus\"."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca excluir da redução linear de incentivos e benefícios federais de natureza tributária a redução a 0 (zero) das alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que trata o art. 2º da Lei nº 10.996, de 15 de dezembro de 2004, aplicável às operações destinadas à Zona Franca de Manaus. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "c23dac4dcb204bf6d6c8341af057bb51ba83b6f76cef276d745cae2f8f4516e8"
+      "summarySourceHash": "c23dac4dcb204bf6d6c8341af057bb51ba83b6f76cef276d745cae2f8f4516e8",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-2668534",
@@ -19680,12 +19636,12 @@
           "description": "Apresentação do PLP n. 379/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei Complementar nº 142, de 8 de maio de 2013, para unificar o tempo de contribuição da pessoa com deficiência, extinguindo a gradação por níveis de deficiência, assegurar o direito à continuidade do trabalho, e dar outras providências\"."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-24T21:38:23.859Z",
       "summary": "A proposta busca unificar o tempo de contribuição da pessoa com deficiência, extinguindo a gradação por níveis de deficiência, assegurar o direito à continuidade do trabalho, e dar outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "066f5108652bbb6b18abc17dd5ef0c50bc5e9b4bc0c0ff929ef499b2e1e86a29"
+      "summarySourceHash": "066f5108652bbb6b18abc17dd5ef0c50bc5e9b4bc0c0ff929ef499b2e1e86a29",
+      "aiSummary": false
     },
     {
       "id": "camara-proposicao-354302",
@@ -22538,14 +22494,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estender até o final do exercício financeiro de 2027 o prazo para a realização de atos de transposição e de transferência de saldos financeiros no âmbito do Sistema Único de Saúde - SUS.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "c5ca8da4719c5bde7e8cc1762bb66751a4b71ede3a6345966e3fe0f5d51af18e"
+      "summarySourceHash": "c5ca8da4719c5bde7e8cc1762bb66751a4b71ede3a6345966e3fe0f5d51af18e",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-8987995",
@@ -22579,14 +22535,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca que a redução de incentivos e benefícios de natureza tributária, financeira ou creditícia não se aplique sobre os incentivos previstos nos arts. 17 a 26 da Lei nº 11.196, de 21 de novembro de 2005 – Lei do Bem.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "3f8187ea4bbace5a2afcd1d5a54c7b3f8f1ba02d485c583cf9fa2df0bffc0590"
+      "summarySourceHash": "3f8187ea4bbace5a2afcd1d5a54c7b3f8f1ba02d485c583cf9fa2df0bffc0590",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-8990439",
@@ -23074,14 +23030,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta proíbe que repasses voluntários da União sejam usados para pagar shows e eventos festivos de entretenimento. Esses repasses são transferências de dinheiro federal a outros entes públicos que não decorrem de uma obrigação constitucional ou legal. O texto também busca ampliar a transparência e o controle desse dinheiro, preservando as políticas públicas de cultura e turismo mencionadas na proposta.",
       "summaryMethod": "editorial",
-      "aiSummary": true,
       "summaryLabel": "Resumo elaborado com auxílio de IA",
-      "summarySourceHash": "a3d0dc76447ec8a0b9dc6f0da68fdabafa053153da375729b6a8efe5e78560a7"
+      "summarySourceHash": "a3d0dc76447ec8a0b9dc6f0da68fdabafa053153da375729b6a8efe5e78560a7",
+      "aiSummary": true
     },
     {
       "id": "senado-processo-8994396",
@@ -23115,14 +23071,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta disciplina o Fundo Garantidor de Créditos (FGC), estabelece medidas prudenciais preventivas contra a alavancagem excessiva com base no FGC e disciplina a qualidade do capital regulamentar das instituições financeiras.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "0d3d132ac2e262513bcfbdd78ac6dcdcfcccb5f2f102eaa52d3d9ebf8d00e3b2"
+      "summarySourceHash": "0d3d132ac2e262513bcfbdd78ac6dcdcfcccb5f2f102eaa52d3d9ebf8d00e3b2",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-8994746",
@@ -23491,14 +23447,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta busca determinar a inelegibilidade para o cargo de Presidente da República no período subsequente. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "91ddb434e9c3af2b2fc027f62b1b7292e715b8794868ff3b4cbe548d64b699aa"
+      "summarySourceHash": "91ddb434e9c3af2b2fc027f62b1b7292e715b8794868ff3b4cbe548d64b699aa",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9004358",
@@ -23630,14 +23586,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca reduzir a 0 (zero) as alíquotas de PIS/Cofins e CIDE sobre combustíveis para atenuar o aumento no preço de combustíveis. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "361c4fc4facebfa391af6bc733502d2bf0ad356d55b343581eebfcc0736b42b0"
+      "summarySourceHash": "361c4fc4facebfa391af6bc733502d2bf0ad356d55b343581eebfcc0736b42b0",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9017996",
@@ -24116,14 +24072,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca exigir que investimentos que envolvam valores iguais ou superiores a cinco por cento dos recursos garantidores de entidades fechadas de previdência complementar de que tratam os §§ 3º a 6º do art. 202 da Constituição Federal sejam aprovados pela maioria absoluta dos respectivos conselhos deliberativos, dentre outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "1ef258daf47db3c956c358e393551d4c5cd66dcbc52bc983fb6513d1c3dbf10d"
+      "summarySourceHash": "1ef258daf47db3c956c358e393551d4c5cd66dcbc52bc983fb6513d1c3dbf10d",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9038492",
@@ -24533,14 +24489,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre o financiamento mínimo e conjunto das ações e serviços da assistência social pela União, pelos Estados, pelo Distrito Federal e pelos Municípios; e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "66184af3e9b315c3a66f4fb30bc36f13565c2434c4191db0c24ae48c7f170527"
+      "summarySourceHash": "66184af3e9b315c3a66f4fb30bc36f13565c2434c4191db0c24ae48c7f170527",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9046369",
@@ -24574,14 +24530,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre o Fundo Garantidor de Créditos (FGC) e elevar o limite individual da garantia de depósitos e demais créditos.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "8e2d25a8aad1b3616064134d37937dd4e113458e42240a19b8291a9ced79b7e8"
+      "summarySourceHash": "8e2d25a8aad1b3616064134d37937dd4e113458e42240a19b8291a9ced79b7e8",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9047077",
@@ -24615,14 +24571,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca a responsabilidade na gestão fiscal”, a fim de destinar parte da Receita Corrente Líquida às Defensorias Públicas.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "ede0a807febab59d53fc0d4170269317fd482532a8e59958b3d2b9835488de1d"
+      "summarySourceHash": "ede0a807febab59d53fc0d4170269317fd482532a8e59958b3d2b9835488de1d",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9047816",
@@ -24996,14 +24952,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta institui o piso salarial nacional para os policiais militares e corpos de bombeiros militares.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "cfb6cffaa36dd4f83f5b4d2a2590b9da62a8c1445811e39806749f0349daa500"
+      "summarySourceHash": "cfb6cffaa36dd4f83f5b4d2a2590b9da62a8c1445811e39806749f0349daa500",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9049040",
@@ -25037,14 +24993,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca destinar percentual de recursos da saúde para a prevenção e o tratamento do câncer.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "147ed9badbf6fc423cca22bf03006f19a8d3e18d96add4b50d46232a3ed36c04"
+      "summarySourceHash": "147ed9badbf6fc423cca22bf03006f19a8d3e18d96add4b50d46232a3ed36c04",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9050555",
@@ -25338,14 +25294,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta modifica a Constituição Federal, para dispor sobre o código de conduta dos agentes públicos.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "76054862e01fb4d9a8d2f83e4cb89110c34d084a4a6eb92215a22e170ffde307"
+      "summarySourceHash": "76054862e01fb4d9a8d2f83e4cb89110c34d084a4a6eb92215a22e170ffde307",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9055436",
@@ -25379,14 +25335,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca ajustar os incentivos federais aplicáveis ao setor agropecuário, e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f2c85f4b84eb931befb3bbb287a6702d8902e49162a19390de5ee1942e7f694f"
+      "summarySourceHash": "f2c85f4b84eb931befb3bbb287a6702d8902e49162a19390de5ee1942e7f694f",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9055580",
@@ -25851,14 +25807,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca criar o cashback para produtos manufaturados no país.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "44722298a307bddb9f26fd279b45e36c62da4bfb7883008dcd5f44bc8be069b3"
+      "summarySourceHash": "44722298a307bddb9f26fd279b45e36c62da4bfb7883008dcd5f44bc8be069b3",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9057179",
@@ -25892,14 +25848,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca incluir produtos sem glúten entre as hipóteses de redução a zero das alíquotas da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Alíquota é o percentual usado no cálculo de um tributo. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "2cc7cf1dcb7f535a3ec677fdd706d242bfe82ef9b970005cbca57a44705564e1"
+      "summarySourceHash": "2cc7cf1dcb7f535a3ec677fdd706d242bfe82ef9b970005cbca57a44705564e1",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9059453",
@@ -25933,14 +25889,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca instituir o Regime Especial de Tributação para Associações Desportivas (Retad).",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "483e8f0c4078890a66948d2665345232a5f5f7c274cf42876b57685a155a4579"
+      "summarySourceHash": "483e8f0c4078890a66948d2665345232a5f5f7c274cf42876b57685a155a4579",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9061253",
@@ -25974,14 +25930,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta institui transação destinada à extinção de créditos públicos de titularidade dos Estados, do Distrito Federal e dos Municípios, mediante aceitação de direitos creditórios líquidos e certos contra a União, e sua utilização na amortização ou quitação de dívidas perante a União.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "d497acfa36ad4eb40c30ab6e6b16eed3749fc182bd7d4a3f5ce97319d3111fbf"
+      "summarySourceHash": "d497acfa36ad4eb40c30ab6e6b16eed3749fc182bd7d4a3f5ce97319d3111fbf",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9062245",
@@ -26015,14 +25971,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca modernizar o regime de autorizações das instituições financeiras e estabelecer diretrizes relativas à identificação dos titulares finais de direitos no âmbito do Sistema Financeiro Nacional.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "525a57c6b9c05e862884e05576a721921923a958ab57e545b833ced8d62f403f"
+      "summarySourceHash": "525a57c6b9c05e862884e05576a721921923a958ab57e545b833ced8d62f403f",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9062388",
@@ -26056,14 +26012,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre o compartilhamento de informações sigilosas para a avaliação da evolução patrimonial dos servidores públicos federais.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "7bdf3ddd4cbba28311205a8dbc4db44242b28c70144cc18d34342c72cc4e2d47"
+      "summarySourceHash": "7bdf3ddd4cbba28311205a8dbc4db44242b28c70144cc18d34342c72cc4e2d47",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9065675",
@@ -26398,14 +26354,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estabelecer restrições à publicidade governamental no ano eleitoral.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "76bcdb987979e91f56689c29829886a5c1b1b7ebead65eaf7e491ad3d34b4360"
+      "summarySourceHash": "76bcdb987979e91f56689c29829886a5c1b1b7ebead65eaf7e491ad3d34b4360",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9070516",
@@ -26439,14 +26395,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estabelecer condicionantes à realização de novas obras públicas quando houver obras paralisadas ou inacabadas no mesmo Município.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "ee29a969bafffe483f9cb5ae43f5c7e056e8a33a2840def23c70672e0d70a6b0"
+      "summarySourceHash": "ee29a969bafffe483f9cb5ae43f5c7e056e8a33a2840def23c70672e0d70a6b0",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9077550",
@@ -26480,14 +26436,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta altera a Lei nº 12.715, de 17 de setembro de 2012, a fim de prorrogar os incentivos fiscais destinados ao Programa Nacional de Apoio à Atenção Oncológica (PRONON) e ao Programa Nacional de Apoio à Atenção à Saúde da Pessoa com Deficiência (PRONAS/PCD).",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "3ae5cdd04ce51a7025fc7c446c1dca8774dbb5bdda8a48bfa17bfd8648bcbb5c"
+      "summarySourceHash": "3ae5cdd04ce51a7025fc7c446c1dca8774dbb5bdda8a48bfa17bfd8648bcbb5c",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9079259",
@@ -26562,14 +26518,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca atualizar a estrutura organizacional da Advocacia-Geral da União; e revoga dispositivos das Leis nºs 9.028, de 12 de abril de 1995; e 10.480, de 2 de julho de 2002.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f2c2dd94109147eba2ad70b8ce13ce893242f7fbaf00bc0febdd388b6d36767d"
+      "summarySourceHash": "f2c2dd94109147eba2ad70b8ce13ce893242f7fbaf00bc0febdd388b6d36767d",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9082093",
@@ -26603,14 +26559,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta estabelece medidas transitórias de mitigação dos impactos decorrentes da redução da jornada máxima semanal de trabalho e da ampliação do repouso semanal remunerado sobre os microempreendedores individuais, as microempresas e as empresas de pequeno porte, condicionadas à manutenção dos níveis de emprego.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "4dadac9c7e14d7ae7d777e98885732a7c0deaff6c74858f044dc72f64133e8ec"
+      "summarySourceHash": "4dadac9c7e14d7ae7d777e98885732a7c0deaff6c74858f044dc72f64133e8ec",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9082174",
@@ -26644,14 +26600,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca instituir o regime do Microempreendedor Profissional (MEP), estabelecendo limites de faturamento, alíquotas diferenciadas e medidas de combate à precarização do trabalho. Alíquota é o percentual usado no cálculo de um tributo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "0609b688ac4211419d2f8e39138a91a180112e9a2835495d117d92ae4cdec57f"
+      "summarySourceHash": "0609b688ac4211419d2f8e39138a91a180112e9a2835495d117d92ae4cdec57f",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9082762",
@@ -26726,14 +26682,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca excluir os benefícios concedidos para pessoas jurídicas na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene) da redução dos incentivos e dos benefícios tributários prevista em seu art. 4º.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "227c7fe7e679ee4fdc3d3ed98296bac4f244de8e8314036bac20424849b36525"
+      "summarySourceHash": "227c7fe7e679ee4fdc3d3ed98296bac4f244de8e8314036bac20424849b36525",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9084571",
@@ -26767,14 +26723,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca incluir requisitos mínimos a serem observados em legislações que tratem de limite de despesas.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "ec677f4b895280224bafc8fd41497b8b690ca87451fe3968bee1d46ad98fbb67"
+      "summarySourceHash": "ec677f4b895280224bafc8fd41497b8b690ca87451fe3968bee1d46ad98fbb67",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9085145",
@@ -26808,14 +26764,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre o Sistema Nacional de Enfrentamento da Violência contra Meninas e Mulheres e a destinação de recursos para ações de enfrentamento do feminicídio e de garantia da vida de meninas e mulheres; e altera a Lei Complementar nº 212, de 13 de janeiro de 2025.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "a8990e0096fdb5cebfcc7b6c2fa33dba6ab29108d9402c4b1d6654b7311fa2f8"
+      "summarySourceHash": "a8990e0096fdb5cebfcc7b6c2fa33dba6ab29108d9402c4b1d6654b7311fa2f8",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9097244",
@@ -26855,13 +26811,9 @@
         {
           "date": "2026-12-10",
           "description": "Anexado o texto revisado."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "(Sessão Deliberativa Ordinária - semipresencial - de 9 de dezembro de 2026) \nUrgência aprovada para a matéria (Requerimento nº 823, de 2026). \nParecer nº 264/2026-Plen/SF apresentado pelo Senador Styvenson Valentim e encaminhado à publicação (favorável ao projeto). \nDiscussão da matéria encerrada. \nProjeto aprovado (Sim: 72; Não: 0; Presidente: 1; Total: 73). \nA matéria vai à sanção. \nA Câmara dos Deputados será comunicada. "
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
@@ -26902,14 +26854,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre condições e limites para a concessão de incentivos fiscais voltados ao pleno exercício dos direitos culturais pelo segmento juvenil; institui o Programa Vale Cultura Jovem e o selo Empresa Amiga da Cultura Jovem; e dá outras providências.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "f25b838c7b72348f37866fb1496979101dedd6322e912e659e87b90c64e65980"
+      "summarySourceHash": "f25b838c7b72348f37866fb1496979101dedd6322e912e659e87b90c64e65980",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9098956",
@@ -26984,14 +26936,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca afastar, em relação ao Fundo Constitucional do Distrito Federal, as vedações previstas no art. 14, de forma a preservar a sistemática legal de cálculo e atualização do aporte anual ao Fundo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "0fe9fd2c575a03c182a4668cad1b28a366b0bf3fdf0873b07e52695523ee2ca5"
+      "summarySourceHash": "0fe9fd2c575a03c182a4668cad1b28a366b0bf3fdf0873b07e52695523ee2ca5",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9104654",
@@ -27285,14 +27237,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": true,
       "summary": "A proposta busca dispor sobre os requisitos de escolha dos Ministros do Supremo Tribunal Federal e sobre sua inelegibilidade para qualquer cargo eletivo, pelo prazo de cinco anos após deixarem a função. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "328769bba72d41fd7eac27cd0e35a99eebeee1850a77c46846d2f6968259f683"
+      "summarySourceHash": "328769bba72d41fd7eac27cd0e35a99eebeee1850a77c46846d2f6968259f683",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9104876",
@@ -27326,14 +27278,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estabelecer diretrizes nacionais para que os Estados e o Distrito Federal autorizem a instituição de regime de isenção condicionada do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCMD) incidente sobre a transmissão de participações societárias em empresas familiares produtivas.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "d3a2ff8c1cc0a7ce16abe50f5afc9efefc88eda678b40f5eaa2750ecb07f01e5"
+      "summarySourceHash": "d3a2ff8c1cc0a7ce16abe50f5afc9efefc88eda678b40f5eaa2750ecb07f01e5",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9106823",
@@ -27367,14 +27319,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca excluir o Fundo Constitucional do Distrito Federal (FCDF) do alcance das vedações previstas em seu art. 14.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "7b082f1a1877ace6a7630da55de01c7079a34187659bcf48c8bd7b777f5b36c7"
+      "summarySourceHash": "7b082f1a1877ace6a7630da55de01c7079a34187659bcf48c8bd7b777f5b36c7",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9107861",
@@ -27408,14 +27360,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca equiparar o seguro-desemprego dos empregados domésticos ao dos demais trabalhadores empregados. Seguro-desemprego é a assistência financeira temporária prevista para as situações de desemprego abrangidas pelas regras do programa. A ementa não informa quais valores, prazos ou requisitos seriam alterados, por isso esses pontos precisam ser conferidos no texto.",
       "summaryMethod": "editorial",
-      "aiSummary": true,
       "summaryLabel": "Resumo elaborado com auxílio de IA",
-      "summarySourceHash": "53bf4a7203b4ab810689ed61de05b74137cd7b70bc41af00ae0e6bae8c46abfe"
+      "summarySourceHash": "53bf4a7203b4ab810689ed61de05b74137cd7b70bc41af00ae0e6bae8c46abfe",
+      "aiSummary": true
     },
     {
       "id": "senado-processo-9109525",
@@ -27494,14 +27446,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre a não incidência do Imposto sobre Bens e Serviços – IBS e da Contribuição sobre Bens e Serviços – CBS sobre contribuições e operações internas no âmbito das entidades civis sem fins lucrativos e de seus sistemas de representação, bem como para vedar a retenção desses valores pelo mecanismo de pagamento fracionado, e dá outras providências. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "fd32cdb6fbe21a83e6494cf02517037d8e4ebbe3612da2a0132f47fd21c6a0e2"
+      "summarySourceHash": "fd32cdb6fbe21a83e6494cf02517037d8e4ebbe3612da2a0132f47fd21c6a0e2",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9114400",
@@ -27535,14 +27487,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca tornar inelegíveis, pelo prazo de 8 (oito) anos contados do afastamento, os que tenham ocupado o cargo de Ministro do Supremo Tribunal Federal. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "4f43c1ecccbf8cb0ebe13050f28deceea19da4c016e21495da63e170276a75da"
+      "summarySourceHash": "4f43c1ecccbf8cb0ebe13050f28deceea19da4c016e21495da63e170276a75da",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9115051",
@@ -27576,14 +27528,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre a devolução excepcional de valores correspondentes às contribuições previdenciárias recolhidas por microempreendedores individuais – MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e180aead999084efe20ec39f495d348c84176e0801fe07829ec5f5a22e88d86f"
+      "summarySourceHash": "e180aead999084efe20ec39f495d348c84176e0801fe07829ec5f5a22e88d86f",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9119724",
@@ -28687,13 +28639,9 @@
         {
           "date": "2026-12-15",
           "description": "O relator, senador Veneziano Vital do Rêgo, apresentou relatório favorável ao projeto."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Distribuído ao Senador Veneziano Vital do Rêgo, para emitir relatório."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta organiza um planejamento de longo prazo para o desenvolvimento do país, com uma estratégia nacional e indicadores para acompanhar seus resultados. Ela busca alinhar esse planejamento ao Plano Plurianual, que define diretrizes e metas do governo por quatro anos, e à Lei de Diretrizes Orçamentárias, que orienta a elaboração do orçamento anual. Também prevê mudanças nas projeções fiscais e um documento que demonstre como o orçamento se conecta à estratégia nacional.",
@@ -29646,13 +29594,9 @@
         {
           "date": "2026-12-15",
           "description": "O relator, senador Esperidião Amin, apresentou relatório pela aprovação do projeto."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Distribuído ao Senador Esperidião Amin, para emitir relatório."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar a União a postergar por doze meses adicionais a suspensão do pagamento da dívida devida pelos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, e faz os devidos ajustes na Lei Complementar nº 212, de 2024, que instituiu o Programa de Pleno Pagamento de Dívidas dos Estados (Propag).",
@@ -29691,13 +29635,9 @@
         {
           "date": "2026-12-22",
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Matéria aguardando distribuição."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estabelecer hipóteses que não configuram renúncia de receita e estabelecer a divulgação de demonstrativos complementares de transparência fiscal da União.",
@@ -30024,17 +29964,9 @@
         {
           "date": "2026-12-14",
           "description": "Distribuído ao Senador Alessandro Vieira, para emitir relatório."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "A matéria vai à Comissão de Constituição, Justiça e Cidadania.  "
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Matéria aguardando distribuição."
         }
       ],
-      "collectedAt": "2026-12-22T21:43:53.964Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca criar o Conselho Nacional da Defensoria Pública – CNDP e estabelecer suas competências.",
@@ -30377,85 +30309,9 @@
         {
           "date": "2026-12-10",
           "description": "(Continuação da Sessão Deliberativa Ordinária iniciada em 09 de dezembro de 2026)\nApresentadas novas adequações redacionais pelo Senador Camilo Santana, Relator. \nRetirado o destaque para votação em separado objeto do Requerimento nº 859, de 2026. \nRetirado o destaque para votação em separado objeto do Requerimento nº 875, de 2026. \nAprovada a Emenda nº 4 (Substitutivo), nos termos do parecer, com as adequações redacionais apresentadas pelo Relator, em primeiro turno, com o seguinte resultado: Sim: 68; Não: 7; Abstenção: 0; Presidente: 1; Total: 76. \nPrejudicadas a proposta e as demais emendas. \nParecer nº 272/2026-Plen/SF, da Comissão Diretora, com a redação para o segundo turno, encaminhado à publicação. \nAdequação redacional anunciada pelo Senador Camilo Santana, Relator, em virtude da identificação de erro material. \nDiscussão da matéria encerrada em 2º turno. \nAprovada a matéria, em segundo turno, com a adequação redacional apresentada pelo Relator, com o seguinte resultado: Sim: 66; Não: 8; Abstenção: 0; Presidente: 1; Total: 75. \nParecer nº 273/2026-Plen/SF, da Comissão Diretora, com a redação final, encaminhado à publicação. \nAprovada a redação final. \nA matéria vai à Câmara dos Deputados. "
-        },
-        {
-          "date": "2026-12-09",
-          "description": " Recebido o Requerimento nº 857, de 2026, da Liderança do UNIÃO, que solicita destaque para votação em separado do art. 212-A, constante do art. 1º da Proposta."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 859, de 2026, da Liderança do PL, que solicita destaque para votação em separado do art. 165-A, constante do art. 1º da Proposta. "
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebida a Emenda nº 1, do Senador Flávio Arns e outros Senadores.  "
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 860, de 2026, da Liderança do REPUBLICANOS, que solicita destaque para votação em separado do art. 212-A, constante do art. 1º da Proposta."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Designado Relator de Plenário o Senador Camilo Santana."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebidas as Emendas nºs 2 e 3, do Senador Rogerio Marinho e outros Senadores."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 864, de 2026, da Liderança do UNIÃO, que solicita retirada do Requerimento nº 857, de 2026."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 865, de 2026, da Liderança do PL, que solicita destaque para votação em separado da Emenda nº 2. "
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 866, de 2026, da Liderança do PL, que solicita destaque para votação em separado da Emenda nº 3."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido Relatório do Senador Camilo Santana."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 867, de 2026, da Liderança do UNIÃO, que solicita destaque para votação em separado da Emenda nº 1."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 868, de 2026, da Liderança do PP, que solicita destaque para votação em separado do inciso V do § 21 do art. 166 da Constituição Federal. "
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido novo Relatório do Senador Camilo Santana."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebidos os Requerimentos da Liderança do PL: \n- nº 869, de 2026, que solicita retirada do Requerimento nº 866, de 2026;\n- nº 870, de 2026, que solicita destaque para votação em separado do §3º do art. 164-B, constante do art. 1º da Proposta;\n- nº 871, de 2026, que solicita retirada do Requerimento nº 865, de 2026."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 872, de 2026, da Liderança do UNIÃO, que solicita retirada do Requerimento nº 867, de 2026."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 873, de 2026, da Liderança do PL, que solicita destaque do art. 212-A, constante do art. 1º da Proposta."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 874, de 2026, da Liderança do PL, de retirada do Requerimento nº 870, de 2026, em caráter definitivo."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Recebido o Requerimento nº 875, de 2026, da Liderança do PL, que solicita destaque do §8º do art. 165-A, constante do substitutivo à Proposta."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
@@ -30575,13 +30431,9 @@
         {
           "date": "2026-12-15",
           "description": "Incluído em Ordem do Dia da continuação da Sessão Deliberativa Ordinária Semipresencial de 15/12/2026, a ser realizada em 16/12/2026, às 12 horas.\n(Pendente de deliberação do Requerimento nº 921, de 2026, de Líderes, que solicita urgência para a matéria, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.)\n"
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Autuado o Projeto de Lei Complementar nº 342/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-21T23:19:26.173Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
@@ -30620,13 +30472,9 @@
         {
           "date": "2026-12-22",
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Autuado o Projeto de Lei Complementar nº 343/2026. O projeto vai à publicação."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca vedar a utilização de recursos do Fundo de Participação dos Estados e do Distrito Federal e do Fundo de Participação dos Municípios no pagamento de ocupantes de cargos em comissão que não sejam titulares de cargo público efetivo.",
@@ -30943,13 +30791,9 @@
         {
           "date": "2026-12-15",
           "description": "Recebida nesta Comissão. Matéria aguardando designação de relator."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Autuada a Proposta de Emenda à Constituição nº 27/2026. A proposta vai à publicação"
         }
       ],
-      "collectedAt": "2026-12-22T21:43:53.964Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca assegurar aos membros de Poder e aos agentes públicos o direito à licença à gestante e à licença-paternidade.",
@@ -31571,14 +31415,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta inclui a proteção e a inclusão dos idosos entre os direitos sociais previstos no art. 6º da Constituição Federal.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "137c20a854d037b477e58f61b34d3166018204d95244e0aa5de6e2585d0ebace"
+      "summarySourceHash": "137c20a854d037b477e58f61b34d3166018204d95244e0aa5de6e2585d0ebace",
+      "aiSummary": false
     }
   ],
   "events": [

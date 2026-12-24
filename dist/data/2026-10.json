@@ -3211,14 +3211,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca tornar inelegíveis, pelo prazo de 8 (oito) anos contados do afastamento, os que tenham ocupado o cargo de Ministro do Supremo Tribunal Federal. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "4f43c1ecccbf8cb0ebe13050f28deceea19da4c016e21495da63e170276a75da"
+      "summarySourceHash": "4f43c1ecccbf8cb0ebe13050f28deceea19da4c016e21495da63e170276a75da",
+      "aiSummary": false
     },
     {
       "id": "senado-processo-9115051",
@@ -3252,14 +3252,14 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-24T21:39:32.024Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta dispõe sobre a devolução excepcional de valores correspondentes às contribuições previdenciárias recolhidas por microempreendedores individuais – MEI. MEI é o regime simplificado de formalização do microempreendedor individual.",
       "summaryMethod": "rules",
-      "aiSummary": false,
       "summaryLabel": "Texto oficial simplificado automaticamente",
-      "summarySourceHash": "e180aead999084efe20ec39f495d348c84176e0801fe07829ec5f5a22e88d86f"
+      "summarySourceHash": "e180aead999084efe20ec39f495d348c84176e0801fe07829ec5f5a22e88d86f",
+      "aiSummary": false
     }
   ],
   "events": [
