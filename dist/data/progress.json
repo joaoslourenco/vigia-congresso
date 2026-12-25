@@ -9,7 +9,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:41.593Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2260638"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2260638",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2488594": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -20,7 +21,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:42.262Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2488594"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2488594",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-1228863": {
       "situation": "Aguardando Encaminhamento",
@@ -31,7 +33,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:41.574Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/1228863"
+      "source": "https://www.camara.leg.br/propostas-legislativas/1228863",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2140446": {
       "situation": "Pronta para Pauta",
@@ -42,7 +45,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141422",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:41.779Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2140446"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2140446",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2648653": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -53,7 +57,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:42.606Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2648653"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2648653",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2362526": {
       "situation": "Pronta para Pauta",
@@ -64,7 +69,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/162067",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:41.596Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2362526"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2362526",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2615068": {
       "situation": "Aguardando Parecer",
@@ -75,7 +81,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178910",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:42.449Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2615068"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2615068",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649422": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -86,7 +93,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:42.671Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649422"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649422",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649538": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -97,7 +105,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:42.851Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649538"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649538",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649667": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -108,7 +117,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:43.205Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649667"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649667",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649647": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -119,7 +129,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:43.057Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649647"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649647",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9104654": {
       "situation": "AGUARDANDO DESPACHO",
@@ -128,7 +139,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:44.370Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175716"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175716",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649648": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -139,7 +151,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:43.005Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649648"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649648",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2194074": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -150,7 +163,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:44.778Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2194074"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2194074",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-565008": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -161,7 +175,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:43.413Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/565008"
+      "source": "https://www.camara.leg.br/propostas-legislativas/565008",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-1279086": {
       "situation": "Pronta para Pauta",
@@ -172,7 +187,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220554",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:43.644Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/1279086"
+      "source": "https://www.camara.leg.br/propostas-legislativas/1279086",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2222776": {
       "situation": "Tramitando em Conjunto",
@@ -183,7 +199,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:44.844Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2222776"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2222776",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2251858": {
       "situation": "Tramitando em Conjunto",
@@ -194,7 +211,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:45.013Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2251858"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2251858",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2196107": {
       "situation": "Aguardando Parecer",
@@ -205,7 +223,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:44.617Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2196107"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2196107",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2087915": {
       "situation": "Pronta para Pauta",
@@ -216,7 +235,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:44.337Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2087915"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2087915",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2295251": {
       "situation": "Pronta para Pauta",
@@ -227,7 +247,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:45.221Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2295251"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2295251",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2355790": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -238,7 +259,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141450",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:46.404Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2355790"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2355790",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2308992": {
       "situation": "Tramitando em Conjunto",
@@ -249,7 +271,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:45.244Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2308992"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2308992",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2363310": {
       "situation": null,
@@ -260,7 +283,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:46.647Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2363310"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2363310",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2341099": {
       "situation": "Aguardando Apreciação pelo Senado Federal",
@@ -271,7 +295,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141533",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:46.201Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2341099"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2341099",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2400108": {
       "situation": null,
@@ -282,7 +307,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:46.841Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2400108"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2400108",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2350914": {
       "situation": "Aguardando Parecer",
@@ -293,7 +319,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:46.637Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2350914"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2350914",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2382012": {
       "situation": null,
@@ -304,7 +331,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:46.647Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2382012"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2382012",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2443533": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -315,7 +343,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220611",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:47.572Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2443533"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2443533",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2436224": {
       "situation": "Aguardando Criação de Comissão Temporária",
@@ -326,7 +355,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220555",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:47.375Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2436224"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2436224",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2469516": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -337,7 +367,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74253",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:48.576Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2469516"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2469516",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2449678": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -348,7 +379,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:48.195Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2449678"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2449678",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2414847": {
       "situation": "Pronta para Pauta",
@@ -359,7 +391,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220658",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:46.976Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2414847"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2414847",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2451871": {
       "situation": "Aguardando Parecer",
@@ -370,7 +403,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:48.367Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2451871"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2451871",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2498294": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -381,7 +415,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:49.743Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2498294"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2498294",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2484039": {
       "situation": "Aguardando Parecer",
@@ -392,7 +427,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204517",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:49.306Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2484039"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484039",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2483205": {
       "situation": "Aguardando Parecer",
@@ -403,7 +439,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:49.110Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2483205"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2483205",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2538208": {
       "situation": "Aguardando Parecer",
@@ -414,7 +451,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:50.390Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2538208"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2538208",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2518140": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -425,7 +463,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204360",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:50.180Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2518140"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2518140",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2538327": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -436,7 +475,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:50.766Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2538327"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2538327",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2567973": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -447,7 +487,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:50.825Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2567973"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2567973",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2636138": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -458,7 +499,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.336Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2636138"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2636138",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2579088": {
       "situation": "Aguardando Envio ao Senado Federal",
@@ -469,7 +511,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:51.168Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2579088"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2579088",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2602249": {
       "situation": "Aguardando Parecer",
@@ -480,7 +523,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:51.461Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2602249"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2602249",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649712": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -491,7 +535,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.968Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649712"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649712",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2623565": {
       "situation": "Aguardando Deliberação",
@@ -502,7 +547,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.118Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2623565"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2623565",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2649733": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -513,7 +559,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.761Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2649733"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2649733",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2651858": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -524,7 +571,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.208Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2651858"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2651858",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2651228": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -535,7 +583,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.176Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2651228"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2651228",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2651866": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -546,7 +595,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.416Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2651866"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2651866",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2650684": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -557,7 +607,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.125Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2650684"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2650684",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2651984": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -568,7 +619,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.531Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2651984"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2651984",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652026": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -579,7 +631,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.638Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652026"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652026",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2651102": {
       "situation": "Tramitação Finalizada",
@@ -590,7 +643,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.399Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2651102"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2651102",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652023": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -601,7 +655,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.614Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652023"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652023",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652227": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -612,7 +667,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.809Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652227"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652227",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652867": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -623,7 +679,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.384Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652867"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652867",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652890": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -634,7 +691,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.649Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652890"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652890",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652510": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -645,7 +703,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.793Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652510"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652510",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652992": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -656,7 +715,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.791Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652992"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652992",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652512": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -667,7 +727,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:53.991Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652512"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652512",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-354302": {
       "situation": "Pronta para Pauta",
@@ -678,7 +739,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141562",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.725Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/354302"
+      "source": "https://www.camara.leg.br/propostas-legislativas/354302",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652677": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -689,7 +751,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.213Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652677"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652677",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8990439": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -698,7 +761,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.066Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172557"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172557",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8990997": {
       "situation": "MATÉRIA COM A RELATORIA",
@@ -707,7 +771,8 @@
       "actionAt": "2026-11-17 06:06:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:58.422Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172575"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172575",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8993995": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -716,7 +781,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.287Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172685"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172685",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8994746": {
       "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
@@ -725,7 +791,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:58.510Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172719"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172719",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8990673": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -734,7 +801,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.320Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172563"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172563",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9000000": {
       "situation": "MATÉRIA COM A RELATORIA",
@@ -743,7 +811,8 @@
       "actionAt": "2026-11-17 06:07:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:58.532Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9004358": {
       "situation": "APROVADA",
@@ -752,7 +821,8 @@
       "actionAt": "2026-12-21 16:04:57",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:58.649Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9011510": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -761,7 +831,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.731Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173062"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173062",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9107861": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -770,7 +841,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.425Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175782"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175782",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9038714": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -779,7 +851,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.798Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173814"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173814",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9119724": {
       "situation": "AGUARDANDO DESPACHO",
@@ -788,7 +861,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:59.558Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176169"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176169",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9120051": {
       "situation": "AGUARDANDO DESPACHO",
@@ -797,7 +871,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:59.616Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176178"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176178",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9120058": {
       "situation": "AGUARDANDO DESPACHO",
@@ -806,7 +881,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:59.636Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176179"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176179",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2652977": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -817,7 +893,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.260Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2652977"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2652977",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9120441": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -826,7 +903,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.677Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176190"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176190",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9121553": {
       "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
@@ -835,7 +913,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:59.784Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176206"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176206",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9124144": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -844,7 +923,8 @@
       "actionAt": "2026-12-01 14:03:04",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.847Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176259"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176259",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9126043": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -853,7 +933,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.895Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176304"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176304",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9127383": {
       "situation": "TRANSFORMADA EM NORMA JURÍDICA",
@@ -862,7 +943,8 @@
       "actionAt": "2026-12-04 15:23:08",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.011Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-361065": {
       "situation": "Pronta para Pauta",
@@ -873,7 +955,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204559",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.980Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/361065"
+      "source": "https://www.camara.leg.br/propostas-legislativas/361065",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9122817": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -882,7 +965,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.839Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176228"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176228",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2483155": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -893,7 +977,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/233592",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:49.150Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2483155"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2483155",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9128515": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -902,7 +987,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:00.060Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176351"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176351",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2653937": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -913,7 +999,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.491Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2653937"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2653937",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2653940": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -924,7 +1011,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.976Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2653940"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2653940",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2336953": {
       "situation": "Aguardando Parecer",
@@ -935,7 +1023,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204559",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:45.764Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2336953"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2336953",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2503998": {
       "situation": "Transformado em Norma Jurídica",
@@ -946,7 +1035,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220703",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:50.158Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2503998"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2503998",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2580259": {
       "situation": "Transformado em Norma Jurídica",
@@ -957,7 +1047,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:50.993Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2580259"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2580259",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2538793": {
       "situation": "Pronta para Pauta",
@@ -968,7 +1059,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/133439",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.713Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2538793"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2538793",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2654237": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -979,7 +1071,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.892Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2654237"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2654237",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2654174": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -990,7 +1083,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:54.739Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2654174"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2654174",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9038492": {
       "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
@@ -999,7 +1093,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:58.785Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173802"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173802",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9064862": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1008,7 +1103,8 @@
       "actionAt": "2026-11-17 07:37:51",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.875Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174647"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174647",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9068639": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1017,7 +1113,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.997Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174770"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174770",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9070516": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1026,7 +1123,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.017Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174855"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174855",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9079259": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1035,7 +1133,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.105Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174996"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174996",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9082762": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1044,7 +1143,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.174Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175121"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175121",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2482436": {
       "situation": "Aguardando Parecer",
@@ -1055,7 +1155,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:48.479Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2482436"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2482436",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2654382": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1066,7 +1167,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.098Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2654382"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2654382",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9132020": {
       "situation": "AGUARDANDO DESPACHO",
@@ -1075,7 +1177,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.060Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176440"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176440",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9132363": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1084,7 +1187,8 @@
       "actionAt": "2026-12-01 14:03:04",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:00.114Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176447"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176447",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2466394": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -1095,7 +1199,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:48.016Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2466394"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2466394",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2484146": {
       "situation": "Aguardando Parecer",
@@ -1106,7 +1211,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:49.523Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2484146"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484146",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2503216": {
       "situation": "Aguardando Parecer",
@@ -1117,7 +1223,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:49.991Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2503216"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2503216",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2619055": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1128,7 +1235,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.011Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2619055"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2619055",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2607375": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1139,7 +1247,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:51.683Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2607375"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2607375",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2621388": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1150,7 +1259,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.132Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2621388"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2621388",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2612756": {
       "situation": "Pronta para Pauta",
@@ -1161,7 +1271,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220529",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:51.656Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2612756"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2612756",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2638475": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1172,7 +1283,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.398Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2638475"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2638475",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2655012": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1183,7 +1295,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.188Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2655012"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2655012",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2655019": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1194,7 +1307,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.515Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2655019"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2655019",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2655210": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1205,7 +1319,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.391Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2655210"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2655210",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9133708": {
       "situation": "AGUARDANDO DESPACHO",
@@ -1214,7 +1329,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.238Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176489"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176489",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2440783": {
       "situation": "Pronta para Pauta",
@@ -1225,7 +1341,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204453",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:47.101Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2440783"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2440783",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2655570": {
       "situation": "Transformado em Norma Jurídica",
@@ -1236,7 +1353,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204486",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.594Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2655570"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2655570",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9134768": {
       "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
@@ -1245,7 +1363,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.280Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2656713": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1256,7 +1375,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.786Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2656713"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2656713",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2657784": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1267,7 +1387,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.997Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2657784"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2657784",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2657818": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1278,7 +1399,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.753Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2657818"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2657818",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2659011": {
       "situation": "Pronta para Pauta",
@@ -1289,7 +1411,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220616",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.968Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2659011"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2659011",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9097852": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1298,7 +1421,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.237Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175528"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175528",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9098956": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1307,7 +1431,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.330Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175545"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175545",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9104876": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1316,7 +1441,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.395Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175719"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175719",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9109525": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1325,7 +1451,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:59.458Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175827"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175827",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2525081": {
       "situation": "Pronta para Pauta",
@@ -1336,7 +1463,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:50.386Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2525081"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2525081",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2302040": {
       "situation": "Aguardando Parecer",
@@ -1347,7 +1475,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:45.437Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2302040"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2302040",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2482440": {
       "situation": "Aguardando Parecer",
@@ -1358,7 +1487,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220690",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:48.676Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2482440"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2482440",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2496997": {
       "situation": "Aguardando Parecer",
@@ -1369,7 +1499,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141450",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:49.709Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2496997"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2496997",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2659674": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1380,7 +1511,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.188Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2659674"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2659674",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2481262": {
       "situation": "Aguardando Criação de Comissão Temporária",
@@ -1391,7 +1523,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204398",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:48.440Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2481262"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2481262",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2659286": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1402,7 +1535,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:55.992Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2659286"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2659286",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2660024": {
       "situation": "Aguardando Sanção",
@@ -1413,7 +1547,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.242Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2660024"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2660024",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2419252": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1424,7 +1559,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:47.164Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2419252"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2419252",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2660269": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1435,7 +1571,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.633Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2660269"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2660269",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2659917": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1446,7 +1583,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.443Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2659917"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2659917",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-328385": {
       "situation": "Pronta para Pauta",
@@ -1457,7 +1595,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/73434",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.803Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/328385"
+      "source": "https://www.camara.leg.br/propostas-legislativas/328385",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8992908": {
       "situation": "MATÉRIA DESPACHADA",
@@ -1466,7 +1605,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:58.566Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172668"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172668",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2601121": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -1477,7 +1617,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/109429",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:51.061Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2601121"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2601121",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2647189": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1488,7 +1629,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:52.800Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2647189"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2647189",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2660453": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1499,7 +1641,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.495Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2660453"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2660453",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9065675": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1508,7 +1651,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:39:58.953Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174667"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174667",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9097244": {
       "situation": "REMETIDA À SANÇÃO",
@@ -1517,7 +1661,8 @@
       "actionAt": "2026-12-18 15:10:14",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:59.213Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2660762": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1528,7 +1673,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:56.680Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2660762"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2660762",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2273757": {
       "situation": "Pronta para Pauta",
@@ -1539,7 +1685,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220569",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:45.178Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2273757"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2273757",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2660937": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1550,7 +1697,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.930Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2660937"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2660937",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9142508": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1559,7 +1707,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:15.122Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176659"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176659",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2661127": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1570,7 +1719,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.150Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2661127"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2661127",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2307351": {
       "situation": "Aguardando Parecer",
@@ -1581,7 +1731,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220704",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.767Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2307351"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2307351",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2458742": {
       "situation": "Aguardando Apreciação pelo Senado Federal",
@@ -1592,7 +1743,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.161Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2458742"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2458742",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2441947": {
       "situation": "Pronta para Pauta",
@@ -1603,7 +1755,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:03.522Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2441947"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2441947",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2631190": {
       "situation": null,
@@ -1614,7 +1767,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.920Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2631190"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2631190",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2661285": {
       "situation": "Arquivada",
@@ -1625,7 +1779,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.419Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2661285"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2661285",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9145055": {
       "situation": "MATÉRIA COM A RELATORIA",
@@ -1634,7 +1789,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.123Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176719"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176719",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-578904": {
       "situation": "Pronta para Pauta",
@@ -1645,7 +1801,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204472",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:12.146Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/578904"
+      "source": "https://www.camara.leg.br/propostas-legislativas/578904",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2500080": {
       "situation": "Transformado em Norma Jurídica",
@@ -1656,7 +1813,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.812Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2500080"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2500080",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662192": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1667,7 +1825,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.793Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662192"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662192",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662080": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1678,7 +1837,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.559Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662080"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662080",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662393": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados",
@@ -1689,7 +1849,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.205Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662393"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662393",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662103": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1700,7 +1861,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.778Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662103"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662103",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662172": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1711,7 +1873,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:07.660Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662172"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662172",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662330": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1722,7 +1885,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.023Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662330"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662330",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2241832": {
       "situation": "Pronta para Pauta",
@@ -1733,7 +1897,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178887",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.304Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2241832"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2241832",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2598973": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1744,7 +1909,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.494Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2598973"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2598973",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2504516": {
       "situation": "Aguardando Criação de Comissão Temporária",
@@ -1755,7 +1921,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220559",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:05.668Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2504516"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2504516",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662687": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1766,7 +1933,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.020Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662687"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662687",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662695": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1777,7 +1945,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.226Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662695"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662695",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662773": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1788,7 +1957,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.453Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662773"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662773",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2662753": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1799,7 +1969,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.277Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2662753"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2662753",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9149935": {
       "situation": "TRANSFORMADA EM NORMA JURÍDICA",
@@ -1808,7 +1979,8 @@
       "actionAt": "2026-12-21 17:17:08",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.153Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9150003": {
       "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
@@ -1817,7 +1989,8 @@
       "actionAt": "2026-12-22 21:46:19",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.347Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176821"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176821",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2462768": {
       "situation": "Pronta para Pauta",
@@ -1828,7 +2001,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/74156",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.166Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2462768"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2462768",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2434636": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -1839,7 +2013,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:03.161Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2434636"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2434636",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2494370": {
       "situation": "Pronta para Pauta",
@@ -1850,7 +2025,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:05.426Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2494370"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2494370",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2467795": {
       "situation": "Aguardando Designação de Relator(a)",
@@ -1861,7 +2037,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220530",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:04.539Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2467795"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2467795",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2663695": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1872,7 +2049,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.443Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2663695"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2663695",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2663719": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1883,7 +2061,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.474Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2663719"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2663719",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9151583": {
       "situation": "APROVADA",
@@ -1892,7 +2071,8 @@
       "actionAt": "2026-12-21 16:16:55",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.341Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176875"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176875",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9152069": {
       "situation": "AGUARDANDO DESPACHO",
@@ -1901,7 +2081,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.348Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176891"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176891",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9152712": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1910,7 +2091,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:15.369Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176900"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176900",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2119881": {
       "situation": "Arquivada",
@@ -1921,7 +2103,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.598Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2119881"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2119881",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2664325": {
       "situation": "Transformado em Norma Jurídica",
@@ -1932,7 +2115,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.673Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2664325"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2664325",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2664212": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1943,7 +2127,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.580Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2664212"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2664212",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2664813": {
       "situation": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
@@ -1954,7 +2139,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.832Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2664813"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2664813",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9155695": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -1963,7 +2149,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:15.560Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2301509": {
       "situation": "Aguardando Encaminhamento",
@@ -1974,7 +2161,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204535",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.100Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2301509"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2301509",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2482421": {
       "situation": "Pronta para Pauta",
@@ -1985,7 +2173,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/141555",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.796Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2482421"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2482421",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2665209": {
       "situation": null,
@@ -1996,7 +2185,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.909Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2665209"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2665209",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2665702": {
       "situation": null,
@@ -2007,7 +2197,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.218Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2665702"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2665702",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2664852": {
       "situation": "Aguardando Autorização do Despacho",
@@ -2018,7 +2209,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:08.985Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2664852"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2664852",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2665704": {
       "situation": null,
@@ -2029,7 +2221,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.384Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2665704"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2665704",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2665772": {
       "situation": null,
@@ -2040,7 +2233,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.472Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2665772"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2665772",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2665442": {
       "situation": null,
@@ -2051,7 +2245,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.073Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2665442"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2665442",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2665687": {
       "situation": null,
@@ -2062,7 +2257,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.275Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2665687"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2665687",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9158017": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -2071,7 +2267,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:15.568Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176987"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176987",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9159442": {
       "situation": "RETIRADA PELO AUTOR",
@@ -2080,7 +2277,8 @@
       "actionAt": "2026-12-21 14:54:56",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.579Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177035"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177035",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2666851": {
       "situation": null,
@@ -2091,7 +2289,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.591Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2666851"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2666851",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2666901": {
       "situation": null,
@@ -2102,7 +2301,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.789Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2666901"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2666901",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2666998": {
       "situation": null,
@@ -2113,7 +2313,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.998Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2666998"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2666998",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667176": {
       "situation": null,
@@ -2124,7 +2325,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.183Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667176"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667176",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2666902": {
       "situation": null,
@@ -2135,7 +2337,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:09.668Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2666902"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2666902",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9162578": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2144,7 +2347,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.584Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177117"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177117",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9162804": {
       "situation": "TRANSFORMADA EM NORMA JURÍDICA",
@@ -2153,7 +2357,8 @@
       "actionAt": "2026-12-18 12:00:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.781Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177138"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177138",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2173745": {
       "situation": "Tramitando em Conjunto",
@@ -2164,7 +2369,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.464Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2173745"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2173745",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2205468": {
       "situation": "Tramitando em Conjunto",
@@ -2175,7 +2381,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.732Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2205468"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2205468",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2117379": {
       "situation": "Tramitando em Conjunto",
@@ -2186,7 +2393,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178879",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.283Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2117379"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2117379",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2241646": {
       "situation": "Tramitando em Conjunto",
@@ -2197,7 +2405,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.921Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2241646"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2241646",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2224681": {
       "situation": "Tramitando em Conjunto",
@@ -2208,7 +2417,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.690Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2224681"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2224681",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2273533": {
       "situation": "Tramitando em Conjunto",
@@ -2219,7 +2429,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.115Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2273533"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2273533",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2238597": {
       "situation": "Tramitando em Conjunto",
@@ -2230,7 +2441,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:00.885Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2238597"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2238597",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2275134": {
       "situation": "Tramitando em Conjunto",
@@ -2241,7 +2453,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.493Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2275134"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2275134",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2275142": {
       "situation": "Tramitando em Conjunto",
@@ -2252,7 +2465,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.696Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2275142"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2275142",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2296857": {
       "situation": "Tramitando em Conjunto",
@@ -2263,7 +2477,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.885Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2296857"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2296857",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2312630": {
       "situation": "Tramitando em Conjunto",
@@ -2274,7 +2489,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.115Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2312630"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2312630",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2310279": {
       "situation": "Tramitando em Conjunto",
@@ -2285,7 +2501,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:01.927Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2310279"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2310279",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2350191": {
       "situation": "Tramitando em Conjunto",
@@ -2296,7 +2513,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.392Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2350191"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2350191",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2329479": {
       "situation": "Tramitando em Conjunto",
@@ -2307,7 +2525,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.272Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2329479"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2329479",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2351347": {
       "situation": "Tramitando em Conjunto",
@@ -2318,7 +2537,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.695Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2351347"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2351347",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2394185": {
       "situation": "Tramitando em Conjunto",
@@ -2329,7 +2549,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.931Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2394185"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394185",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2394085": {
       "situation": "Tramitando em Conjunto",
@@ -2340,7 +2561,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.934Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2394085"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394085",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2372604": {
       "situation": "Tramitando em Conjunto",
@@ -2351,7 +2573,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.524Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2372604"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2372604",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2419204": {
       "situation": "Tramitando em Conjunto",
@@ -2362,7 +2585,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:03.324Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2419204"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2419204",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2394179": {
       "situation": "Tramitando em Conjunto",
@@ -2373,7 +2597,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.772Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2394179"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2394179",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2417222": {
       "situation": "Tramitando em Conjunto",
@@ -2384,7 +2609,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:03.185Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2417222"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2417222",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2450021": {
       "situation": "Tramitando em Conjunto",
@@ -2395,7 +2621,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:03.718Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2450021"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2450021",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2451624": {
       "situation": "Tramitando em Conjunto",
@@ -2406,7 +2633,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:03.923Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2451624"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2451624",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2462254": {
       "situation": "Tramitando em Conjunto",
@@ -2417,7 +2645,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:03.945Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2462254"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2462254",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2479053": {
       "situation": "Tramitando em Conjunto",
@@ -2428,7 +2657,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.585Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2479053"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2479053",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2482945": {
       "situation": "Tramitando em Conjunto",
@@ -2439,7 +2669,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.807Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2482945"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2482945",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2476673": {
       "situation": "Tramitando em Conjunto",
@@ -2450,7 +2681,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.748Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2476673"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2476673",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2484086": {
       "situation": "Tramitando em Conjunto",
@@ -2461,7 +2693,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.964Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2484086"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484086",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2484537": {
       "situation": "Tramitando em Conjunto",
@@ -2472,7 +2705,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:04.979Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2484537"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2484537",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2487549": {
       "situation": "Tramitando em Conjunto",
@@ -2483,7 +2717,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/220683",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:05.214Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2487549"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2487549",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2528446": {
       "situation": "Tramitando em Conjunto",
@@ -2494,7 +2729,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:05.856Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2528446"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2528446",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2552069": {
       "situation": "Tramitando em Conjunto",
@@ -2505,7 +2741,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.226Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2552069"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2552069",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2592114": {
       "situation": "Tramitando em Conjunto",
@@ -2516,7 +2753,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.260Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2592114"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2592114",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2593773": {
       "situation": "Tramitando em Conjunto",
@@ -2527,7 +2765,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.295Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2593773"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2593773",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2611992": {
       "situation": "Aguardando Apreciação pelo Senado Federal",
@@ -2538,7 +2777,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204497",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.700Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2611992"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2611992",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667579": {
       "situation": null,
@@ -2549,7 +2789,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.384Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667579"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667579",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2388817": {
       "situation": "Aguardando Criação de Comissão Temporária",
@@ -2560,7 +2801,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204379",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:02.713Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2388817"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2388817",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2486199": {
       "situation": "Transformado em Norma Jurídica",
@@ -2571,7 +2813,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:05.172Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2486199"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2486199",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2611313": {
       "situation": "Transformado em Norma Jurídica",
@@ -2582,7 +2825,8 @@
       "lastRapporteurUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados/204436",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:06.483Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2611313"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2611313",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667780": {
       "situation": null,
@@ -2593,7 +2837,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.227Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667780"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667780",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667787": {
       "situation": null,
@@ -2604,7 +2849,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.462Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667787"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667787",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667768": {
       "situation": null,
@@ -2615,7 +2861,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.033Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667768"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667768",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667867": {
       "situation": null,
@@ -2626,7 +2873,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.589Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667867"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667867",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667781": {
       "situation": null,
@@ -2637,7 +2885,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.274Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667781"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667781",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668022": {
       "situation": null,
@@ -2648,7 +2897,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.698Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668022"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668022",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668094": {
       "situation": null,
@@ -2659,7 +2909,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.957Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668094"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668094",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2667906": {
       "situation": null,
@@ -2670,7 +2921,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.539Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2667906"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2667906",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668126": {
       "situation": null,
@@ -2681,7 +2933,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.104Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668126"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668126",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668024": {
       "situation": null,
@@ -2692,7 +2945,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:10.875Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668024"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668024",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668127": {
       "situation": null,
@@ -2703,7 +2957,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.300Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668127"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668127",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668137": {
       "situation": null,
@@ -2714,7 +2969,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.105Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668137"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668137",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668190": {
       "situation": null,
@@ -2725,7 +2981,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.506Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668190"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668190",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668199": {
       "situation": null,
@@ -2736,7 +2993,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.328Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668199"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668199",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668205": {
       "situation": null,
@@ -2747,7 +3005,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.706Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668205"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668205",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8986903": {
       "situation": "AUDIÊNCIA PÚBLICA REALIZADA",
@@ -2756,7 +3015,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.118Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172391"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172391",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9017996": {
       "situation": "PRONTA PARA A PAUTA NA COMISSÃO",
@@ -2765,7 +3025,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.584Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173278"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173278",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9055580": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -2774,7 +3035,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:14.220Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174362"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174362",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8991779": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -2783,7 +3045,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:13.760Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172613"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172613",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9115051": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2792,7 +3055,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:44.549Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175984"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175984",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9114400": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2801,7 +3065,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:39:44.385Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175966"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175966",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668448": {
       "situation": null,
@@ -2812,7 +3077,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.899Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668448"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668448",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668476": {
       "situation": null,
@@ -2823,7 +3089,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.552Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668476"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668476",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668531": {
       "situation": null,
@@ -2834,7 +3101,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:11.759Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668531"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668531",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "camara-proposicao-2668534": {
       "situation": null,
@@ -2845,7 +3113,8 @@
       "lastRapporteurUrl": null,
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:12.017Z",
-      "source": "https://www.camara.leg.br/propostas-legislativas/2668534"
+      "source": "https://www.camara.leg.br/propostas-legislativas/2668534",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8987995": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -2854,7 +3123,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:13.367Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172465"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172465",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8994396": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2863,7 +3133,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.340Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172706"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172706",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8999790": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2872,7 +3143,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.435Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172830"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172830",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-8986910": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -2881,7 +3153,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:13.216Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172392"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172392",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9014037": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2890,7 +3163,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.566Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173126"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173126",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9027422": {
       "situation": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -2899,7 +3173,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": true,
       "checkedAt": "2026-12-24T21:40:13.649Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173491"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173491",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9039191": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2908,7 +3183,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.787Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173841"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173841",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9046369": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2917,7 +3193,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.802Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174115"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174115",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9047077": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2926,7 +3203,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.865Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174137"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174137",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9049040": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2935,7 +3213,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.007Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174195"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174195",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9047816": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2944,7 +3223,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:13.987Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174153"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174153",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9050555": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2953,7 +3233,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.020Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174242"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174242",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9055436": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2962,7 +3243,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.079Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174359"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174359",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9056210": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2971,7 +3253,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.233Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174378"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174378",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9057179": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2980,7 +3263,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.244Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174392"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174392",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9059453": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2989,7 +3273,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.293Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174480"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174480",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9061253": {
       "situation": "AGUARDANDO DESPACHO",
@@ -2998,7 +3283,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.445Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174511"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174511",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9062245": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3007,7 +3293,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.454Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174548"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174548",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9062388": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3016,7 +3303,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.461Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174553"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174553",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9077550": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3025,7 +3313,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.507Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174941"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174941",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9081569": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3034,7 +3323,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.671Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175168"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175168",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9082093": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3043,7 +3333,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.680Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175101"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175101",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9084300": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3052,7 +3343,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.721Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175150"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175150",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9082174": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3061,7 +3353,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.680Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175108"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175108",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9084571": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3070,7 +3363,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.896Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175165"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175165",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9085145": {
       "situation": "AGUARDANDO INCLUSÃO ORDEM DO DIA DE REQUERIMENTO",
@@ -3079,7 +3373,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.901Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175224"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175224",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9100884": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3088,7 +3383,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.901Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175604"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175604",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9106823": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3097,7 +3393,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:14.935Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175748"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175748",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9110630": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3106,7 +3403,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.124Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175869"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175869",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     },
     "senado-processo-9172314": {
       "situation": "AGUARDANDO DESPACHO",
@@ -3115,7 +3413,8 @@
       "actionAt": "2026-12-22 23:59:00",
       "awaitingRapporteur": false,
       "checkedAt": "2026-12-24T21:40:15.792Z",
-      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177254"
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177254",
+      "error": "Não foi possível atualizar o andamento nesta consulta."
     }
   }
 }

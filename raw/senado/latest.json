@@ -1,8 +1,19 @@
 {
-  "from": "2026-12-10",
-  "to": "2026-12-24",
+  "from": "2026-12-11",
+  "to": "2026-12-25",
   "year": 2026,
-  "processes": 95,
-  "normalized": 80,
-  "errors": []
+  "processes": 0,
+  "normalized": 0,
+  "errors": [
+    {
+      "type": "PLP",
+      "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PLP&ano=2026",
+      "error": "fetch failed"
+    },
+    {
+      "type": "PEC",
+      "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PEC&ano=2026",
+      "error": "fetch failed"
+    }
+  ]
 }
