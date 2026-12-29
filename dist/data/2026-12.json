@@ -141,6 +141,13 @@
         "camara": "partial"
       },
       "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
+    },
+    "2026-12-28": {
+      "status": "partial",
+      "sources": {
+        "camara": "partial"
+      },
+      "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
     }
   },
   "proposals": [
@@ -9357,10 +9364,18 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2579088",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088",
-      "stage": "Aguardando Envio ao Senado Federal",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
+        {
+          "date": "2026-12-28",
+          "description": "Apresentação de Autógrafo."
+        },
+        {
+          "date": "2026-12-28",
+          "description": "Remessa ao Senado Federal por meio do Of. nº 353/2026/SGM-P."
+        },
         {
           "date": "2026-12-21",
           "description": "Discussão em turno único."
@@ -9426,7 +9441,7 @@
           "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         }
       ],
-      "collectedAt": "2026-12-26T20:30:08.973Z",
+      "collectedAt": "2026-12-29T00:48:36.957Z",
       "summary": "A proposta altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -22595,6 +22610,47 @@
       "aiSummary": true
     },
     {
+      "id": "senado-processo-8990997",
+      "officialMatterId": "172575",
+      "officialProcessId": "8990997",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 16,
+      "year": 2026,
+      "presentedAt": "2026-02-05",
+      "officialSummary": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para dispor sobre o reconhecimento da deficiência auditiva para os efeitos que especifica.",
+      "authorSummary": "Senador Flávio Arns (PSB/PR)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-345",
+          "name": "Flávio Arns",
+          "party": "PSB",
+          "state": "PR",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172575",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/8990997",
+      "stage": "MATÉRIA COM A RELATORIA",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
+        }
+      ],
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta altera a lei da reforma tributária para tratar do reconhecimento da deficiência auditiva nas situações previstas pelo projeto. A ementa, que é a descrição oficial resumida, não informa quais critérios de reconhecimento nem quais efeitos seriam modificados. Esses detalhes precisam ser conferidos no texto completo; não é possível concluir, só pela ementa, que um benefício específico será concedido.",
+      "summaryMethod": "editorial",
+      "aiSummary": true,
+      "summaryLabel": "Resumo elaborado com auxílio de IA",
+      "summarySourceHash": "0229c8e23cfbaa8f10fb4b6cd2b6113fccb79871f55d47343b5b484388b7fa69"
+    },
+    {
       "id": "senado-processo-8991779",
       "officialMatterId": "172613",
       "officialProcessId": "8991779",
@@ -23423,6 +23479,47 @@
       "summaryLabel": "Texto oficial simplificado automaticamente",
       "summarySourceHash": "91ddb434e9c3af2b2fc027f62b1b7292e715b8794868ff3b4cbe548d64b699aa",
       "aiSummary": false
+    },
+    {
+      "id": "senado-processo-9000000",
+      "officialMatterId": "172842",
+      "officialProcessId": "9000000",
+      "house": "Senado",
+      "type": "PLP",
+      "number": 39,
+      "year": 2026,
+      "presentedAt": "2026-03-02",
+      "officialSummary": "Regulamenta a ordem de pagamento dos precatórios, de forma a defender os mais vulneráveis; os idosos, os portadores de doença grave, as pessoas com deficiência, os povos originários, as mulheres vítimas de violência doméstica e os integrantes da agricultura familiar, com base no art. 100, § 15.",
+      "authorSummary": "Senador Mecias de Jesus (REPUBLICANOS/RR)",
+      "authors": [
+        {
+          "id": "senado-parlamentar-6027",
+          "name": "Mecias de Jesus",
+          "party": "REPUBLICANOS",
+          "state": "RR",
+          "office": "senador",
+          "role": "autoria conjunta",
+          "order": 1,
+          "partyContext": "resumo oficial da autoria"
+        }
+      ],
+      "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842",
+      "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9000000",
+      "stage": "MATÉRIA COM A RELATORIA",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
+        }
+      ],
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
+      "conflict": false,
+      "summary": "A proposta estabelece regras para a ordem de pagamento dos precatórios, que são dívidas do poder público cujo pagamento foi determinado pela Justiça. O objetivo declarado é proteger grupos vulneráveis, incluindo idosos, pessoas com doença grave ou deficiência, povos originários, mulheres vítimas de violência doméstica e integrantes da agricultura familiar. A ementa não detalha a prioridade de cada grupo nem os critérios de aplicação.",
+      "summaryMethod": "editorial",
+      "aiSummary": true,
+      "summaryLabel": "Resumo elaborado com auxílio de IA",
+      "summarySourceHash": "1ff13bff449c27cd1e2e18b2e7d79872cc99681253b4f2dadc6c05c8bdbd3b52"
     },
     {
       "id": "senado-processo-9004358",
@@ -28683,15 +28780,11 @@
       "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "history": [
         {
-          "date": "2026-12-01",
-          "description": "Recebido na CDH.\nMatéria aguarda distribuição."
-        },
-        {
-          "date": "2026-11-30",
-          "description": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. "
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-03T18:32:05.357Z",
+      "collectedAt": "2026-12-29T00:49:37.577Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta impede a candidatura de pessoas condenadas por crimes praticados com violência contra a mulher quando a condenação for decidida por um órgão colegiado, formado por mais de um julgador. O impedimento começaria nessa condenação e duraria até oito anos depois do cumprimento da pena. Essa restrição é chamada de inelegibilidade: a pessoa fica legalmente impedida de disputar eleições no período previsto.",
@@ -29162,15 +29255,11 @@
       "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "history": [
         {
-          "date": "2026-12-01",
-          "description": "Recebido na CDH.\nMatéria aguarda distribuição."
-        },
-        {
-          "date": "2026-11-30",
-          "description": "A Presidência determina, nos termos do artigo 48, §1º, do Regimento Interno, a tramitação conjunta dos Projetos de Lei Complementar nºs 277, de 2025, e 289 e 309, de 2026, por tratarem de tema correlato. \nAs matérias passam a tramitar em conjunto e vão ao exame da Comissão de Direitos Humanos e Legislação Participativa, seguindo posteriormente à Comissão de Constituição, Justiça e Cidadania. "
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-03T18:32:05.357Z",
+      "collectedAt": "2026-12-29T00:49:37.577Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca tornar inelegíveis, desde a condenação por órgão colegiado até o transcurso do prazo de 8 (oito) anos após o cumprimento da pena, os que forem condenados por crimes praticados contra a mulher por razões da condição do sexo feminino. Inelegibilidade é o impedimento legal para uma pessoa disputar eleições.",
@@ -30233,13 +30322,9 @@
         {
           "date": "2026-12-14",
           "description": "Realizada Sessão Solene em 11 de dezembro de 2026 para promulgação da Emenda Constitucional 143/2026."
-        },
-        {
-          "date": "2026-12-13",
-          "description": "(CN) MESAS SENADO E CÂMARA DOS DEPUTADOS.\nPROMULGADA. EMENDA CONSTITUCIONAL N° 143 DE 2026.\nDOUE (Diário Oficial da União - Edição Extra) - 13/12/2026 - Seção I, PÁG. 1.\nPromulgada em 11/12/2026."
         }
       ],
-      "collectedAt": "2026-12-26T20:31:08.568Z",
+      "collectedAt": "2026-12-29T00:49:37.577Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
@@ -30280,6 +30365,10 @@
           "description": "Recebido o relatório do Senador Alessandro Vieira, favorável ao PLP 339/2026, na forma da emenda (substitutivo) que apresenta."
         },
         {
+          "date": "2026-12-22",
+          "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
+        },
+        {
           "date": "2026-12-18",
           "description": "Distribuído ao Senador Alessandro Vieira, para emitir relatório."
         },
@@ -30292,7 +30381,7 @@
           "description": "Recebido na CDH.\nMatéria aguarda distribuição."
         }
       ],
-      "collectedAt": "2026-12-23T21:39:06.209Z",
+      "collectedAt": "2026-12-29T00:49:37.577Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta estabelece normas gerais de finanças públicas para a incorporação das perspectivas da criança e do adolescente, da mulher e do meio ambiente ao ciclo orçamentário, institui os marcadores transversais da criança e do adolescente, da mulher e do meio ambiente nas propostas de plano plurianual, de lei de diretrizes orçamentárias e de lei orçamentária anual da União, dos Estados, do Distrito Federal e dos Municípios, institui os respectivos Relatórios de Agendas Transversais e altera a Lei Complementar nº 101, de 4 de maio de 2000.",
@@ -31350,6 +31439,36 @@
     }
   ],
   "events": [
+    {
+      "id": "camara-tramitacao-2579088-38",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-28",
+      "occurredAt": "2026-12-28T00:00",
+      "kind": "Tramitação",
+      "description": "Apresentação de Autógrafo.",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:48:36.957Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-39",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-28",
+      "occurredAt": "2026-12-28T00:00",
+      "kind": "Tramitação",
+      "description": "Remessa ao Senado Federal por meio do Of. nº 353/2026/SGM-P.",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:48:36.957Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
     {
       "id": "camara-tramitacao-2434636-31",
       "proposalId": "camara-proposicao-2434636",
@@ -32787,6 +32906,81 @@
       "scheduled": false,
       "collectedAt": "2026-12-23T21:39:06.209Z",
       "source": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2358867",
+      "proposalId": "senado-processo-8990997",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:59:00",
+      "kind": "Tramitação",
+      "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/8990997",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2358875",
+      "proposalId": "senado-processo-9000000",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:59:00",
+      "kind": "Tramitação",
+      "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9000000",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2358876",
+      "proposalId": "senado-processo-9150003",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:59:00",
+      "kind": "Tramitação",
+      "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9150003",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2358877",
+      "proposalId": "senado-processo-9132363",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:59:00",
+      "kind": "Tramitação",
+      "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9132363",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2358878",
+      "proposalId": "senado-processo-9124144",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:59:00",
+      "kind": "Tramitação",
+      "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9124144",
       "conflict": false,
       "vote": null
     },
