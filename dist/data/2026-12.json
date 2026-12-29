@@ -148,6 +148,13 @@
         "camara": "partial"
       },
       "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
+    },
+    "2026-12-29": {
+      "status": "partial",
+      "sources": {
+        "camara": "partial"
+      },
+      "reason": "Movimentações oficiais importadas; votos e cobertura histórica completa ainda pendentes."
     }
   },
   "proposals": [
@@ -1862,13 +1869,9 @@
         {
           "date": "2026-12-23",
           "description": "Parecer recebido para publicação."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Recebimento pelo(a) CFT."
         }
       ],
-      "collectedAt": "2026-12-24T21:38:23.859Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta busca possibilitar o compartilhamento de informação pelas administrações tributárias da União, dos Estados, do Distrito Federal e dos Munícipios com a instituição financeira pública federal, agente operador, nos termos do inciso II do art. 3° da Lei 10.260, de 12 de julho de 2001, de estudantes beneficiados por financiamento estudantil com recursos do Fundo de Financiamento Estudantil (Fies).",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -6923,17 +6926,9 @@
         {
           "date": "2026-12-16",
           "description": "Aprovado o Parecer. Contra o voto do Dep. Kim Kataguiri."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Parecer do Relator, Dep. Merlong Solano (PT-PI), pela compatibilidade e adequação financeira e orçamentária do PLP 98/25 e do Substitutivo da Comissão de Segurança Pública e Combate ao Crime Organizado, com subemenda; e, no mérito, pela aprovação do PLP 98/25 e do Substitutivo da Comissão de Segurança Pública e Combate ao Crime Organizado, com subemenda."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Apresentação do PRL n. 1 CFT (Parecer do Relator), pelo Deputado Merlong Solano (PT/PI -Fdr PT-PCdoB-PV)."
         }
       ],
-      "collectedAt": "2026-12-18T20:50:56.314Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta institui o Fundo para Aparelhamento e Operacionalização das Atividades da Polícia Rodoviária Federal - FUNPRF, e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9378,6 +9373,10 @@
         },
         {
           "date": "2026-12-21",
+          "description": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Daniel Agrobom (PSD/GO)."
+        },
+        {
+          "date": "2026-12-21",
           "description": "Discussão em turno único."
         },
         {
@@ -9435,13 +9434,9 @@
         {
           "date": "2026-12-15",
           "description": "Matéria não apreciada em face do encerramento da Sessão."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         }
       ],
-      "collectedAt": "2026-12-29T00:48:36.957Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9490,11 +9485,15 @@
       "conflict": false,
       "history": [
         {
+          "date": "2026-12-29",
+          "description": "Apresentação do DOC n. 2360/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"OFSF 2003/2026, que comunica a promulgação de veto rejeitado\"."
+        },
+        {
           "date": "2026-12-21",
           "description": "Apresentação do DOC n. 2328/2026 (Ofício do Congresso Nacional), pelo CN        , que \"Ofício CN nº 426/2026 Rejeição de Veto a Projeto de Lei\"."
         }
       ],
-      "collectedAt": "2026-12-22T21:42:40.766Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta busca vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -9766,13 +9765,9 @@
         {
           "date": "2026-12-15",
           "description": "Matéria não apreciada em face do encerramento da Sessão."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Matéria não apreciada em face do encerramento da Ordem do Dia."
         }
       ],
-      "collectedAt": "2026-12-26T20:30:08.973Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta busca permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -12291,21 +12286,9 @@
         {
           "date": "2026-12-15",
           "description": "Às Comissões deFinanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD)."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Apense-se a este o PLP 329/2026"
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Arnaldo Jardim (CIDADANIA/SP)."
         }
       ],
-      "collectedAt": "2026-12-23T21:37:56.842Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -12486,13 +12469,9 @@
         {
           "date": "2026-12-15",
           "description": "Desapensação deste do PLP nº 321, de 2026, principal, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. (Sessão Deliberativa Extraordinária Semipresencial de 15/12/2026 - 11:00 - 210ª Sessão)"
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Apense-se à(ao) PLP 321/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD)."
         }
       ],
-      "collectedAt": "2026-12-19T19:58:19.262Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta busca excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -15693,7 +15672,7 @@
       ],
       "source": "https://www.camara.leg.br/propostas-legislativas/2665442",
       "dataSource": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665442",
-      "stage": null,
+      "stage": "Aguardando Autorização do Despacho",
       "authorshipNote": "Autoria principal corresponde a proponente=1 no cadastro oficial da Câmara; demais signatários com proponente=0 são separados como coautoria. A ordem de assinatura sozinha não define a categoria.",
       "conflict": false,
       "history": [
@@ -15706,7 +15685,7 @@
           "description": "Relatório de Conferência de Assinaturas Eletrônicas."
         }
       ],
-      "collectedAt": "2026-12-17T20:49:45.106Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "summary": "A proposta busca tornar obrigatória a formação técnica integrada ao ensino médio.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -22638,17 +22617,21 @@
       "history": [
         {
           "date": "2026-12-22",
+          "description": "Encerrada a relatoria do Senador Renzo Braz devido ao término da Legislatura."
+        },
+        {
+          "date": "2026-12-22",
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "collectedAt": "2026-12-29T22:28:46.074Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta altera a lei da reforma tributária para tratar do reconhecimento da deficiência auditiva nas situações previstas pelo projeto. A ementa, que é a descrição oficial resumida, não informa quais critérios de reconhecimento nem quais efeitos seriam modificados. Esses detalhes precisam ser conferidos no texto completo; não é possível concluir, só pela ementa, que um benefício específico será concedido.",
       "summaryMethod": "editorial",
-      "aiSummary": true,
       "summaryLabel": "Resumo elaborado com auxílio de IA",
-      "summarySourceHash": "0229c8e23cfbaa8f10fb4b6cd2b6113fccb79871f55d47343b5b484388b7fa69"
+      "summarySourceHash": "0229c8e23cfbaa8f10fb4b6cd2b6113fccb79871f55d47343b5b484388b7fa69",
+      "aiSummary": true
     },
     {
       "id": "senado-processo-8991779",
@@ -23509,17 +23492,21 @@
       "history": [
         {
           "date": "2026-12-22",
+          "description": "Encerrada a relatoria do Senador Renzo Braz devido ao término da Legislatura."
+        },
+        {
+          "date": "2026-12-22",
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "collectedAt": "2026-12-29T22:28:46.074Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta estabelece regras para a ordem de pagamento dos precatórios, que são dívidas do poder público cujo pagamento foi determinado pela Justiça. O objetivo declarado é proteger grupos vulneráveis, incluindo idosos, pessoas com doença grave ou deficiência, povos originários, mulheres vítimas de violência doméstica e integrantes da agricultura familiar. A ementa não detalha a prioridade de cada grupo nem os critérios de aplicação.",
       "summaryMethod": "editorial",
-      "aiSummary": true,
       "summaryLabel": "Resumo elaborado com auxílio de IA",
-      "summarySourceHash": "1ff13bff449c27cd1e2e18b2e7d79872cc99681253b4f2dadc6c05c8bdbd3b52"
+      "summarySourceHash": "1ff13bff449c27cd1e2e18b2e7d79872cc99681253b4f2dadc6c05c8bdbd3b52",
+      "aiSummary": true
     },
     {
       "id": "senado-processo-9004358",
@@ -30013,13 +30000,9 @@
         {
           "date": "2026-12-22",
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Distribuído ao Senador Alessandro Vieira, para emitir relatório."
         }
       ],
-      "collectedAt": "2026-12-24T21:39:32.024Z",
+      "collectedAt": "2026-12-29T22:28:46.074Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca criar o Conselho Nacional da Defensoria Pública – CNDP e estabelecer suas competências.",
@@ -30318,13 +30301,9 @@
         {
           "date": "2026-12-21",
           "description": "Remetido Ofício CN n.º 445, de 2026, à Ministra de Estado Chefe da Casa Civil da Presidência da República, encaminhando a Mensagem CN n.º 163/26 ao Excelentíssimo Senhor Presidente da República, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetido Ofício CN n.º 446, de 2026, ao Presidente da Câmara dos Deputados, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetida Mensagem CN n.º 164, de 2026, ao Presidente do Supremo Tribunal Federal, encaminhando um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nRemetido Ofício CN n.º 447, de 2026, à Diretora-Geral do Arquivo Nacional, encaminhando para um dos autógrafos da Emenda Constitucional n.º 143, promulgada em 11/12/26.\n\nÀ COARQ."
-        },
-        {
-          "date": "2026-12-14",
-          "description": "Realizada Sessão Solene em 11 de dezembro de 2026 para promulgação da Emenda Constitucional 143/2026."
         }
       ],
-      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "collectedAt": "2026-12-29T22:28:46.074Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências. Precatórios são dívidas do poder público cujo pagamento foi determinado pela Justiça.",
@@ -30366,6 +30345,10 @@
         },
         {
           "date": "2026-12-22",
+          "description": "Encerrada a relatoria do Senador Alessandro Vieira devido ao término da Legislatura."
+        },
+        {
+          "date": "2026-12-22",
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         },
         {
@@ -30381,7 +30364,7 @@
           "description": "Recebido na CDH.\nMatéria aguarda distribuição."
         }
       ],
-      "collectedAt": "2026-12-29T00:49:37.577Z",
+      "collectedAt": "2026-12-29T22:28:46.074Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta estabelece normas gerais de finanças públicas para a incorporação das perspectivas da criança e do adolescente, da mulher e do meio ambiente ao ciclo orçamentário, institui os marcadores transversais da criança e do adolescente, da mulher e do meio ambiente nas propostas de plano plurianual, de lei de diretrizes orçamentárias e de lei orçamentária anual da União, dos Estados, do Distrito Federal e dos Municípios, institui os respectivos Relatórios de Agendas Transversais e altera a Lei Complementar nº 101, de 4 de maio de 2000.",
@@ -31440,6 +31423,21 @@
   ],
   "events": [
     {
+      "id": "camara-tramitacao-2580259-43",
+      "proposalId": "camara-proposicao-2580259",
+      "date": "2026-12-29",
+      "occurredAt": "2026-12-29T15:58",
+      "kind": "Apresentação",
+      "description": "Apresentação do DOC n. 2360/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"OFSF 2003/2026, que comunica a promulgação de veto rejeitado\".",
+      "stage": "Transformado em Norma Jurídica",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T22:27:41.729Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580259/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540",
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2579088-38",
       "proposalId": "camara-proposicao-2579088",
       "date": "2026-12-28",
@@ -31460,11 +31458,26 @@
       "date": "2026-12-28",
       "occurredAt": "2026-12-28T00:00",
       "kind": "Tramitação",
+      "description": "Apresentação de Autógrafo.",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T22:27:41.729Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-40",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-28",
+      "occurredAt": "2026-12-28T00:00",
+      "kind": "Tramitação",
       "description": "Remessa ao Senado Federal por meio do Of. nº 353/2026/SGM-P.",
       "stage": "Aguardando Apreciação pelo Senado Federal",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-29T00:48:36.957Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "vote": null
@@ -32985,6 +32998,51 @@
       "vote": null
     },
     {
+      "id": "senado-informe-2361713",
+      "proposalId": "senado-processo-8990997",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:58:00",
+      "kind": "Tramitação",
+      "description": "Encerrada a relatoria do Senador Renzo Braz devido ao término da Legislatura.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T22:28:46.074Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/8990997",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2361719",
+      "proposalId": "senado-processo-9000000",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:58:00",
+      "kind": "Tramitação",
+      "description": "Encerrada a relatoria do Senador Renzo Braz devido ao término da Legislatura.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T22:28:46.074Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9000000",
+      "conflict": false,
+      "vote": null
+    },
+    {
+      "id": "senado-informe-2361757",
+      "proposalId": "senado-processo-9150003",
+      "date": "2026-12-22",
+      "occurredAt": "2026-12-22 23:58:00",
+      "kind": "Tramitação",
+      "description": "Encerrada a relatoria do Senador Alessandro Vieira devido ao término da Legislatura.",
+      "stage": null,
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T22:28:46.074Z",
+      "source": "https://legis.senado.leg.br/dadosabertos/processo/9150003",
+      "conflict": false,
+      "vote": null
+    },
+    {
       "id": "camara-tramitacao-2388817-76",
       "proposalId": "camara-proposicao-2388817",
       "date": "2026-12-21",
@@ -33205,6 +33263,21 @@
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
       "collectedAt": "2026-12-22T21:42:40.766Z",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
+      "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
+      "vote": null
+    },
+    {
+      "id": "camara-tramitacao-2579088-35",
+      "proposalId": "camara-proposicao-2579088",
+      "date": "2026-12-21",
+      "occurredAt": "2026-12-21T00:00",
+      "kind": "Tramitação",
+      "description": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Daniel Agrobom (PSD/GO).",
+      "stage": "Aguardando Apreciação pelo Senado Federal",
+      "target": "Objeto não classificado pela coleta",
+      "scheduled": false,
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088/tramitacoes",
       "rapporteurId": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
       "vote": null
@@ -35436,10 +35509,10 @@
       "occurredAt": "2026-12-15T12:33",
       "kind": "Apresentação",
       "description": "Apresentação da PEC n. 28/2026 (Proposta de Emenda à Constituição), pelos Deputado José Rocha (UNIÃO/BA) e outros, que \"Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio. \".",
-      "stage": "Apresentação de Proposição",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665442/tramitacoes",
       "rapporteurId": null,
       "vote": null
@@ -35451,10 +35524,10 @@
       "occurredAt": "2026-12-15T12:42",
       "kind": "Tramitação",
       "description": "Relatório de Conferência de Assinaturas Eletrônicas.",
-      "stage": "Relatório de Conferência de Assinaturas",
+      "stage": "Aguardando Autorização do Despacho",
       "target": "Objeto não classificado pela coleta",
       "scheduled": false,
-      "collectedAt": "2026-12-16T07:48:06.914Z",
+      "collectedAt": "2026-12-29T22:27:41.729Z",
       "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665442/tramitacoes",
       "rapporteurId": null,
       "vote": null
