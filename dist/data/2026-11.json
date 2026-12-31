@@ -10712,17 +10712,9 @@
         {
           "date": "2026-12-17",
           "description": "Recebimento do Ofício nº 1929/2026 (SF) que comunica remessa da matéria à sanção."
-        },
-        {
-          "date": "2026-12-16",
-          "description": "Apresentação do autógrafo."
-        },
-        {
-          "date": "2026-12-16",
-          "description": "Remessa ao Senado Federal por meio do Of. nº 325/2026/SGM-P."
         }
       ],
-      "collectedAt": "2026-12-30T23:51:53.208Z",
+      "collectedAt": "2026-12-31T22:18:23.457Z",
       "summary": "A proposta busca elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular. Diferimento é o adiamento do momento de pagar um tributo, conforme as condições previstas no texto. CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma do consumo. IBS é o Imposto sobre Bens e Serviços, previsto na reforma do consumo.",
       "summaryMethod": "rules",
       "summaryLabel": "Texto oficial simplificado automaticamente",
@@ -18134,7 +18126,7 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176206",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9121553",
-      "stage": "PRONTA PARA A PAUTA NA COMISSÃO",
+      "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "history": [
         {
           "date": "2026-12-22",
@@ -18145,7 +18137,7 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-30T23:52:47.039Z",
+      "collectedAt": "2026-12-31T22:19:12.524Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta organiza um planejamento de longo prazo para o desenvolvimento do país, com uma estratégia nacional e indicadores para acompanhar seus resultados. Ela busca alinhar esse planejamento ao Plano Plurianual, que define diretrizes e metas do governo por quatro anos, e à Lei de Diretrizes Orçamentárias, que orienta a elaboração do orçamento anual. Também prevê mudanças nas projeções fiscais e um documento que demonstre como o orçamento se conecta à estratégia nacional.",
@@ -19077,7 +19069,7 @@
       ],
       "source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176509",
       "dataSource": "https://legis.senado.leg.br/dadosabertos/processo/9134768",
-      "stage": "PRONTA PARA A PAUTA NA COMISSÃO",
+      "stage": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
       "history": [
         {
           "date": "2026-12-22",
@@ -19088,7 +19080,7 @@
           "description": "A proposição continua a tramitar, nos termos do art. 332 do Regimento Interno."
         }
       ],
-      "collectedAt": "2026-12-30T23:52:47.039Z",
+      "collectedAt": "2026-12-31T22:19:12.524Z",
       "authorshipNote": "O Senado informa ordem de assinatura; ela não foi interpretada como autoria principal. Os registros ficam na categoria de autoria conjunta.",
       "conflict": false,
       "summary": "A proposta busca autorizar a União a postergar por doze meses adicionais a suspensão do pagamento da dívida devida pelos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, e faz os devidos ajustes na Lei Complementar nº 212, de 2024, que instituiu o Programa de Pleno Pagamento de Dívidas dos Estados (Propag).",
